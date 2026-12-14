@@ -1,5 +1,7 @@
 export default function Visit({ t }) {
-  const phone = t.visit.phone
+  const parts = t.visit.phoneParts || []
+  const phoneDisplay = parts.length ? parts.join(" - ") : ""
+  const telHref = parts.length ? `tel:${parts.join("")}` : ""
   return (
     <section className="section" id="visit">
       <div className="wrap visit-grid">
@@ -19,10 +21,12 @@ export default function Visit({ t }) {
           <p className="visit-line">
             <strong>{t.visit.addressLabel}</strong> {t.visit.address}
           </p>
-          <p className="visit-line">
-            <strong>{t.visit.phoneLabel}</strong>{' '}
-            <a href={`tel:${phone.replace(/[^\d+]/g, '')}`}>{phone}</a>
-          </p>
+          {telHref && (
+            <p className="visit-line">
+              <strong>{t.visit.phoneLabel}</strong>{' '}
+              <a className="visit-phone" href={telHref}>{phoneDisplay}</a>
+            </p>
+          )}
         </div>
         <div className="visit-cta">
           <p>{t.visit.ctaText}</p>

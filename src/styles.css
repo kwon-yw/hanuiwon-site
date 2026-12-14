@@ -256,6 +256,10 @@ img.hero-video {
 .hours td:last-child { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
 .visit-line { margin-top: 12px; overflow-wrap: anywhere; }
 .visit-line a { color: var(--primary); font-weight: 700; }
+.visit-phone {
+  font-family: "Noto Serif KR", serif; font-size: 1.25rem; font-weight: 600;
+  letter-spacing: 0.04em; font-variant-numeric: tabular-nums;
+}
 .visit-cta {
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: clamp(20px, 4vw, 28px); text-align: center; box-shadow: var(--shadow);
