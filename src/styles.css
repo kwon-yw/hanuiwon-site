@@ -138,9 +138,11 @@ a { color: inherit; text-decoration: none; }
 .intro-copy p { color: var(--ink-soft); margin-bottom: 14px; }
 .intro-photo {
   order: -1; aspect-ratio: 16 / 9; border-radius: var(--radius);
+  position: relative; overflow: hidden;
   background: linear-gradient(160deg, #d8e4dd, #b9cdc2);
   display: grid; place-items: center; color: rgba(47, 84, 66, 0.5); font-size: 0.85rem;
 }
+.intro-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 900px) {
   .intro-photo { order: 0; aspect-ratio: 4 / 5; }
 }
@@ -151,9 +153,10 @@ a { color: inherit; text-decoration: none; }
 }
 .doctor-photo {
   width: clamp(60px, 8vw, 76px); height: clamp(60px, 8vw, 76px);
-  border-radius: 50%; flex: none;
+  border-radius: 50%; flex: none; position: relative; overflow: hidden;
   background: linear-gradient(160deg, #e7ddc8, #cdb98f);
 }
+.doctor-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
 .doctor-name { font-weight: 800; }
 .doctor-title { font-size: 0.85rem; color: var(--primary); font-weight: 600; }
 .doctor-bio { font-size: 0.9rem; color: var(--ink-soft); }

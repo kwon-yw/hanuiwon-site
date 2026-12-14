@@ -102,7 +102,7 @@ export default function Hero({ t }) {
 
   return (
     <section className="hero" id="home">
-      {hasVideo && (
+      {hasVideo ? (
         <video
           ref={videoRef}
           className="hero-video"
@@ -115,7 +115,16 @@ export default function Hero({ t }) {
           preload="auto"
           aria-hidden="true"
         />
-      )}
+      ) : hero.poster ? (
+        /* 영상 없을 때 포스터 이미지로 대체 (파일 없으면 그라디언트 폴백 유지) */
+        <img
+          className="hero-video"
+          src={hero.poster}
+          alt=""
+          aria-hidden="true"
+          onError={(e) => e.currentTarget.remove()}
+        />
+      ) : null}
       <div className="hero-scrim" aria-hidden="true" />
       <Particles />
       <div className="wrap hero-content">
