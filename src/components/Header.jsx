@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { scrollToSelector } from '../utils.js'
 
-const SECTIONS = ['intro', 'clinic', 'events', 'blog']
+const SECTIONS = ['intro', 'clinic', 'events', 'youtube']
 
 export default function Header({ t, lang }) {
   return (

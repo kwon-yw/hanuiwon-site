@@ -6,15 +6,20 @@ export default function Intro({ t }) {
           <h2>{t.intro.title}</h2>
           <p>{t.intro.p1}</p>
           <p>{t.intro.p2}</p>
-          <div className="doctor">
-            <div className="doctor-photo">
-              <img src="images/doctor.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />
-            </div>
-            <div className="doctor-info">
-              <p className="doctor-name">{t.doctor.name}</p>
-              <p className="doctor-title">{t.doctor.title}</p>
-              <p className="doctor-bio">{t.doctor.bio}</p>
-            </div>
+          <div className="doctors">
+            {(t.doctors || []).map((d) => (
+              <div className="doctor" key={d.name}>
+                <div className="doctor-photo">
+                  <img src={d.photo} alt={d.name} loading="lazy" onError={(e) => e.currentTarget.remove()} />
+                </div>
+                <div className="doctor-info">
+                  <p className="doctor-name">
+                    {d.name} <span className="doctor-role">{d.title}</span>
+                  </p>
+                  <p className="doctor-bio">{d.bio}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
         <div className="intro-photo">
