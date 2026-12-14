@@ -6,7 +6,7 @@ const SECTIONS = ['intro', 'clinic', 'events', 'youtube']
 export default function Header({ t, lang }) {
   return (
     <header className="site-header">
-      <div className="wrap header-inner">
+      <div className="wrap header-row">
         <Link className="brand" to="/" aria-label="홈">
           <img className="brand-logo" src="images/logo.svg" alt="로담한의원" />
           <span className="brand-divider" aria-hidden="true" />
