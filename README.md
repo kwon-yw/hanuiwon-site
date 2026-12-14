@@ -59,16 +59,15 @@ npm run build     # dist/ 산출
 npm run preview   # 빌드 결과 확인 (http://localhost:8123)
 ```
 
-## GitHub Pages 배포 (현재 — 프라이빗 레포)
+## GitHub Pages 배포 (현재 — 공개 레포)
 
-1. `gh repo create kwon-yw/hanuiwon-site --private` (한 번만)
+1. `gh repo create kwon-yw/hanuiwon-site` (한 번만, 공개)
 2. main 에 push 하면 `deploy.yml` 이 자동 빌드 + 배포
-3. 사이트: `https://kwon-yw.github.io/hanuiwon-site/`
-   — **프라이빗 레포라 로그인한 본인만 열람 가능** (환자 공개는 아래 CF Pages)
+3. 사이트: `https://kwon-yw.github.io/hanuiwon-site/` (공개 열람)
 
 ## Cloudflare Pages 로 공개 전환 (나중에)
 
-1. Cloudflare Workers & Pages → Pages → 이 GitHub 리포 연결 (프라이빗 레포 OK)
+1. Cloudflare Workers & Pages → Pages → 이 GitHub 리포 연결
 2. Build command `npm run build`, Output directory `dist`
 3. 커스텀 도메인 연결(무료) — 해시 라우팅이라 추가 서버 설정 불필요
 4. 전환 후 GitHub Pages 배포는 비활성화 (둘 중 하나로)
