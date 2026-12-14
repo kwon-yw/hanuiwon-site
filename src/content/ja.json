@@ -6,7 +6,8 @@
   },
   "brand": {
     "name": "韓医館",
-    "short": "ロドム"
+    "short": "ロドム",
+    "branch": "ホンデソンチョンイン"
   },
   "links": {
     "consult": "https://pf.kakao.com/_SfHxnu/chat",

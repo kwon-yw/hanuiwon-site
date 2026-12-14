@@ -6,7 +6,8 @@
   },
   "brand": {
     "name": "한의원",
-    "short": "로담"
+    "short": "로담",
+    "branch": "홍대신촌점"
   },
   "links": {
     "consult": "https://pf.kakao.com/_SfHxnu/chat",

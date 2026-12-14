@@ -8,8 +8,9 @@ export default function Header({ t, lang }) {
     <header className="site-header">
       <div className="wrap header-inner">
         <Link className="brand" to="/" aria-label="홈">
-          <span className="brand-short">{t.brand.short}</span>
-          <span className="brand-name">{t.brand.name}</span>
+          <img className="brand-logo" src="images/logo.svg" alt="로담한의원" />
+          <span className="brand-divider" aria-hidden="true" />
+          <span className="brand-branch">{t.brand.branch}</span>
         </Link>
         <nav className="main-nav" aria-label="주 메뉴">
           {SECTIONS.map((id) => (
