@@ -84,7 +84,24 @@ a { color: inherit; text-decoration: none; }
 .hero-video {
   position: absolute; inset: 0;
   width: 100%; height: 100%;
-  object-fit: cover; object-position: 50% 30%;
+  object-fit: cover;
+  object-position: 55% 25%;
+}
+/* 폰 세로 화면: 얼굴(우측)이 잘리지 않게 */
+@media (max-width: 700px) {
+  .hero-video { object-position: 65% 22%; }
+}
+/* 정적 이미지 히어로: 26초대 느린 줌+드래프트 (Ken Burns "숨쉬기") */
+@keyframes hero-breathe {
+  from { transform: scale(1.02) translate(0, 0); }
+  to   { transform: scale(1.09) translate(-0.6%, -0.8%); }
+}
+img.hero-video {
+  animation: hero-breathe 26s ease-in-out infinite alternate;
+  will-change: transform;
+}
+@media (prefers-reduced-motion: reduce) {
+  img.hero-video { animation: none; }
 }
 .hero-scrim {
   position: absolute; inset: 0;
