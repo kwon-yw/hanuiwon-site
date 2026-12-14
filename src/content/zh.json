@@ -4,19 +4,36 @@
     "title": "로담한의원 홍대신촌점 | 新肉针·Cora Therapy 韩医馆",
     "description": "位于首尔麻浦区杨花路165号 上真大厦6楼的로담한의원弘大新村院。新肉针Cora Therapy、痤疮·手术疤痕、韩方皮肤诊疗。咨询与预约。"
   },
-  "brand": { "name": "韩医馆", "short": "로담" },
+  "brand": {
+    "name": "韩医馆",
+    "short": "로담"
+  },
   "links": {
     "consult": "https://pf.kakao.com/_SfHxnu/chat",
     "reserve": "https://booking.naver.com/booking/13/bizes/29799",
     "youtube": "https://www.youtube.com/@hani_yangban"
   },
-  "nav": { "intro": "介绍", "clinic": "诊疗指南", "events": "活动", "youtube": "유튜브", "consult": "申请咨询" },
+  "nav": {
+    "intro": "INTRO",
+    "clinic": "CLINIC",
+    "events": "EVENT",
+    "youtube": "YOUTUBE",
+    "consult": "申请咨询"
+  },
   "hero": {
     "video": "",
     "poster": "images/hero-poster.jpg",
     "sets": [
-      { "kicker": "RODAM CLINIC", "title": "新肉针·Cora Therapy 的起点", "subtitle": "专注痤疮·手术疤痕与韩方皮肤诊疗的로담한의원弘大新村院。" },
-      { "kicker": "DIRECT CONSULTATION", "title": "与院长一对一咨询", "subtitle": "根据疤痕状态与皮肤状况，为您定制专属治疗方案。" }
+      {
+        "kicker": "RODAM CLINIC",
+        "title": "新肉针·Cora Therapy 的起点",
+        "subtitle": "专注痤疮·手术疤痕与韩方皮肤诊疗的로담한의원弘大新村院。"
+      },
+      {
+        "kicker": "DIRECT CONSULTATION",
+        "title": "与院长一对一咨询",
+        "subtitle": "根据疤痕状态与皮肤状况，为您定制专属治疗方案。"
+      }
     ],
     "cta1": "申请 1对1 咨询",
     "cta2": "在线预约挂号"
@@ -35,7 +52,7 @@
     },
     {
       "name": "강창훈",
-      "title": "院长",
+      "title": "代表院长",
       "photo": "images/doctor2.jpg",
       "bio": "东国大学韩医学系毕业 · 前다나은한의원院长 · 前해솔한의원院长。以细致、温和的新肉针·疤痕手术而广受好评。"
     }
@@ -44,18 +61,40 @@
     "title": "诊疗指南",
     "subtitle": "以下是主要手术·诊疗领域，详细内容将在咨询时说明。",
     "items": [
-      { "name": "新肉针 Cora Therapy", "desc": "以交叉针法松解凹陷疤痕内的粘连，引导皮肤再生力。用于痤疮·水痘·手术疤痕。" },
-      { "name": "온다리프팅 (Onda Lifting)", "desc": "采用微波能量的非侵入式提升。根据脸颊·下颌线困扰设计各部位能量。" },
-      { "name": "포텐자 (Potenza)", "desc": "微针射频手术。根据毛孔·皮肤纹理·痤疮痕迹调节深度与模式。" },
-      { "name": "韩方皮肤诊疗", "desc": "色素沉着、毛孔、皮肤纹理等皮肤困扰，以中药·针灸·艾灸一同管理。" },
-      { "name": "韩方减肥", "desc": "根据体质的中药与针灸·艾灸，健康减重。" },
-      { "name": "韩方内科", "desc": "疲劳、消化、自主神经症状等日常健康问题的根本治疗。" }
+      {
+        "name": "新肉针 Cora Therapy",
+        "desc": "以交叉针法松解凹陷疤痕内的粘连，引导皮肤再生力。用于痤疮·水痘·手术疤痕。"
+      },
+      {
+        "name": "온다리프팅 (Onda Lifting)",
+        "desc": "采用微波能量的非侵入式提升。根据脸颊·下颌线困扰设计各部位能量。"
+      },
+      {
+        "name": "포텐자 (Potenza)",
+        "desc": "微针射频手术。根据毛孔·皮肤纹理·痤疮痕迹调节深度与模式。"
+      },
+      {
+        "name": "韩方皮肤诊疗",
+        "desc": "色素沉着、毛孔、皮肤纹理等皮肤困扰，以中药·针灸·艾灸一同管理。"
+      },
+      {
+        "name": "韩方减肥",
+        "desc": "根据体质的中药与针灸·艾灸，健康减重。"
+      },
+      {
+        "name": "韩方内科",
+        "desc": "疲劳、消化、自主神经症状等日常健康问题的根本治疗。"
+      }
     ]
   },
   "events": {
     "title": "活动",
     "subtitle": "季节性 · 阶段性活动信息。",
-    "status": { "active": "进行中", "upcoming": "待开始", "ended": "已结束" }
+    "status": {
+      "active": "进行中",
+      "upcoming": "待开始",
+      "ended": "已结束"
+    }
   },
   "youtube": {
     "title": "유튜브",
@@ -71,11 +110,26 @@
     "address": "首尔特别市麻浦区杨花路165号 上真大厦6楼",
     "phone": "[MASKED_PHONE_NUMBER]",
     "hours": [
-      ["周一 – 周二", "10:00 – 19:00"],
-      ["周三", "休诊"],
-      ["周四", "14:00 – 21:00"],
-      ["周五", "10:00 – 21:00"],
-      ["周六", "10:00 – 17:00"]
+      [
+        "周一 – 周二",
+        "10:00 – 19:00"
+      ],
+      [
+        "周三",
+        "休诊"
+      ],
+      [
+        "周四",
+        "14:00 – 21:00"
+      ],
+      [
+        "周五",
+        "10:00 – 21:00"
+      ],
+      [
+        "周六",
+        "10:00 – 17:00"
+      ]
     ],
     "ctaText": "如需就诊前的简单咨询，请申请一对一咨询。"
   },
