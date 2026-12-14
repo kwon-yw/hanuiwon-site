@@ -22,7 +22,7 @@
   },
   "hero": {
     "video": "",
-    "poster": "/images/hero-poster.jpg",
+    "poster": "images/hero-poster.jpg",
     "sets": [
       {
         "kicker": "KOREAN MEDICINE",

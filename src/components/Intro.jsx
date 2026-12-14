@@ -8,7 +8,7 @@ export default function Intro({ t }) {
           <p>{t.intro.p2}</p>
           <div className="doctor">
             <div className="doctor-photo">
-              <img src="/images/doctor.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />
+              <img src="images/doctor.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />
             </div>
             <div className="doctor-info">
               <p className="doctor-name">{t.doctor.name}</p>
@@ -18,7 +18,7 @@ export default function Intro({ t }) {
           </div>
         </div>
         <div className="intro-photo">
-          <img src="/images/intro.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />
+          <img src="images/intro.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />
         </div>
       </div>
     </section>
