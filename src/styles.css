@@ -276,7 +276,7 @@ img.hero-video {
 }
 .qf:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28); }
 .qf-kakao { background: #fee500; }
-.qf-naver { background: #ef2240; }
+.qf-naver { background: #03c75a; }
 .qf-n { color: #fff; font-weight: 800; font-size: 1.5rem; font-family: Arial, sans-serif; line-height: 1; }
 @media (max-width: 700px) {
   .qf { width: 52px; height: 52px; }
