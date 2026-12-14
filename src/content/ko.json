@@ -12,8 +12,12 @@
   },
   "nav": { "intro": "소개", "clinic": "진료안내", "events": "이벤트", "blog": "공지", "consult": "상담신청" },
   "hero": {
-    "title": "몸과 마음, 함께 건강하게",
-    "subtitle": "소담한의원은 한방의 근본으로 오장육부의 균형을 되찾는 치료를 지향합니다. 원장님과의 직접 상담으로 나만의 치료 계획을 세워보세요.",
+    "video": "",
+    "poster": "",
+    "sets": [
+      { "kicker": "KOREAN MEDICINE", "title": "몸과 마음, 함께 건강하게", "subtitle": "한방의 근본으로 오장육부의 균형을 되찾는 치료를 지향합니다." },
+      { "kicker": "DIRECT CONSULTATION", "title": "원장님과의 직접 상담으로", "subtitle": "체질과 생활습관에 맞는, 나만의 치료 계획을 세웁니다." }
+    ],
     "cta1": "1:1 상담 신청",
     "cta2": "진료 예약"
   },
