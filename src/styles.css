@@ -502,7 +502,6 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ---------- 사진 짤림 수정: 얼굴 위치 밴드 · 큰 원장 사진 ---------- */
-.impact-band.top img { object-position: center 20%; }
 .doctor-photo.lg {
   width: clamp(120px, 16vw, 170px); height: auto; aspect-ratio: 3 / 4;
   border-radius: 12px;
@@ -561,3 +560,7 @@ a { color: inherit; text-decoration: none; }
 }
 .case-card h3 { font-family: "Noto Serif KR", serif; font-weight: 500; font-size: 1rem; margin-bottom: 4px; }
 .case-card p { font-size: 0.85rem; color: var(--ink-soft); }
+
+/* 원장 2인 사진 — 전체 노출 + 반응형 축소 */
+.band-fit { max-width: 940px; margin: 0 auto; padding: 0 20px; }
+.band-fit img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); display: block; }

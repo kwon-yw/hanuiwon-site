@@ -436,8 +436,7 @@
       ],
       "cta": "相談申し込み",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg",
-      "receptionWide": "images/clinic/reception-wide.jpg"
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {
@@ -537,6 +536,16 @@
         "body": "",
         "type": "team"
       }
+    ]
+  },
+  "promo": {
+    "title": "開催中のイベント",
+    "note": "価格はVAT込み。詳細はKakaoTalk相談でご案内します。",
+    "cta": "KakaoTalkで相談",
+    "cards": [
+      "images/promo/event1.jpg",
+      "images/promo/event2.jpg",
+      "images/promo/event3.jpg"
     ]
   }
 }

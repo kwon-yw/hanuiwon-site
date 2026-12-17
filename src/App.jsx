@@ -11,6 +11,7 @@ import Visit from './components/Visit.jsx'
 import Footer from './components/Footer.jsx'
 import BottomBar from './components/BottomBar.jsx'
 import Popup from './components/Popup.jsx'
+import PromoSection from './components/PromoSection.jsx'
 import LiftingPage from './pages/LiftingPage.jsx'
 import WartPage from './pages/WartPage.jsx'
 import RecoveryPage from './pages/RecoveryPage.jsx'
@@ -31,6 +32,7 @@ function Home({ t, lang }) {
       {(t.main?.sections || []).map((s, i) => (
         <SectionBlock key={i} s={s} t={t} />
       ))}
+      <PromoSection t={t} id="event" />
       <YouTube t={t} lang={lang} videos={videos.videos} />
       <Visit t={t} />
     </main>

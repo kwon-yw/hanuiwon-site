@@ -436,8 +436,7 @@
       ],
       "cta": "申请咨询",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg",
-      "receptionWide": "images/clinic/reception-wide.jpg"
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {
@@ -537,6 +536,16 @@
         "body": "",
         "type": "team"
       }
+    ]
+  },
+  "promo": {
+    "title": "进行中的活动",
+    "note": "价格含增值税。详情请通过KakaoTalk咨询。",
+    "cta": "KakaoTalk咨询",
+    "cards": [
+      "images/promo/event1.jpg",
+      "images/promo/event2.jpg",
+      "images/promo/event3.jpg"
     ]
   }
 }

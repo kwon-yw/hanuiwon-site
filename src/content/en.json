@@ -436,8 +436,7 @@
       ],
       "cta": "Book a consultation",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg",
-      "receptionWide": "images/clinic/reception-wide.jpg"
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {
@@ -537,6 +536,16 @@
         "body": "",
         "type": "team"
       }
+    ]
+  },
+  "promo": {
+    "title": "Ongoing Events",
+    "note": "Prices include VAT. Details via KakaoTalk chat.",
+    "cta": "Ask on KakaoTalk",
+    "cards": [
+      "images/promo/event1.jpg",
+      "images/promo/event2.jpg",
+      "images/promo/event3.jpg"
     ]
   }
 }

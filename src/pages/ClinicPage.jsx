@@ -50,10 +50,6 @@ export default function ClinicPage({ t }) {
         </div>
       </section>
 
-      <div className="impact-band top">
-        <img src={p.receptionWide} alt="" loading="lazy" />
-      </div>
-
       <section className="section">
         <div className="wrap">
           <h2 className="page-h2">{p.doctorsTitle}</h2>
@@ -81,7 +77,7 @@ export default function ClinicPage({ t }) {
         </div>
       </section>
 
-      <div className="impact-band top">
+      <div className="band-fit">
         <img src={p.directorsImage} alt="" loading="lazy" />
       </div>
 
