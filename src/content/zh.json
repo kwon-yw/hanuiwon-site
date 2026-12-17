@@ -326,27 +326,32 @@
         {
           "en": "SUBCISION",
           "name": "新肉针",
-          "desc": "切断粘连的疤痕组织，诱导新肌再生。"
+          "desc": "切断粘连的疤痕组织，诱导新肌再生。",
+          "image": "images/therapy/therapy1.jpg"
         },
         {
           "en": "PHARMACOPUNCTURE",
           "name": "新肉药针",
-          "desc": "以精制药针最大化皮肤自愈力与恢复。"
+          "desc": "以精制药针最大化皮肤自愈力与恢复。",
+          "image": "images/therapy/therapy2.jpg"
         },
         {
           "en": "SCAR LASER",
           "name": "疤痕激光",
-          "desc": "促进胶原蛋白再生，微剥脱凹陷疤痕。"
+          "desc": "促进胶原蛋白再生，微剥脱凹陷疤痕。",
+          "image": "images/therapy/therapy3.jpg"
         },
         {
           "en": "PEELING",
           "name": "焕肤",
-          "desc": "整理角质，改善光滑的皮肤表面纹理。"
+          "desc": "整理角质，改善光滑的皮肤表面纹理。",
+          "image": "images/therapy/therapy4.jpg"
         },
         {
           "en": "PORE LASER",
           "name": "毛孔激光",
-          "desc": "收缩扩大的毛孔，恢复皮肤弹性。"
+          "desc": "收缩扩大的毛孔，恢复皮肤弹性。",
+          "image": "images/therapy/therapy5.jpg"
         }
       ],
       "recommendedTitle": "推荐以下人群进行疤痕治疗",
@@ -455,7 +460,9 @@
           "title": "25 年来积累深厚缘分的两位院长，一起商议、精准施术。",
           "body": ""
         }
-      ]
+      ],
+      "reception": "images/clinic/reception.jpg",
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {

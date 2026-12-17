@@ -326,27 +326,32 @@
         {
           "en": "SUBCISION",
           "name": "Saesalchim",
-          "desc": "Cuts through adhered scar tissue and induces new skin regeneration."
+          "desc": "Cuts through adhered scar tissue and induces new skin regeneration.",
+          "image": "images/therapy/therapy1.jpg"
         },
         {
           "en": "PHARMACOPUNCTURE",
           "name": "Saesal pharmacopuncture",
-          "desc": "Refined pharmacopuncture maximizes self-repair and recovery."
+          "desc": "Refined pharmacopuncture maximizes self-repair and recovery.",
+          "image": "images/therapy/therapy2.jpg"
         },
         {
           "en": "SCAR LASER",
           "name": "Scar laser",
-          "desc": "Promotes collagen regeneration and micro-ablates depressed scars."
+          "desc": "Promotes collagen regeneration and micro-ablates depressed scars.",
+          "image": "images/therapy/therapy3.jpg"
         },
         {
           "en": "PEELING",
           "name": "Peeling",
-          "desc": "Tidies keratin for a smoother surface texture."
+          "desc": "Tidies keratin for a smoother surface texture.",
+          "image": "images/therapy/therapy4.jpg"
         },
         {
           "en": "PORE LASER",
           "name": "Pore laser",
-          "desc": "Contracts enlarged pores and restores elasticity."
+          "desc": "Contracts enlarged pores and restores elasticity.",
+          "image": "images/therapy/therapy5.jpg"
         }
       ],
       "recommendedTitle": "Who is scar treatment recommended for?",
@@ -455,7 +460,9 @@
           "title": "Two directors, 25 years of shared practice — thinking together, treating precisely.",
           "body": ""
         }
-      ]
+      ],
+      "reception": "images/clinic/reception.jpg",
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {

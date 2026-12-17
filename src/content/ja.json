@@ -326,27 +326,32 @@
         {
           "en": "SUBCISION",
           "name": "新肉鍼",
-          "desc": "癒着した傷跡組織を切り離し、新しい肌の再生を促します。"
+          "desc": "癒着した傷跡組織を切り離し、新しい肌の再生を促します。",
+          "image": "images/therapy/therapy1.jpg"
         },
         {
           "en": "PHARMACOPUNCTURE",
           "name": "新肉薬鍼",
-          "desc": "精製薬鍼で肌の自生力と回復力を最大化します。"
+          "desc": "精製薬鍼で肌の自生力と回復力を最大化します。",
+          "image": "images/therapy/therapy2.jpg"
         },
         {
           "en": "SCAR LASER",
           "name": "傷跡レーザー",
-          "desc": "コラーゲン再生を促進し、くぼんだ傷を微細ピーリングします。"
+          "desc": "コラーゲン再生を促進し、くぼんだ傷を微細ピーリングします。",
+          "image": "images/therapy/therapy3.jpg"
         },
         {
           "en": "PEELING",
           "name": "ピーリング",
-          "desc": "角質を整え、滑らかな肌表面のキメを改善します。"
+          "desc": "角質を整え、滑らかな肌表面のキメを改善します。",
+          "image": "images/therapy/therapy4.jpg"
         },
         {
           "en": "PORE LASER",
           "name": "毛穴レーザー",
-          "desc": "広がった毛穴を引き締め、肌の弾力を回復させます。"
+          "desc": "広がった毛穴を引き締め、肌の弾力を回復させます。",
+          "image": "images/therapy/therapy5.jpg"
         }
       ],
       "recommendedTitle": "こんな方に傷跡治療をおすすめします",
@@ -455,7 +460,9 @@
           "title": "25 年にわたり縁を積み重ねた二人の院長が、ともに悩み精密に施術します。",
           "body": ""
         }
-      ]
+      ],
+      "reception": "images/clinic/reception.jpg",
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {

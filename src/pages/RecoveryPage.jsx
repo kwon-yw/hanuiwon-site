@@ -40,13 +40,16 @@ export default function RecoveryPage({ t }) {
         </div>
       </section>
 
-      <section className="section alt">
+      <section className="section dark">
         <div className="wrap">
           <h2 className="page-h2">{p.complexTitle}</h2>
           <p className="section-sub">{p.complexSubtitle}</p>
           <div className="cards">
             {p.complex.map((c) => (
               <article className="card" key={c.en}>
+                <div className="card-img">
+                  <img src={c.image} alt={c.name} loading="lazy" />
+                </div>
                 <p className="card-label">{c.en}</p>
                 <h3>{c.name}</h3>
                 <p>{c.desc}</p>

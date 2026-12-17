@@ -29,7 +29,11 @@ export default function LiftingPage({ t }) {
         </div>
       </section>
 
-      <section className="section alt">
+      <div className="impact-band">
+        <img src="images/treatments/handpieces.jpg" alt="" loading="lazy" />
+      </div>
+
+      <section className="section">
         <div className="wrap">
           <h2 className="page-h2">{p.duoTitle}</h2>
           <div className="cards duo">
@@ -46,7 +50,7 @@ export default function LiftingPage({ t }) {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section dark">
         <div className="wrap">
           <h2 className="page-h2">{p.exclusiveTitle}</h2>
           <p className="section-sub">{p.exclusiveSubtitle}</p>

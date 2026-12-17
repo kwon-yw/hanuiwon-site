@@ -41,7 +41,7 @@ export default function WartPage({ t }) {
         </div>
       </section>
 
-      <section className="section alt">
+      <section className="section alt dark">
         <div className="wrap">
           <h2 className="page-h2">{p.careTitle}</h2>
           <p className="section-sub">{p.careSubtitle}</p>

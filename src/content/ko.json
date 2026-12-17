@@ -326,27 +326,32 @@
         {
           "en": "SUBCISION",
           "name": "새살침",
-          "desc": "유착된 흉터 조직을 끊어내고 새살 재생을 유도합니다."
+          "desc": "유착된 흉터 조직을 끊어내고 새살 재생을 유도합니다.",
+          "image": "images/therapy/therapy1.jpg"
         },
         {
           "en": "PHARMACOPUNCTURE",
           "name": "새살약침",
-          "desc": "정제된 약침으로 피부 자생력 및 회복을 극대화합니다."
+          "desc": "정제된 약침으로 피부 자생력 및 회복을 극대화합니다.",
+          "image": "images/therapy/therapy2.jpg"
         },
         {
           "en": "SCAR LASER",
           "name": "흉터레이저",
-          "desc": "콜라겐 재생을 촉진하고 패인 흉터를 미세 박피합니다."
+          "desc": "콜라겐 재생을 촉진하고 패인 흉터를 미세 박피합니다.",
+          "image": "images/therapy/therapy3.jpg"
         },
         {
           "en": "PEELING",
           "name": "필링",
-          "desc": "각질을 정돈해 매끄러운 피부 표면 결을 개선합니다."
+          "desc": "각질을 정돈해 매끄러운 피부 표면 결을 개선합니다.",
+          "image": "images/therapy/therapy4.jpg"
         },
         {
           "en": "PORE LASER",
           "name": "모공레이저",
-          "desc": "넓어진 모공을 수축하고 피부 탄력을 복원합니다."
+          "desc": "넓어진 모공을 수축하고 피부 탄력을 복원합니다.",
+          "image": "images/therapy/therapy5.jpg"
         }
       ],
       "recommendedTitle": "이런 분들께 흉터 치료를 추천합니다",
@@ -456,7 +461,9 @@
           "title": "25년 동안 인연을 쌓아온 두 명의 원장이, 함께 고민하고 정밀하게 시술합니다.",
           "body": ""
         }
-      ]
+      ],
+      "reception": "images/clinic/reception.jpg",
+      "directorsImage": "images/clinic/directors.jpg"
     }
   },
   "bottom": {
