@@ -1,0 +1,467 @@
+{
+  "lang": "en",
+  "meta": {
+    "title": "Rodam Korean Medicine Clinic Hongdae Sinchon | Saesalchim · Cora Therapy",
+    "description": "Rodam Korean Medicine Clinic Hongdae Sinchon — 6F, Sangjin Building, 165 Yanghwa-ro, Mapo-gu, Seoul. Saesalchim Cora Therapy, acne & surgical scar treatment, Korean medicine dermatology. Consultation & booking."
+  },
+  "brand": {
+    "name": "The RODAM HongDae",
+    "short": "Rodam",
+    "branch": "HongDae Sinchon"
+  },
+  "links": {
+    "consult": "https://pf.kakao.com/_SfHxnu/chat",
+    "reserve": "https://booking.naver.com/booking/13/bizes/29799",
+    "youtube": "https://www.youtube.com/@hani_yangban"
+  },
+  "nav": {
+    "intro": "INTRO",
+    "clinic": "CLINIC",
+    "events": "EVENT",
+    "youtube": "YOUTUBE",
+    "lifting": "LIFTING",
+    "wart": "편평사마귀",
+    "recovery": "새살 RECOVERY",
+    "consult": "Consult"
+  },
+  "hero": {
+    "video": "",
+    "poster": "images/hero-poster.jpg",
+    "sets": [
+      {
+        "kicker": "CLINICAL PHILOSOPHY",
+        "title": "Saesal Lifting — rebuilding the skin's inner support layer",
+        "subtitle": "Ten years of Saesalchim at Rodam Hongdae, restoring the dermal structure. Built on accumulated data, we design beyond surface refinement — for deep elasticity and contour."
+      },
+      {
+        "kicker": "DIRECT CONSULTATION",
+        "title": "With a director's one-on-one consultation",
+        "subtitle": "A treatment plan tailored to your scar condition and skin."
+      }
+    ],
+    "cta1": "Book a 1:1 Consultation",
+    "cta2": "Reserve a Visit"
+  },
+  "intro": {
+    "title": "Rodam Korean Medicine Clinic Hongdae Sinchon",
+    "p1": "It begins where the skin has been studied for years. A clinic dedicated to acne and surgical scars and Korean medicine dermatology — Saesalchim and Cora Therapy release the adhesions inside depressed scars, letting the skin regenerate itself.",
+    "p2": "Two directors consult and treat in person, and share procedures and aftercare openly on our YouTube channel."
+  },
+  "doctors": [
+    {
+      "name": "Jung Sang-woo",
+      "title": "Director",
+      "photo": "images/doctor1.jpg",
+      "bio": "Dongguk University, Korean Medicine · Former director, Samcheok Public Health Center · Former director, Rodam Gangnam · Former director, Jeheung Clinic. Scars (Saesalchim · Cora Therapy), pigmentation, weight care."
+    },
+    {
+      "name": "Kang Chang-hoon",
+      "title": "Director",
+      "photo": "images/doctor2.jpg",
+      "bio": "Dongguk University, Korean Medicine · Former director, Danae Clinic · Former director, Haesol Clinic. Known for meticulous, detail-oriented Saesalchim scar treatment."
+    }
+  ],
+  "services": {
+    "title": "Treatments",
+    "subtitle": "Our core treatment areas. Details are explained during consultation.",
+    "items": [
+      {
+        "name": "Saesalchim Cora Therapy",
+        "desc": "Cross-needling releases adhesions inside depressed scars and guides skin regeneration. For acne, chickenpox and surgical scars."
+      },
+      {
+        "name": "Onda Lifting",
+        "desc": "Non-invasive lifting with microwaves — energy designed per area for cheek and jawline concerns."
+      },
+      {
+        "name": "Potenza",
+        "desc": "Microneedle RF — depth and modes adjusted for pores, texture and acne marks."
+      },
+      {
+        "name": "Korean Dermatology",
+        "desc": "Pigmentation, pores and texture managed together with herbal medicine, acupuncture and moxibustion."
+      },
+      {
+        "name": "Korean Weight Care",
+        "desc": "Healthy slimming with constitution-matched herbal medicine and acupuncture."
+      },
+      {
+        "name": "Korean Internal Medicine",
+        "desc": "Root-cause care for fatigue, digestion and autonomic symptoms."
+      }
+    ]
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Seasonal and limited-period events.",
+    "status": {
+      "active": "Now on",
+      "upcoming": "Upcoming",
+      "ended": "Ended"
+    }
+  },
+  "youtube": {
+    "title": "YouTube",
+    "subtitle": "Procedures and skin-care guidance on our YouTube channel.",
+    "more": "Watch on YouTube",
+    "empty": "No videos imported yet."
+  },
+  "visit": {
+    "title": "Visit Us",
+    "hoursTitle": "Hours",
+    "addressLabel": "Address",
+    "phoneLabel": "Tel",
+    "address": "6F, Sangjin Building, 165 Yanghwa-ro, Mapo-gu, Seoul",
+    "phoneParts": [
+      "02",
+      "322",
+      "4775"
+    ],
+    "hours": [
+      [
+        "Mon – Tue",
+        "10:00 – 19:00"
+      ],
+      [
+        "Wed",
+        "Closed"
+      ],
+      [
+        "Thu",
+        "14:00 – 21:00"
+      ],
+      [
+        "Fri",
+        "10:00 – 21:00"
+      ],
+      [
+        "Sat",
+        "10:00 – 17:00"
+      ]
+    ],
+    "ctaText": "For a quick pre-visit consultation, book a 1:1 chat."
+  },
+  "footer": {
+    "disclaimer": "Information on this page does not replace consultation or treatment.",
+    "copyright": "© 2026 Rodam Korean Medicine Clinic Hongdae Sinchon. All rights reserved."
+  },
+  "pages": {
+    "lifting": {
+      "kicker": "ITALY DEKA · ONDA LIFTING",
+      "title": "Less surface damage and pain — precisely filling only the elasticity and contour beneath.",
+      "subtitle": "Italy's DEKA 2.45GHz special microwave Coolwaves™ technology",
+      "image": "images/treatments/onda.jpg",
+      "whyTitle": "Why the ONDA at Rodam Hongdae?",
+      "whySubtitle": "Unlike conventional ultrasound or RF, 2.45GHz microwaves selectively remodel only the deep skin layers.",
+      "features": [
+        {
+          "label": "01 · MICROWAVE ENERGY",
+          "name": "2.45GHz special microwave",
+          "desc": "About 80% of the energy reaches the dermis directly, tidying unnecessary fat and reinforcing elasticity."
+        },
+        {
+          "label": "02 · CONTACT COOLING",
+          "name": "Sapphire contact cooling",
+          "desc": "An integrated cooling system keeps the epidermis cool — less pain and heat without anesthesia."
+        },
+        {
+          "label": "03 · DUAL DEPTH HANDPIECE",
+          "name": "3mm · 7mm dual-depth design",
+          "desc": "3mm and 7mm handpieces applied in combination, matched to the skin thickness of each area."
+        }
+      ],
+      "duoTitle": "Dual handpieces matched to per-area depth",
+      "duo": [
+        {
+          "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+          "name": "Shallow 3mm handpiece",
+          "tagline": "Dermal collagen remodeling · fine lines and elasticity",
+          "areas": "Eyes · forehead · smile lines · neck",
+          "effect": "Dermal density and elasticity without fat-loss concerns"
+        },
+        {
+          "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+          "name": "Deep 7mm handpiece",
+          "tagline": "Localized fat contouring · double chin and jawline",
+          "areas": "Double chin · deep cheek · jaw · temples",
+          "effect": "Tidies excess fat — a sleek V-line"
+        }
+      ],
+      "exclusiveTitle": "Rodam Hongdae's cheek-hollowing prevention, designed 1:1",
+      "exclusiveSubtitle": "Before treatment we diagnose facial structure and fat distribution, then allocate energy precisely per area.",
+      "exclusive": [
+        {
+          "no": "01",
+          "name": "Per-area fat thickness check",
+          "desc": "Photo-based check of hollowing under cheeks and cheekbones"
+        },
+        {
+          "no": "02",
+          "name": "3mm·7mm custom allocation",
+          "desc": "3mm for elastic areas, 7mm only for double chin and deep cheek"
+        },
+        {
+          "no": "03",
+          "name": "Director-designed 1:1 treatment",
+          "desc": "Precise handling tailored to each contour"
+        }
+      ],
+      "recommendedTitle": "Who is ONDA lifting recommended for?",
+      "recommended": [
+        "Double chin, deep cheeks and skin elasticity are concerns at once",
+        "Pain, swelling and downtime feel like a burden",
+        "You want contour refinement without cheek hollowing",
+        "You want immediate tightening before an important date"
+      ],
+      "cta": "Book an Onda Lifting consultation"
+    },
+    "wart": {
+      "kicker": "RODAM HONGDAE · VERRUCA PLANA",
+      "title": "Flat warts you thought were spots — removed cleanly, without scars",
+      "subtitle": "A skin lesion caused by HPV. Early diagnosis and preventing recurrence are key.",
+      "image": "images/treatments/wart.jpg",
+      "facts": [
+        {
+          "no": "01",
+          "label": "Cause",
+          "desc": "HPV virus entering through lowered immunity"
+        },
+        {
+          "no": "02",
+          "label": "Common areas",
+          "desc": "Starts around the eyes and cheeks, spreading to jaw, neck and body"
+        },
+        {
+          "no": "03",
+          "label": "Early treatment",
+          "desc": "Contagious and prone to recurrence — remove early"
+        },
+        {
+          "no": "04",
+          "label": "1:1 custom plan",
+          "desc": "Director-diagnosed, scar-minimizing precise treatment"
+        }
+      ],
+      "laserTitle": "Custom removal that protects surrounding skin",
+      "laserSubtitle": "A 1:1 laser approach chosen delicately by lesion type",
+      "lasers": [
+        {
+          "badge": "Precise surface ablation · 2940nm",
+          "name": "Er:YAG laser",
+          "desc": "Shaves only the lesion, thin and precise, minimizing heat damage around it.",
+          "feature": "Minimal heat damage and redness",
+          "fit": "Thin, delicate flat warts"
+        },
+        {
+          "badge": "Stable ablation · hemostasis · 10600nm",
+          "name": "CO₂ laser",
+          "desc": "Precise vaporization with micro-vessel hemostasis and disinfection.",
+          "feature": "Precise vaporization and hemostasis",
+          "fit": "Raised skin tags, seborrheic keratosis"
+        }
+      ],
+      "laserNote": "The director examines your face in person, then designs the optimal mix — Er:YAG alone, CO₂ alone, or dual — based on lesion depth and distribution.",
+      "careTitle": "An immune-care system that thinks about recurrence",
+      "careSubtitle": "Beyond removal, we design post-treatment recovery and recurrence prevention together.",
+      "care": [
+        {
+          "badge": "01 · Scar minimization",
+          "name": "Saesal pharmacopuncture",
+          "desc": "Needle stimulation and refined pharmacopuncture strengthen self-repair — smooth texture without dents or pigmentation."
+        },
+        {
+          "badge": "02 · Recurrence prevention",
+          "name": "PDT immune therapy",
+          "desc": "A photosensitizer and specific wavelengths suppress latent virus activity and raise the skin's own immunity."
+        },
+        {
+          "badge": "03 · Soothing · regeneration",
+          "name": "Bellalux LED",
+          "desc": "Special light speeds recovery of damaged cells, quickly calming redness and irritation."
+        }
+      ],
+      "cta": "Book a flat wart consultation"
+    },
+    "recovery": {
+      "kicker": "SAESAL RECOVERY",
+      "title": "Depressed scars — not shaved away, but filled with the skin's own strength.",
+      "subtitle": "The authentic know-how of Saesalchim Cora Therapy since 2006 · 10+ years of clinical experience, 10,000+ patient data",
+      "processTitle": "The 3-step Saesal RECOVERY process",
+      "steps": [
+        {
+          "label": "STEP 01 · REGENERATION",
+          "name": "Fill the scar with new skin"
+        },
+        {
+          "label": "STEP 02 · REMODELING",
+          "name": "Tidy the tissue around it"
+        },
+        {
+          "label": "STEP 03 · RESURFACING",
+          "name": "Refine the surface smooth"
+        }
+      ],
+      "typesTitle": "Old, deep, depressed scars — don't give up.",
+      "typesSubtitle": "Different causes and shapes call for different angles and depths of treatment.",
+      "types": [
+        {
+          "name": "Acne scars",
+          "shape": "Icepick · boxcar · rolling",
+          "desc": "From deep pits to sharply edged scars, we delicately release the adhered dermis."
+        },
+        {
+          "name": "Chickenpox · shingles scars",
+          "shape": "Depressed · round",
+          "desc": "We reduce the step-off of round, deep childhood scars so they fill naturally."
+        },
+        {
+          "name": "Surgical · trauma scars",
+          "shape": "Incision · suture · nail marks",
+          "desc": "Fibrotic, hardened tissue is precisely dissected to thin the scar's trace."
+        }
+      ],
+      "complexTitle": "5 COMPLEX THERAPIES",
+      "complexSubtitle": "Custom complex care — a multi-angle design that solves scars and pores at once.",
+      "complex": [
+        {
+          "en": "SUBCISION",
+          "name": "Saesalchim",
+          "desc": "Cuts through adhered scar tissue and induces new skin regeneration."
+        },
+        {
+          "en": "PHARMACOPUNCTURE",
+          "name": "Saesal pharmacopuncture",
+          "desc": "Refined pharmacopuncture maximizes self-repair and recovery."
+        },
+        {
+          "en": "SCAR LASER",
+          "name": "Scar laser",
+          "desc": "Promotes collagen regeneration and micro-ablates depressed scars."
+        },
+        {
+          "en": "PEELING",
+          "name": "Peeling",
+          "desc": "Tidies keratin for a smoother surface texture."
+        },
+        {
+          "en": "PORE LASER",
+          "name": "Pore laser",
+          "desc": "Contracts enlarged pores and restores elasticity."
+        }
+      ],
+      "recommendedTitle": "Who is scar treatment recommended for?",
+      "recommended": [
+        "Deep acne scars that creams or lasers haven't improved",
+        "Sunken, uneven scars on the cheeks or temples",
+        "Pitted, depressed scars on the nose",
+        "Complex dented scars across both cheeks"
+      ],
+      "cta": "Book a Saesalchim consultation"
+    },
+    "clinic": {
+      "kicker": "ABOUT CLINIC",
+      "title": "Rodam Korean Medicine Clinic Hongdae Sinchon",
+      "subtitle": "Deep expertise in Saesalchim and Cora Therapy. With delicate hands that awaken the skin's own regeneration, we accompany healthy change — from scar recovery to elastic lifting.",
+      "doctorsTitle": "Medical Team",
+      "doctorsSubtitle": "Two directors with 25 years of shared practice — thinking together, treating precisely.",
+      "doctors": [
+        {
+          "name": "Jung Sang-woo",
+          "title": "Director",
+          "photo": "images/doctor1.jpg",
+          "quote": "We start the scar restoration you hope for with trust — through consultation and diagnosis — and promise meticulous treatment for your future happiness.",
+          "history": [
+            "Director, Rodam Hongdae Sinchon",
+            "Former director, Rodam Gangnam",
+            "Former director, Jeheung Clinic",
+            "Former head, Samcheok Public Health Center (Korean medicine)",
+            "Dongguk University, Korean Medicine"
+          ]
+        },
+        {
+          "name": "Kang Chang-hoon",
+          "title": "Director",
+          "photo": "images/doctor2.jpg",
+          "quote": "Until even the scars left in your heart are healed, we will always be part of your treatment journey.",
+          "history": [
+            "Director, Rodam Hongdae Sinchon",
+            "Former director, Danae Clinic",
+            "Former director, Haesol Clinic",
+            "Dongguk University, Korean Medicine"
+          ]
+        }
+      ],
+      "galleryTitle": "Inside the Clinic",
+      "gallery": [
+        "images/clinic/interior1.jpg",
+        "images/clinic/interior2.jpg",
+        "images/clinic/interior3.jpg",
+        "images/clinic/interior4.jpg",
+        "images/clinic/interior5.jpg",
+        "images/clinic/interior6.jpg"
+      ],
+      "cta": "Book a consultation",
+      "story": [
+        {
+          "kicker": "CLINICAL PHILOSOPHY",
+          "title": "Saesal Lifting — rebuilding the skin's inner support layer",
+          "body": "Ten years of Saesalchim at Rodam Hongdae, restoring dermal structure. Built on accumulated data, we design beyond surface refinement — for deep elasticity and contour.",
+          "bg": "silk"
+        },
+        {
+          "kicker": "RODAM HONGDAE · LIFTING",
+          "title": "Why lifting at a Korean medicine clinic? Because we know skin best.",
+          "body": "Not just pulling the surface — elasticity that fills from within.",
+          "items": [
+            "Skin regeneration know-how — years of restorative treatment experience",
+            "1:1 director-led design — energy matched to each area's thickness and sag",
+            "Tailored laser treatment — Onda, Ulthera and more, matched to your skin"
+          ]
+        },
+        {
+          "kicker": "RODAM HONGDAE · DUAL LASER",
+          "title": "Flat warts, skin tags, milia — removed cleanly with dual lasers",
+          "body": "Rodam Hongdae's custom dual-laser removal solution.",
+          "items": [
+            "Lesions — flat warts · skin tags · milia",
+            "Dual laser — precise removal with Er:YAG + CO₂",
+            "Key advantage — minimal damage to surrounding tissue, scar-free recovery"
+          ]
+        },
+        {
+          "kicker": "3-STEP RECOVERY PROTOCOL",
+          "title": "Raising new skin, in three steps",
+          "body": "A 3-step restoration protocol that awakens the skin's own regeneration.",
+          "items": [
+            "01 Fill — release adhesions beneath the scar and fill it with new skin",
+            "02 Remodel — soften and tidy the hardened tissue around it",
+            "03 Refine — finish by smoothing the surface step-off"
+          ]
+        },
+        {
+          "kicker": "COMPLEX THERAPY",
+          "title": "5 COMPLEX THERAPIES — custom combined care",
+          "body": "A multi-angle combined design that solves scars and pores at once.",
+          "items": [
+            "Saesalchim — cuts adhered scar tissue, inducing regeneration",
+            "Saesal pharmacopuncture — maximizes self-repair and recovery",
+            "Scar laser — collagen boost and micro-ablation of depressed scars",
+            "Peeling — keratin care for smoother surface texture",
+            "Pore laser — contracts enlarged pores, restores elasticity"
+          ]
+        },
+        {
+          "kicker": "RODAM MEDICAL TEAM",
+          "title": "Two directors, 25 years of shared practice — thinking together, treating precisely.",
+          "body": ""
+        }
+      ]
+    }
+  },
+  "bottom": {
+    "call": "Call",
+    "kakao": "Kakao Chat",
+    "naver": "Naver Booking",
+    "youtube": "YouTube"
+  }
+}

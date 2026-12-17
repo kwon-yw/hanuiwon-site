@@ -19,16 +19,19 @@
     "clinic": "CLINIC",
     "events": "EVENT",
     "youtube": "YOUTUBE",
-    "consult": "申请咨询"
+    "consult": "申请咨询",
+    "lifting": "LIFTING",
+    "wart": "편평사마귀",
+    "recovery": "새살 RECOVERY"
   },
   "hero": {
     "video": "",
     "poster": "images/hero-poster.jpg",
     "sets": [
       {
-        "kicker": "RODAM CLINIC",
-        "title": "新肉针·Cora Therapy 的起点",
-        "subtitle": "专注痤疮·手术疤痕与韩方皮肤诊疗的로담한의원弘大新村院。"
+        "kicker": "CLINICAL PHILOSOPHY",
+        "title": "重建肌肤深层支持结构的新肉提升",
+        "subtitle": "以新肉针引领真皮组织修复的弘大로담한의원十年经验，基于积累的数据，超越表面纹理改善，统一设计深层弹性与轮廓。"
       },
       {
         "kicker": "DIRECT CONSULTATION",
@@ -141,5 +144,324 @@
   "footer": {
     "disclaimer": "本页医疗信息仅供参考，不能替代咨询或诊疗。",
     "copyright": "© 2026 로담한의원 홍대신촌점. All rights reserved."
+  },
+  "pages": {
+    "lifting": {
+      "kicker": "ITALY DEKA · ONDA LIFTING",
+      "title": "减少表皮损伤与疼痛负担，只精准填满肌肤深层的弹性与轮廓。",
+      "subtitle": "意大利 DEKA 2.45GHz 特殊微波 Coolwaves™ 技术",
+      "image": "images/treatments/onda.jpg",
+      "whyTitle": "为什么选择로담한의원弘大店的温达(ONDA)？",
+      "whySubtitle": "与现有超声·射频不同，以 2.45GHz 特殊微波只对深层肌肤进行选择性感肤重塑。",
+      "features": [
+        {
+          "label": "01 · MICROWAVE ENERGY",
+          "name": "2.45GHz 特殊微波",
+          "desc": "约 80% 的能量直达真皮层，整理多余脂肪并强化弹性。"
+        },
+        {
+          "label": "02 · CONTACT COOLING",
+          "name": "蓝宝石接触冷却",
+          "desc": "一体化冷却系统保持表皮凉爽，无需麻醉即可将疼痛与灼热感降至最低。"
+        },
+        {
+          "label": "03 · DUAL DEPTH HANDPIECE",
+          "name": "3mm · 7mm 定制双头设计",
+          "desc": "根据部位皮肤厚度交替应用 3mm 与 7mm 手柄，塑造精致脸型。"
+        }
+      ],
+      "duoTitle": "按部位深度定制的双头手柄",
+      "duo": [
+        {
+          "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+          "name": "Shallow 3mm 手柄",
+          "tagline": "真皮胶原蛋白重塑 · 集中改善细纹与弹性",
+          "areas": "眼周 · 苹果肌 · 法令纹周边 · 颈部",
+          "effect": "无脂肪减少负担，强化真皮密度与弹性"
+        },
+        {
+          "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+          "name": "Deep 7mm 手柄",
+          "tagline": "局部脂肪塑形 · 改善双下巴与松弛下颌线",
+          "areas": "双下巴 · 深层脸颊 · 下颌 · 鬓角",
+          "effect": "整理多余脂肪 · 完成利落的 V 轮廓"
+        }
+      ],
+      "exclusiveTitle": "로담弘大店独有的防脸颊凹陷 1:1 设计",
+      "exclusiveSubtitle": "术前诊断面部骨架与脂肪分布，精准分配各部位能量。",
+      "exclusive": [
+        {
+          "no": "01",
+          "name": "按部位脂肪厚度诊断",
+          "desc": "照片检查脸颊·颧骨下方凹陷部位"
+        },
+        {
+          "no": "02",
+          "name": "3mm·7mm 定制分配",
+          "desc": "弹性部位用 3mm，仅双下巴·深层脸颊用 7mm"
+        },
+        {
+          "no": "03",
+          "name": "院长 1:1 亲自设计",
+          "desc": "根据个人轮廓进行精细操作施术"
+        }
+      ],
+      "recommendedTitle": "推荐以下人群选择温达(ONDA)提升",
+      "recommended": [
+        "双下巴·深层脸颊与皮肤弹性同时令人困扰者",
+        "觉得疼痛、肿胀与恢复期负担较重者",
+        "希望不造成脸颊凹陷、自然整理轮廓者",
+        "临近重要日程，希望立即紧致者"
+      ],
+      "cta": "申请温达提升咨询"
+    },
+    "wart": {
+      "kicker": "RODAM HONGDAE · VERRUCA PLANA",
+      "title": "以为是斑点的扁平疣，无疤痕干净去除",
+      "subtitle": "由人乳头瘤病毒（HPV）引起的皮肤病变，关键在于早期诊断与防止复发。",
+      "image": "images/treatments/wart.jpg",
+      "facts": [
+        {
+          "no": "01",
+          "label": "发生原因",
+          "desc": "免疫力低下导致的 HPV 病毒侵入"
+        },
+        {
+          "no": "02",
+          "label": "主要部位",
+          "desc": "从眼周·脸颊开始，扩散至下颌·颈部乃至全身"
+        },
+        {
+          "no": "03",
+          "label": "早期治疗",
+          "desc": "传染性与复发可能性高，须尽早去除"
+        },
+        {
+          "no": "04",
+          "label": "1:1 定制设计",
+          "desc": "院长亲自诊断后，进行最小化疤痕的精细施术"
+        }
+      ],
+      "laserTitle": "减少周边皮肤损伤的定制去除",
+      "laserSubtitle": "根据病变特性精细选择的 1:1 激光治疗",
+      "lasers": [
+        {
+          "badge": "表层精细磨削 · 2940nm",
+          "name": "Er:YAG 激光",
+          "desc": "只对病变部位进行轻薄精细磨削，最小化周边热损伤。",
+          "feature": "热损伤·泛红最小化",
+          "fit": "薄而细腻的扁平疣"
+        },
+        {
+          "badge": "稳定磨削·止血 · 10600nm",
+          "name": "CO₂ 激光",
+          "desc": "精细气化的同时实现微血管止血与消毒效果。",
+          "feature": "精准气化与止血作用",
+          "fit": "隆起的肉刺·脂溢性角化"
+        }
+      ],
+      "laserNote": "院长亲自检查面部状态后，根据病变的深度与分布，设计 Er:YAG 单独、CO₂ 单独或双激光并行的最佳组合。",
+      "careTitle": "考虑复发在内的免疫管理系统",
+      "careSubtitle": "超越病变去除，一同设计治疗后皮肤修复与复发预防。",
+      "care": [
+        {
+          "badge": "01 · 疤痕最小化",
+          "name": "新肉药针",
+          "desc": "以针刺激与精制药针强化自愈力，无凹痕或色素痕迹地恢复细腻肤质。"
+        },
+        {
+          "badge": "02 · 复发预防",
+          "name": "PDT 免疫治疗",
+          "desc": "以光敏剂与特定波长光线抑制潜伏病毒活动，提升皮肤自身免疫力预防复发。"
+        },
+        {
+          "badge": "03 · 舒缓·再生",
+          "name": "벨라룩스 LED",
+          "desc": "以特殊光线照射促进受损细胞修复，快速缓解术后泛红与刺激。"
+        }
+      ],
+      "cta": "申请扁平疣咨询"
+    },
+    "recovery": {
+      "kicker": "SAESAL RECOVERY",
+      "title": "凹陷疤痕不切除，以肌肤本原的力量长出新肌。",
+      "subtitle": "始于 2006 年的新肉针 Cora Therapy 正统经验 · 10 年以上临床经验与超过 10,000 例诊疗数据",
+      "processTitle": "新肌 RECOVERY 三阶段流程",
+      "steps": [
+        {
+          "label": "STEP 01 · REGENERATION",
+          "name": "为疤痕注入新肌"
+        },
+        {
+          "label": "STEP 02 · REMODELING",
+          "name": "整理疤痕周边组织"
+        },
+        {
+          "label": "STEP 03 · RESURFACING",
+          "name": "打磨出光滑表面"
+        }
+      ],
+      "typesTitle": "陈旧而深陷的疤痕，请不要放弃。",
+      "typesSubtitle": "疤痕的成因与形态不同，治疗的角度与深度也应不同。",
+      "types": [
+        {
+          "name": "痤疮疤痕",
+          "shape": "冰锥型 · 箱车型 · 滚动型",
+          "desc": "从深陷疤痕到边界清晰的疤痕，细腻松解粘连的真皮层。"
+        },
+        {
+          "name": "水痘·带状疱疹疤痕",
+          "shape": "凹陷型 · 圆形疤痕",
+          "desc": "缩小幼时形成的圆形深陷疤痕落差，使其自然填平。"
+        },
+        {
+          "name": "整形·手术·外伤疤痕",
+          "shape": "切开 · 缝合 · 指甲痕迹",
+          "desc": "精细剥离纤维化粘连的坚硬组织，淡化疤痕痕迹。"
+        }
+      ],
+      "complexTitle": "5 COMPLEX THERAPIES",
+      "complexSubtitle": "定制复合治疗 — 以多角度复合设计同时解决疤痕与毛孔问题。",
+      "complex": [
+        {
+          "en": "SUBCISION",
+          "name": "新肉针",
+          "desc": "切断粘连的疤痕组织，诱导新肌再生。"
+        },
+        {
+          "en": "PHARMACOPUNCTURE",
+          "name": "新肉药针",
+          "desc": "以精制药针最大化皮肤自愈力与恢复。"
+        },
+        {
+          "en": "SCAR LASER",
+          "name": "疤痕激光",
+          "desc": "促进胶原蛋白再生，微剥脱凹陷疤痕。"
+        },
+        {
+          "en": "PEELING",
+          "name": "焕肤",
+          "desc": "整理角质，改善光滑的皮肤表面纹理。"
+        },
+        {
+          "en": "PORE LASER",
+          "name": "毛孔激光",
+          "desc": "收缩扩大的毛孔，恢复皮肤弹性。"
+        }
+      ],
+      "recommendedTitle": "推荐以下人群进行疤痕治疗",
+      "recommended": [
+        "化妆品或激光治疗也难以改善的深陷痤疮疤痕困扰者",
+        "脸颊或太阳穴有凹陷起伏疤痕者",
+        "鼻部有针扎样凹陷疤痕者",
+        "两颊有复合型凹陷疤痕者"
+      ],
+      "cta": "申请新肉针咨询"
+    },
+    "clinic": {
+      "kicker": "ABOUT CLINIC",
+      "title": "로담한의원 弘大新村院",
+      "subtitle": "新肉针·Cora Therapy 的深厚经验，로담한의원弘大新村院。以唤醒皮肤本原再生力的细腻之手，陪伴您从疤痕修复到弹性提升的健康蜕变。",
+      "doctorsTitle": "医疗团队介绍",
+      "doctorsSubtitle": "25 年来积累深厚缘分的两位院长，一起商议并精准施术。",
+      "doctors": [
+        {
+          "name": "정상우",
+          "title": "代表院长",
+          "photo": "images/doctor1.jpg",
+          "quote": "通过咨询与诊断，以信任开启患者所期望的疤痕新肌修复，并以细致的施术带来未来的幸福。",
+          "history": [
+            "现 로담한의원 弘大新村院 代表院长",
+            "前 로담한의원 江南店 院长",
+            "前 제흥한의원 院长",
+            "前 三陟市保健所 韩医科诊疗院长",
+            "东国大学韩医学系毕业"
+          ]
+        },
+        {
+          "name": "강창훈",
+          "title": "代表院长",
+          "photo": "images/doctor2.jpg",
+          "quote": "直到留在心中的疤痕都被治愈，我们始终陪伴您的疤痕治疗旅程。",
+          "history": [
+            "现 로담한의원 弘大新村院 代表院长",
+            "前 다나은한의원 院长",
+            "前 해솔한의원 院长",
+            "东国大学韩医学系毕业"
+          ]
+        }
+      ],
+      "galleryTitle": "클리닉 둘러보기",
+      "gallery": [
+        "images/clinic/interior1.jpg",
+        "images/clinic/interior2.jpg",
+        "images/clinic/interior3.jpg",
+        "images/clinic/interior4.jpg",
+        "images/clinic/interior5.jpg",
+        "images/clinic/interior6.jpg"
+      ],
+      "cta": "申请咨询",
+      "story": [
+        {
+          "kicker": "CLINICAL PHILOSOPHY",
+          "title": "重建肌肤深层支持结构的新肉提升",
+          "body": "以新肉针引领真皮组织修复的弘大로담한의원十年经验，基于积累的数据，超越表面纹理改善，统一设计深层弹性与轮廓。",
+          "bg": "silk"
+        },
+        {
+          "kicker": "RODAM HONGDAE · LIFTING",
+          "title": "为什么在韩医馆做提升？因为我们最懂皮肤",
+          "body": "不是只提拉表面，而是从肌肤内部充实的弹性。",
+          "items": [
+            "皮肤再生经验 — 长期再生治疗积累的深厚功底",
+            "1:1 院长专属设计 — 按部位皮肤厚度与松弛定制能量",
+            "定制激光治疗 — 温达、超声刀等精准匹配"
+          ]
+        },
+        {
+          "kicker": "RODAM HONGDAE · DUAL LASER",
+          "title": "扁平疣·肉刺·栗丘疹，双激光无痕净除",
+          "body": "弘大로담한의원定制双激光复合去除方案。",
+          "items": [
+            "目标病变 — 扁平疣 · 肉刺 · 栗丘疹",
+            "双激光 — Er:YAG + CO₂ 定制复合精准去除",
+            "核心优势 — 最小化周边正常组织损伤，无疤痕恢复"
+          ]
+        },
+        {
+          "kicker": "3-STEP RECOVERY PROTOCOL",
+          "title": "长出新肌，三阶段",
+          "body": "唤醒皮肤本原再生力的三阶段修复流程。",
+          "items": [
+            "01 填充 — 松解凹陷疤痕下部的粘连，注入新肌",
+            "02 重塑 — 柔化整理疤痕周边的坚硬组织",
+            "03 打磨 — 将表面落差打磨至平滑完成"
+          ]
+        },
+        {
+          "kicker": "COMPLEX THERAPY",
+          "title": "5 COMPLEX THERAPIES — 定制复合治疗",
+          "body": "以多角度复合设计同时解决疤痕与毛孔问题。",
+          "items": [
+            "新肉针 — 切断粘连疤痕组织，诱导新肌再生",
+            "新肉药针 — 精制药针最大化自愈与恢复",
+            "疤痕激光 — 促进胶原再生，微剥脱凹陷疤痕",
+            "焕肤 — 整理角质，改善光滑肤质",
+            "毛孔激光 — 收缩毛孔，恢复弹性"
+          ]
+        },
+        {
+          "kicker": "RODAM MEDICAL TEAM",
+          "title": "25 年来积累深厚缘分的两位院长，一起商议、精准施术。",
+          "body": ""
+        }
+      ]
+    }
+  },
+  "bottom": {
+    "call": "电话",
+    "kakao": "Kakao咨询",
+    "naver": "Naver预约",
+    "youtube": "YouTube"
   }
 }

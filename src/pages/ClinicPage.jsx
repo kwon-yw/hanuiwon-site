@@ -1,0 +1,115 @@
+import { useEffect, useRef, useState } from 'react'
+
+/** 스크롤 진입 시 자연스럽게 등장 (애플식 프레젠테이션 톤) */
+function Reveal({ children, className = '', delay = 0 }) {
+  const ref = useRef(null)
+  const [inView, setInView] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return undefined
+    if (typeof IntersectionObserver === 'undefined') {
+      setInView(true)
+      return undefined
+    }
+    const io = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            setInView(true)
+            io.disconnect()
+          }
+        }),
+      { threshold: 0.2 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  return (
+    <div
+      ref={ref}
+      className={`reveal ${inView ? 'in' : ''} ${className}`.trim()}
+      style={delay ? { transitionDelay: `${delay}ms` } : undefined}
+    >
+      {children}
+    </div>
+  )
+}
+
+export default function ClinicPage({ t }) {
+  const p = t.pages.clinic
+  return (
+    <main className="page">
+      {p.story.map((s, i) => (
+        <section
+          key={i}
+          className={`story${s.bg === 'silk' ? ' story-silk' : ''}${s.image ? ' story-split' : ''}`}
+        >
+          {s.image && (
+            <div className="story-img" aria-hidden="true">
+              <img src={s.image} alt="" loading="lazy" />
+            </div>
+          )}
+          <div className="wrap story-inner">
+            <Reveal>
+              <p className="page-kicker">{s.kicker}</p>
+              <h2 className="story-title">{s.title}</h2>
+              {s.body && <p className="story-body">{s.body}</p>}
+            </Reveal>
+            {s.items && (
+              <ul className="story-items">
+                {s.items.map((it, j) => (
+                  <li key={j}>
+                    <Reveal delay={j * 130}>{it}</Reveal>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      ))}
+
+      <section className="section">
+        <div className="wrap">
+          <h2 className="page-h2">{p.doctorsTitle}</h2>
+          <p className="section-sub">{p.doctorsSubtitle}</p>
+          <div className="doctors">
+            {p.doctors.map((d) => (
+              <div className="doctor" key={d.name}>
+                <div className="doctor-photo">
+                  <img src={d.photo} alt={d.name} loading="lazy" onError={(e) => e.currentTarget.remove()} />
+                </div>
+                <div className="doctor-info">
+                  <p className="doctor-name">
+                    {d.name} <span className="doctor-role">{d.title}</span>
+                  </p>
+                  <p className="doctor-quote">“{d.quote}”</p>
+                  <ul className="doctor-history">
+                    {d.history.map((h) => (
+                      <li key={h}>{h}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section alt">
+        <div className="wrap">
+          <h2 className="page-h2">{p.galleryTitle}</h2>
+          <div className="gallery">
+            {p.gallery.map((src, i) => (
+              <img key={src} src={src} alt={`${p.galleryTitle} ${i + 1}`} loading="lazy" />
+            ))}
+          </div>
+          <div className="page-cta">
+            <a className="btn btn-primary" href={t.links.consult} target="_blank" rel="noopener">
+              {p.cta}
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  )
+}

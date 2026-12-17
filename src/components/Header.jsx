@@ -1,7 +1,48 @@
-import { Link } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, NavLink } from 'react-router-dom'
+import { LANG_CODES, LANG_NAMES, LOCALES } from '../i18n.js'
 import { scrollToSelector } from '../utils.js'
 
-const SECTIONS = ['intro', 'clinic', 'events', 'youtube']
+const MENU = [
+  { to: '/lifting', key: 'lifting' },
+  { to: '/wart', key: 'wart' },
+  { to: '/recovery', key: 'recovery' },
+  { to: '/clinic', key: 'clinic' },
+]
+
+function LangDropdown({ lang }) {
+  const [open, setOpen] = useState(false)
+  const ref = useRef(null)
+  useEffect(() => {
+    const close = (e) => {
+      if (ref.current && !ref.current.contains(e.target)) setOpen(false)
+    }
+    document.addEventListener('click', close)
+    return () => document.removeEventListener('click', close)
+  }, [])
+  return (
+    <div className="lang-dd" ref={ref}>
+      <button type="button" className="lang-dd-btn" onClick={() => setOpen(!open)} aria-expanded={open}>
+        {LANG_CODES[lang]} <span aria-hidden="true">▾</span>
+      </button>
+      {open && (
+        <div className="lang-dd-menu" role="menu">
+          {Object.keys(LANG_CODES).map((code) => (
+            <Link
+              key={code}
+              to={code === 'ko' ? '/' : `/${code}`}
+              role="menuitem"
+              className={code === lang ? 'on' : ''}
+              onClick={() => setOpen(false)}
+            >
+              <b>{LANG_CODES[code]}</b> {LANG_NAMES[code]}
+            </Link>
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
 
 export default function Header({ t, lang }) {
   return (
@@ -10,24 +51,17 @@ export default function Header({ t, lang }) {
         <Link className="brand" to="/" aria-label="홈">
           <img className="brand-logo" src="images/logo.svg" alt="로담한의원" />
           <span className="brand-divider" aria-hidden="true" />
-          <span className="brand-branch">{t.brand.branch}</span>
+          <span className="brand-name">{t.brand.name}</span>
         </Link>
         <nav className="main-nav" aria-label="주 메뉴">
-          {SECTIONS.map((id) => (
-            <button key={id} type="button" onClick={() => scrollToSelector('#' + id)}>
-              {t.nav[id]}
-            </button>
+          {MENU.map((m) => (
+            <NavLink key={m.to} to={m.to} className={({ isActive }) => (isActive ? 'on' : '')}>
+              {t.nav[m.key]}
+            </NavLink>
           ))}
         </nav>
         <div className="header-actions">
-          <div className="lang-switch" role="group" aria-label="언어 선택">
-            <Link to="/" className={lang === 'ko' ? 'active' : ''}>한</Link>
-            <Link to="/zh" className={lang === 'zh' ? 'active' : ''}>中</Link>
-            <Link to="/ja" className={lang === 'ja' ? 'active' : ''}>日</Link>
-          </div>
-          <a className="btn btn-primary btn-sm" href={t.links.consult} target="_blank" rel="noopener">
-            {t.nav.consult}
-          </a>
+          <LangDropdown lang={lang} />
         </div>
       </div>
     </header>
