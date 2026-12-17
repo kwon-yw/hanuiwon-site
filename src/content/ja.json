@@ -406,61 +406,6 @@
         "images/clinic/interior6.jpg"
       ],
       "cta": "相談申し込み",
-      "story": [
-        {
-          "kicker": "CLINICAL PHILOSOPHY",
-          "title": "肌の内側の支持層を立てる新肉リフティング",
-          "body": "新肉鍼で真皮組織の回復を導いてきた弘大ロダム韓医院の10年。蓄積されたデータをもとに、表面のキメ改善を超えて、深い弾力とラインまで統合設計します。",
-          "bg": "silk"
-        },
-        {
-          "kicker": "RODAM HONGDAE · LIFTING",
-          "title": "なぜ韓医院のリフティング？ 肌を一番知っているから",
-          "body": "表面を引っ張るだけではなく、肌の内側から満たす弾力。",
-          "items": [
-            "肌再生のノウハウ — 長年の再生治療で培った経験",
-            "1:1 院長担当設計 — 部位ごとの皮膚の厚さ・たるみに合わせたエネルギー",
-            "オーダーメイドレーザー — オンダ・ウルセラなど、肌に合った精密施術"
-          ]
-        },
-        {
-          "kicker": "RODAM HONGDAE · DUAL LASER",
-          "title": "扁平疣贅・イボ・ミリウムも、デュアルレーザーで痕なくきれいに",
-          "body": "弘大ロダム韓医院のオーダーメイドデュアルレーザー除去ソリューション。",
-          "items": [
-            "対象病変 — 扁平疣贅 · イボ · ミリウム",
-            "デュアルレーザー — Er:YAG + CO₂ の複合精密除去",
-            "特徴 — 周囲の正常組織への損傷を最小化し、傷跡の心なく回復"
-          ]
-        },
-        {
-          "kicker": "3-STEP RECOVERY PROTOCOL",
-          "title": "新しい肌を満たす、3 段階",
-          "body": "肌本来の再生力を目覚めさせる 3 段階の回復プロトコル。",
-          "items": [
-            "01 充填 — くぼみ傷の下部の癒着をほどき、新肌を満たします",
-            "02 リモデリング — 傷の周囲の硬い組織を柔らかく整えます",
-            "03 仕上げ — 表面の段差を滑らかに整えて完成させます"
-          ]
-        },
-        {
-          "kicker": "COMPLEX THERAPY",
-          "title": "5 COMPLEX THERAPIES — オーダーメイド複合治療",
-          "body": "肌の状態に合わせた多角的な複合設計で、傷跡と毛穴を同時に解決します。",
-          "items": [
-            "新肉鍼 — 癒着した傷跡組織を切り離し再生を誘導",
-            "新肉薬鍼 — 精製薬鍼で自生力と回復を最大化",
-            "傷跡レーザー — コラーゲン再生促進と微細ピーリング",
-            "ピーリング — 角質を整え滑らかなキメへ",
-            "毛穴レーザー — 広がった毛穴を引き締め弾力を回復"
-          ]
-        },
-        {
-          "kicker": "RODAM MEDICAL TEAM",
-          "title": "25 年にわたり縁を積み重ねた二人の院長が、ともに悩み精密に施術します。",
-          "body": ""
-        }
-      ],
       "reception": "images/clinic/reception.jpg",
       "directorsImage": "images/clinic/directors.jpg",
       "receptionWide": "images/clinic/reception-wide.jpg"
@@ -471,5 +416,98 @@
     "kakao": "Kakao相談",
     "naver": "Naver予約",
     "youtube": "YouTube"
+  },
+  "main": {
+    "sections": [
+      {
+        "kicker": "CLINICAL PHILOSOPHY",
+        "title": "肌の内側の支持層を立てる新肉リフティング",
+        "body": "新肉鍼で真皮組織の回復を導いてきた弘大ロダム韓医院の10年。蓄積されたデータをもとに、表面のキメ改善を超えて、深い弾力とラインまで統合設計します。",
+        "bg": "silk",
+        "type": "statement"
+      },
+      {
+        "kicker": "RODAM HONGDAE · LIFTING",
+        "title": "なぜ韓医院のリフティング？ 肌を一番知っているから",
+        "body": "表面を引っ張るだけではなく、肌の内側から満たす弾力。",
+        "items": [
+          "肌再生のノウハウ — 長年の再生治療で培った経験",
+          "1:1 院長担当設計 — 部位ごとの皮膚の厚さ・たるみに合わせたエネルギー",
+          "オーダーメイドレーザー — オンダ・ウルセラなど、肌に合った精密施術"
+        ],
+        "type": "split",
+        "image": "images/hero-model.jpg"
+      },
+      {
+        "kicker": "RODAM HONGDAE · DUAL LASER",
+        "title": "扁平疣贅・イボ・ミリウムも、デュアルレーザーで痕なくきれいに",
+        "body": "弘大ロダム韓医院のオーダーメイドデュアルレーザー除去ソリューション。",
+        "items": [
+          "対象病変 — 扁平疣贅 · イボ · ミリウム",
+          "デュアルレーザー — Er:YAG + CO₂ の複合精密除去",
+          "特徴 — 周囲の正常組織への損傷を最小化し、傷跡の心なく回復"
+        ],
+        "type": "split",
+        "flip": true,
+        "image": "images/main-skin.jpg"
+      },
+      {
+        "kicker": "3-STEP RECOVERY PROTOCOL",
+        "title": "新しい肌を満たす、3 段階",
+        "body": "肌本来の再生力を目覚めさせる 3 段階の回復プロトコル。",
+        "items": [
+          "01 充填 — くぼみ傷の下部の癒着をほどき、新肌を満たします",
+          "02 リモデリング — 傷の周囲の硬い組織を柔らかく整えます",
+          "03 仕上げ — 表面の段差を滑らかに整えて完成させます"
+        ],
+        "type": "steps",
+        "image": "images/main-model.jpg"
+      },
+      {
+        "type": "cards5",
+        "kicker": "COMPLEX THERAPY",
+        "title": "5 COMPLEX THERAPIES",
+        "titleEn": "5 COMPLEX THERAPIES",
+        "body": "オーダーメイド複合治療 — 肌の状態に合わせた多角的な複合設計で、傷跡と毛穴を同時に解決します。",
+        "cards": [
+          {
+            "en": "SUBCISION",
+            "name": "新肉鍼",
+            "desc": "癒着した傷跡組織を切り離し、新しい肌の再生を促します。",
+            "image": "images/therapy/therapy1.jpg"
+          },
+          {
+            "en": "PHARMACOPUNCTURE",
+            "name": "新肉薬鍼",
+            "desc": "精製薬鍼で肌の自生力と回復力を最大化します。",
+            "image": "images/therapy/therapy2.jpg"
+          },
+          {
+            "en": "SCAR LASER",
+            "name": "傷跡レーザー",
+            "desc": "コラーゲン再生を促進し、くぼんだ傷を微細ピーリングします。",
+            "image": "images/therapy/therapy3.jpg"
+          },
+          {
+            "en": "PEELING",
+            "name": "ピーリング",
+            "desc": "角質を整え、滑らかな肌表面のキメを改善します。",
+            "image": "images/therapy/therapy4.jpg"
+          },
+          {
+            "en": "PORE LASER",
+            "name": "毛穴レーザー",
+            "desc": "広がった毛穴を引き締め、肌の弾力を回復させます。",
+            "image": "images/therapy/therapy5.jpg"
+          }
+        ]
+      },
+      {
+        "kicker": "RODAM MEDICAL TEAM",
+        "title": "25 年にわたり縁を積み重ねた二人の院長が、ともに悩み精密に施術します。",
+        "body": "",
+        "type": "team"
+      }
+    ]
   }
 }

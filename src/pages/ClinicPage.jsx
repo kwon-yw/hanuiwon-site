@@ -50,35 +50,6 @@ export default function ClinicPage({ t }) {
         </div>
       </section>
 
-      {p.story.map((s, i) => (
-        <section
-          key={i}
-          className={`story${s.bg === 'silk' ? ' story-silk' : ''}${s.image ? ' story-split' : ''}`}
-        >
-          {s.image && (
-            <div className="story-img" aria-hidden="true">
-              <img src={s.image} alt="" loading="lazy" />
-            </div>
-          )}
-          <div className="wrap story-inner">
-            <Reveal>
-              <p className="page-kicker">{s.kicker}</p>
-              <h2 className="story-title">{s.title}</h2>
-              {s.body && <p className="story-body">{s.body}</p>}
-            </Reveal>
-            {s.items && (
-              <ul className="story-items">
-                {s.items.map((it, j) => (
-                  <li key={j}>
-                    <Reveal delay={j * 130}>{it}</Reveal>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
-        </section>
-      ))}
-
       <div className="impact-band top">
         <img src={p.receptionWide} alt="" loading="lazy" />
       </div>

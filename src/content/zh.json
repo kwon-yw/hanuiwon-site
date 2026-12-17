@@ -406,61 +406,6 @@
         "images/clinic/interior6.jpg"
       ],
       "cta": "申请咨询",
-      "story": [
-        {
-          "kicker": "CLINICAL PHILOSOPHY",
-          "title": "重建肌肤深层支持结构的新肉提升",
-          "body": "以新肉针引领真皮组织修复的弘大로담한의원十年经验，基于积累的数据，超越表面纹理改善，统一设计深层弹性与轮廓。",
-          "bg": "silk"
-        },
-        {
-          "kicker": "RODAM HONGDAE · LIFTING",
-          "title": "为什么在韩医馆做提升？因为我们最懂皮肤",
-          "body": "不是只提拉表面，而是从肌肤内部充实的弹性。",
-          "items": [
-            "皮肤再生经验 — 长期再生治疗积累的深厚功底",
-            "1:1 院长专属设计 — 按部位皮肤厚度与松弛定制能量",
-            "定制激光治疗 — 温达、超声刀等精准匹配"
-          ]
-        },
-        {
-          "kicker": "RODAM HONGDAE · DUAL LASER",
-          "title": "扁平疣·肉刺·栗丘疹，双激光无痕净除",
-          "body": "弘大로담한의원定制双激光复合去除方案。",
-          "items": [
-            "目标病变 — 扁平疣 · 肉刺 · 栗丘疹",
-            "双激光 — Er:YAG + CO₂ 定制复合精准去除",
-            "核心优势 — 最小化周边正常组织损伤，无疤痕恢复"
-          ]
-        },
-        {
-          "kicker": "3-STEP RECOVERY PROTOCOL",
-          "title": "长出新肌，三阶段",
-          "body": "唤醒皮肤本原再生力的三阶段修复流程。",
-          "items": [
-            "01 填充 — 松解凹陷疤痕下部的粘连，注入新肌",
-            "02 重塑 — 柔化整理疤痕周边的坚硬组织",
-            "03 打磨 — 将表面落差打磨至平滑完成"
-          ]
-        },
-        {
-          "kicker": "COMPLEX THERAPY",
-          "title": "5 COMPLEX THERAPIES — 定制复合治疗",
-          "body": "以多角度复合设计同时解决疤痕与毛孔问题。",
-          "items": [
-            "新肉针 — 切断粘连疤痕组织，诱导新肌再生",
-            "新肉药针 — 精制药针最大化自愈与恢复",
-            "疤痕激光 — 促进胶原再生，微剥脱凹陷疤痕",
-            "焕肤 — 整理角质，改善光滑肤质",
-            "毛孔激光 — 收缩毛孔，恢复弹性"
-          ]
-        },
-        {
-          "kicker": "RODAM MEDICAL TEAM",
-          "title": "25 年来积累深厚缘分的两位院长，一起商议、精准施术。",
-          "body": ""
-        }
-      ],
       "reception": "images/clinic/reception.jpg",
       "directorsImage": "images/clinic/directors.jpg",
       "receptionWide": "images/clinic/reception-wide.jpg"
@@ -471,5 +416,98 @@
     "kakao": "Kakao咨询",
     "naver": "Naver预约",
     "youtube": "YouTube"
+  },
+  "main": {
+    "sections": [
+      {
+        "kicker": "CLINICAL PHILOSOPHY",
+        "title": "重建肌肤深层支持结构的新肉提升",
+        "body": "以新肉针引领真皮组织修复的弘大로담한의원十年经验，基于积累的数据，超越表面纹理改善，统一设计深层弹性与轮廓。",
+        "bg": "silk",
+        "type": "statement"
+      },
+      {
+        "kicker": "RODAM HONGDAE · LIFTING",
+        "title": "为什么在韩医馆做提升？因为我们最懂皮肤",
+        "body": "不是只提拉表面，而是从肌肤内部充实的弹性。",
+        "items": [
+          "皮肤再生经验 — 长期再生治疗积累的深厚功底",
+          "1:1 院长专属设计 — 按部位皮肤厚度与松弛定制能量",
+          "定制激光治疗 — 温达、超声刀等精准匹配"
+        ],
+        "type": "split",
+        "image": "images/hero-model.jpg"
+      },
+      {
+        "kicker": "RODAM HONGDAE · DUAL LASER",
+        "title": "扁平疣·肉刺·栗丘疹，双激光无痕净除",
+        "body": "弘大로담한의원定制双激光复合去除方案。",
+        "items": [
+          "目标病变 — 扁平疣 · 肉刺 · 栗丘疹",
+          "双激光 — Er:YAG + CO₂ 定制复合精准去除",
+          "核心优势 — 最小化周边正常组织损伤，无疤痕恢复"
+        ],
+        "type": "split",
+        "flip": true,
+        "image": "images/main-skin.jpg"
+      },
+      {
+        "kicker": "3-STEP RECOVERY PROTOCOL",
+        "title": "长出新肌，三阶段",
+        "body": "唤醒皮肤本原再生力的三阶段修复流程。",
+        "items": [
+          "01 填充 — 松解凹陷疤痕下部的粘连，注入新肌",
+          "02 重塑 — 柔化整理疤痕周边的坚硬组织",
+          "03 打磨 — 将表面落差打磨至平滑完成"
+        ],
+        "type": "steps",
+        "image": "images/main-model.jpg"
+      },
+      {
+        "type": "cards5",
+        "kicker": "COMPLEX THERAPY",
+        "title": "5 COMPLEX THERAPIES",
+        "titleEn": "5 COMPLEX THERAPIES",
+        "body": "定制复合治疗 — 以多角度复合设计同时解决疤痕与毛孔问题。",
+        "cards": [
+          {
+            "en": "SUBCISION",
+            "name": "新肉针",
+            "desc": "切断粘连的疤痕组织，诱导新肌再生。",
+            "image": "images/therapy/therapy1.jpg"
+          },
+          {
+            "en": "PHARMACOPUNCTURE",
+            "name": "新肉药针",
+            "desc": "以精制药针最大化皮肤自愈力与恢复。",
+            "image": "images/therapy/therapy2.jpg"
+          },
+          {
+            "en": "SCAR LASER",
+            "name": "疤痕激光",
+            "desc": "促进胶原蛋白再生，微剥脱凹陷疤痕。",
+            "image": "images/therapy/therapy3.jpg"
+          },
+          {
+            "en": "PEELING",
+            "name": "焕肤",
+            "desc": "整理角质，改善光滑的皮肤表面纹理。",
+            "image": "images/therapy/therapy4.jpg"
+          },
+          {
+            "en": "PORE LASER",
+            "name": "毛孔激光",
+            "desc": "收缩扩大的毛孔，恢复皮肤弹性。",
+            "image": "images/therapy/therapy5.jpg"
+          }
+        ]
+      },
+      {
+        "kicker": "RODAM MEDICAL TEAM",
+        "title": "25 年来积累深厚缘分的两位院长，一起商议、精准施术。",
+        "body": "",
+        "type": "team"
+      }
+    ]
   }
 }

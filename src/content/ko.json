@@ -406,62 +406,6 @@
         "images/clinic/interior6.jpg"
       ],
       "cta": "상담 신청",
-      "story": [
-        {
-          "kicker": "CLINICAL PHILOSOPHY",
-          "title": "피부 속 지지층을 세우는 새살리프팅",
-          "body": "새살침으로 진피조직의 복원을 이끌어 온 홍대 로담한의원의 10년, 축적된 데이터를 기반으로 표면의 결 개선을 넘어 깊은 탄력과 라인까지 통합 설계합니다.",
-          "bg": "silk"
-        },
-        {
-          "kicker": "RODAM HONGDAE · LIFTING",
-          "title": "왜 한의원 리프팅일까요? 피부를 가장 잘 알기 때문입니다",
-          "body": "표면만 당기는 것이 아닌, 피부 속부터 채우는 탄력.",
-          "items": [
-            "피부 재생 노하우 — 오랜 재생 치료 경험으로 피부 속부터 채우는 탄력",
-            "1:1 원장 전담 설계 — 부위별 피부 두께와 처짐에 맞춘 1:1 맞춤 에너지",
-            "맞춤형 레이저 시술 — 온다·울테라이트 등 내 피부에 꼭 맞는 정밀 시술"
-          ],
-          "image": "images/hero-model.jpg"
-        },
-        {
-          "kicker": "RODAM HONGDAE · DUAL LASER",
-          "title": "편평사마귀·쥐젖·비립종까지 듀얼레이저로 흔적 없이 깨끗하게",
-          "body": "홍대 로담한의원 맞춤형 듀얼 레이저 복합 제거 솔루션.",
-          "items": [
-            "대상 병변 — 편평사마귀 · 쥐젖 · 비립종",
-            "듀얼 레이저 — Er:YAG + CO₂ 맞춤 복합 시술로 정밀 제거",
-            "핵심 특장점 — 주변 정상 조직 손상 최소화, 흉터 걱정 없는 피부 회복"
-          ]
-        },
-        {
-          "kicker": "3-STEP RECOVERY PROTOCOL",
-          "title": "새살을 올리다, 3단계",
-          "body": "피부 본연의 재생력을 깨우는 3단계 복원 프로토콜.",
-          "items": [
-            "01 올리기 — 패인 흉터 하부의 유착을 풀고 새살을 채워 올립니다.",
-            "02 리모델링 — 흉터 주변의 단단한 조직을 유연하게 정돈합니다.",
-            "03 다듬기 — 피부 표면의 단차를 매끄럽게 다듬어 완성합니다."
-          ]
-        },
-        {
-          "kicker": "COMPLEX THERAPY",
-          "title": "5 COMPLEX THERAPIES — 맞춤 복합 치료",
-          "body": "피부 상태에 맞춘 다각도 복합 설계로 흉터와 모공을 동시에 해결합니다.",
-          "items": [
-            "새살침 — 유착된 흉터 조직을 끊어내고 새살 재생 유도",
-            "새살약침 — 정제된 약침으로 피부 자생력 및 회복 극대화",
-            "흉터레이저 — 콜라겐 재생 촉진 및 패인 흉터 미세 박피",
-            "필링 — 각질 정돈과 매끄러운 피부 표면 결 개선",
-            "모공레이저 — 넓어진 모공 수축 및 피부 탄력 복원"
-          ]
-        },
-        {
-          "kicker": "RODAM MEDICAL TEAM",
-          "title": "25년 동안 인연을 쌓아온 두 명의 원장이, 함께 고민하고 정밀하게 시술합니다.",
-          "body": ""
-        }
-      ],
       "reception": "images/clinic/reception.jpg",
       "directorsImage": "images/clinic/directors.jpg",
       "receptionWide": "images/clinic/reception-wide.jpg"
@@ -472,5 +416,98 @@
     "kakao": "카톡상담",
     "naver": "네이버 예약",
     "youtube": "YouTube"
+  },
+  "main": {
+    "sections": [
+      {
+        "kicker": "CLINICAL PHILOSOPHY",
+        "title": "피부 속 지지층을 세우는 새살리프팅",
+        "body": "새살침으로 진피조직의 복원을 이끌어 온 홍대 로담한의원의 10년, 축적된 데이터를 기반으로 표면의 결 개선을 넘어 깊은 탄력과 라인까지 통합 설계합니다.",
+        "bg": "silk",
+        "type": "statement"
+      },
+      {
+        "kicker": "RODAM HONGDAE · LIFTING",
+        "title": "왜 한의원 리프팅일까요? 피부를 가장 잘 알기 때문입니다",
+        "body": "표면만 당기는 것이 아닌, 피부 속부터 채우는 탄력.",
+        "items": [
+          "피부 재생 노하우 — 오랜 재생 치료 경험으로 피부 속부터 채우는 탄력",
+          "1:1 원장 전담 설계 — 부위별 피부 두께와 처짐에 맞춘 1:1 맞춤 에너지",
+          "맞춤형 레이저 시술 — 온다·울테라이트 등 내 피부에 꼭 맞는 정밀 시술"
+        ],
+        "image": "images/hero-model.jpg",
+        "type": "split"
+      },
+      {
+        "kicker": "RODAM HONGDAE · DUAL LASER",
+        "title": "편평사마귀·쥐젖·비립종까지 듀얼레이저로 흔적 없이 깨끗하게",
+        "body": "홍대 로담한의원 맞춤형 듀얼 레이저 복합 제거 솔루션.",
+        "items": [
+          "대상 병변 — 편평사마귀 · 쥐젖 · 비립종",
+          "듀얼 레이저 — Er:YAG + CO₂ 맞춤 복합 시술로 정밀 제거",
+          "핵심 특장점 — 주변 정상 조직 손상 최소화, 흉터 걱정 없는 피부 회복"
+        ],
+        "type": "split",
+        "flip": true,
+        "image": "images/main-skin.jpg"
+      },
+      {
+        "kicker": "3-STEP RECOVERY PROTOCOL",
+        "title": "새살을 올리다, 3단계",
+        "body": "피부 본연의 재생력을 깨우는 3단계 복원 프로토콜.",
+        "items": [
+          "01 올리기 — 패인 흉터 하부의 유착을 풀고 새살을 채워 올립니다.",
+          "02 리모델링 — 흉터 주변의 단단한 조직을 유연하게 정돈합니다.",
+          "03 다듬기 — 피부 표면의 단차를 매끄럽게 다듬어 완성합니다."
+        ],
+        "type": "steps",
+        "image": "images/main-model.jpg"
+      },
+      {
+        "type": "cards5",
+        "kicker": "COMPLEX THERAPY",
+        "title": "5 COMPLEX THERAPIES",
+        "titleEn": "5 COMPLEX THERAPIES",
+        "body": "맞춤 복합 치료 — 피부 상태에 맞춘 다각도 복합 설계로 흉터와 모공을 동시에 해결합니다.",
+        "cards": [
+          {
+            "en": "SUBCISION",
+            "name": "새살침",
+            "desc": "유착된 흉터 조직을 끊어내고 새살 재생을 유도합니다.",
+            "image": "images/therapy/therapy1.jpg"
+          },
+          {
+            "en": "PHARMACOPUNCTURE",
+            "name": "새살약침",
+            "desc": "정제된 약침으로 피부 자생력 및 회복을 극대화합니다.",
+            "image": "images/therapy/therapy2.jpg"
+          },
+          {
+            "en": "SCAR LASER",
+            "name": "흉터레이저",
+            "desc": "콜라겐 재생을 촉진하고 패인 흉터를 미세 박피합니다.",
+            "image": "images/therapy/therapy3.jpg"
+          },
+          {
+            "en": "PEELING",
+            "name": "필링",
+            "desc": "각질을 정돈해 매끄러운 피부 표면 결을 개선합니다.",
+            "image": "images/therapy/therapy4.jpg"
+          },
+          {
+            "en": "PORE LASER",
+            "name": "모공레이저",
+            "desc": "넓어진 모공을 수축하고 피부 탄력을 복원합니다.",
+            "image": "images/therapy/therapy5.jpg"
+          }
+        ]
+      },
+      {
+        "kicker": "RODAM MEDICAL TEAM",
+        "title": "25년 동안 인연을 쌓아온 두 명의 원장이, 함께 고민하고 정밀하게 시술합니다.",
+        "body": "",
+        "type": "team"
+      }
+    ]
   }
 }

@@ -406,61 +406,6 @@
         "images/clinic/interior6.jpg"
       ],
       "cta": "Book a consultation",
-      "story": [
-        {
-          "kicker": "CLINICAL PHILOSOPHY",
-          "title": "Saesal Lifting — rebuilding the skin's inner support layer",
-          "body": "Ten years of Saesalchim at Rodam Hongdae, restoring dermal structure. Built on accumulated data, we design beyond surface refinement — for deep elasticity and contour.",
-          "bg": "silk"
-        },
-        {
-          "kicker": "RODAM HONGDAE · LIFTING",
-          "title": "Why lifting at a Korean medicine clinic? Because we know skin best.",
-          "body": "Not just pulling the surface — elasticity that fills from within.",
-          "items": [
-            "Skin regeneration know-how — years of restorative treatment experience",
-            "1:1 director-led design — energy matched to each area's thickness and sag",
-            "Tailored laser treatment — Onda, Ulthera and more, matched to your skin"
-          ]
-        },
-        {
-          "kicker": "RODAM HONGDAE · DUAL LASER",
-          "title": "Flat warts, skin tags, milia — removed cleanly with dual lasers",
-          "body": "Rodam Hongdae's custom dual-laser removal solution.",
-          "items": [
-            "Lesions — flat warts · skin tags · milia",
-            "Dual laser — precise removal with Er:YAG + CO₂",
-            "Key advantage — minimal damage to surrounding tissue, scar-free recovery"
-          ]
-        },
-        {
-          "kicker": "3-STEP RECOVERY PROTOCOL",
-          "title": "Raising new skin, in three steps",
-          "body": "A 3-step restoration protocol that awakens the skin's own regeneration.",
-          "items": [
-            "01 Fill — release adhesions beneath the scar and fill it with new skin",
-            "02 Remodel — soften and tidy the hardened tissue around it",
-            "03 Refine — finish by smoothing the surface step-off"
-          ]
-        },
-        {
-          "kicker": "COMPLEX THERAPY",
-          "title": "5 COMPLEX THERAPIES — custom combined care",
-          "body": "A multi-angle combined design that solves scars and pores at once.",
-          "items": [
-            "Saesalchim — cuts adhered scar tissue, inducing regeneration",
-            "Saesal pharmacopuncture — maximizes self-repair and recovery",
-            "Scar laser — collagen boost and micro-ablation of depressed scars",
-            "Peeling — keratin care for smoother surface texture",
-            "Pore laser — contracts enlarged pores, restores elasticity"
-          ]
-        },
-        {
-          "kicker": "RODAM MEDICAL TEAM",
-          "title": "Two directors, 25 years of shared practice — thinking together, treating precisely.",
-          "body": ""
-        }
-      ],
       "reception": "images/clinic/reception.jpg",
       "directorsImage": "images/clinic/directors.jpg",
       "receptionWide": "images/clinic/reception-wide.jpg"
@@ -471,5 +416,98 @@
     "kakao": "Kakao Chat",
     "naver": "Naver Booking",
     "youtube": "YouTube"
+  },
+  "main": {
+    "sections": [
+      {
+        "kicker": "CLINICAL PHILOSOPHY",
+        "title": "Saesal Lifting — rebuilding the skin's inner support layer",
+        "body": "Ten years of Saesalchim at Rodam Hongdae, restoring dermal structure. Built on accumulated data, we design beyond surface refinement — for deep elasticity and contour.",
+        "bg": "silk",
+        "type": "statement"
+      },
+      {
+        "kicker": "RODAM HONGDAE · LIFTING",
+        "title": "Why lifting at a Korean medicine clinic? Because we know skin best.",
+        "body": "Not just pulling the surface — elasticity that fills from within.",
+        "items": [
+          "Skin regeneration know-how — years of restorative treatment experience",
+          "1:1 director-led design — energy matched to each area's thickness and sag",
+          "Tailored laser treatment — Onda, Ulthera and more, matched to your skin"
+        ],
+        "type": "split",
+        "image": "images/hero-model.jpg"
+      },
+      {
+        "kicker": "RODAM HONGDAE · DUAL LASER",
+        "title": "Flat warts, skin tags, milia — removed cleanly with dual lasers",
+        "body": "Rodam Hongdae's custom dual-laser removal solution.",
+        "items": [
+          "Lesions — flat warts · skin tags · milia",
+          "Dual laser — precise removal with Er:YAG + CO₂",
+          "Key advantage — minimal damage to surrounding tissue, scar-free recovery"
+        ],
+        "type": "split",
+        "flip": true,
+        "image": "images/main-skin.jpg"
+      },
+      {
+        "kicker": "3-STEP RECOVERY PROTOCOL",
+        "title": "Raising new skin, in three steps",
+        "body": "A 3-step restoration protocol that awakens the skin's own regeneration.",
+        "items": [
+          "01 Fill — release adhesions beneath the scar and fill it with new skin",
+          "02 Remodel — soften and tidy the hardened tissue around it",
+          "03 Refine — finish by smoothing the surface step-off"
+        ],
+        "type": "steps",
+        "image": "images/main-model.jpg"
+      },
+      {
+        "type": "cards5",
+        "kicker": "COMPLEX THERAPY",
+        "title": "5 COMPLEX THERAPIES",
+        "titleEn": "5 COMPLEX THERAPIES",
+        "body": "Custom complex care — a multi-angle design that solves scars and pores at once.",
+        "cards": [
+          {
+            "en": "SUBCISION",
+            "name": "Saesalchim",
+            "desc": "Cuts through adhered scar tissue and induces new skin regeneration.",
+            "image": "images/therapy/therapy1.jpg"
+          },
+          {
+            "en": "PHARMACOPUNCTURE",
+            "name": "Saesal pharmacopuncture",
+            "desc": "Refined pharmacopuncture maximizes self-repair and recovery.",
+            "image": "images/therapy/therapy2.jpg"
+          },
+          {
+            "en": "SCAR LASER",
+            "name": "Scar laser",
+            "desc": "Promotes collagen regeneration and micro-ablates depressed scars.",
+            "image": "images/therapy/therapy3.jpg"
+          },
+          {
+            "en": "PEELING",
+            "name": "Peeling",
+            "desc": "Tidies keratin for a smoother surface texture.",
+            "image": "images/therapy/therapy4.jpg"
+          },
+          {
+            "en": "PORE LASER",
+            "name": "Pore laser",
+            "desc": "Contracts enlarged pores and restores elasticity.",
+            "image": "images/therapy/therapy5.jpg"
+          }
+        ]
+      },
+      {
+        "kicker": "RODAM MEDICAL TEAM",
+        "title": "Two directors, 25 years of shared practice — thinking together, treating precisely.",
+        "body": "",
+        "type": "team"
+      }
+    ]
   }
 }

@@ -5,9 +5,7 @@ import videos from './data/videos.json'
 import popups from './data/popups.json'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
-import Intro from './components/Intro.jsx'
-import Services from './components/Services.jsx'
-import Events from './components/Events.jsx'
+import SectionBlock from './components/SectionBlock.jsx'
 import YouTube from './components/YouTube.jsx'
 import Visit from './components/Visit.jsx'
 import Footer from './components/Footer.jsx'
@@ -30,9 +28,9 @@ function Home({ t, lang }) {
   return (
     <main>
       <Hero t={t} />
-      <Intro t={t} />
-      <Services t={t} />
-      <Events t={t} lang={lang} popups={popups.popups} />
+      {(t.main?.sections || []).map((s, i) => (
+        <SectionBlock key={i} s={s} t={t} />
+      ))}
       <YouTube t={t} lang={lang} videos={videos.videos} />
       <Visit t={t} />
     </main>
