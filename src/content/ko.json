@@ -171,22 +171,6 @@
         }
       ],
       "duoTitle": "부위별 깊이에 맞춘 듀얼 핸드피스",
-      "duo": [
-        {
-          "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
-          "name": "Shallow 3mm 핸드피스",
-          "tagline": "진피 콜라겐 리모델링 · 잔주름·탄력 집중 개선",
-          "areas": "눈가 · 앞볼 · 팔자 주변 · 목선",
-          "effect": "지방 감소 부담 없이 진피 치밀도·탄력 강화"
-        },
-        {
-          "label": "02 · DEEP HANDPIECE · 7mm TARGET",
-          "name": "Deep 7mm 핸드피스",
-          "tagline": "국소 지방 컨투어링 · 이중턱·무너진 턱선 정돈",
-          "areas": "이중턱 · 심부볼 · 턱끝 · 머리옆",
-          "effect": "불필요한 지방 정돈 · 날렵한 V라인 완성"
-        }
-      ],
       "exclusiveTitle": "로담 홍대점만의 볼 꺼짐 방지 1:1 설계",
       "exclusiveSubtitle": "시술 전 얼굴 골격과 지방 분포를 진단해 부위별 에너지를 정밀 배분합니다.",
       "exclusive": [
@@ -213,7 +197,24 @@
         "볼 꺼짐 없이 자연스러운 윤곽 정리를 원하는 분",
         "중요한 일정을 앞두고 즉각 타이트닝을 원하는 분"
       ],
-      "cta": "온다리프팅 상담 신청"
+      "cta": "온다리프팅 상담 신청",
+      "lifting3": {
+        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "name": "Shallow 3mm 핸드피스",
+        "tagline": "진피 콜라겐 리모델링 · 잔주름·탄력 집중 개선",
+        "areas": "눈가 · 앞볼 · 팔자 주변 · 목선",
+        "effect": "지방 감소 부담 없이 진피 치밀도·탄력 강화",
+        "image": "images/treatments/shallow3.jpg"
+      },
+      "lifting4": {
+        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "name": "Deep 7mm 핸드피스",
+        "tagline": "국소 지방 컨투어링 · 이중턱·무너진 턱선 정돈",
+        "areas": "이중턱 · 심부볼 · 턱끝 · 머리옆",
+        "effect": "불필요한 지방 정돈 · 날렵한 V라인 완성",
+        "image": "images/treatments/deep7.jpg"
+      },
+      "meshImage": "images/treatments/mesh.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -250,14 +251,16 @@
           "name": "Er:YAG 레이저",
           "desc": "병변 부위만 얇고 정밀하게 깎아 주변 열손상을 최소화합니다.",
           "feature": "열손상·붉음증 최소화",
-          "fit": "얇고 섬세한 편평사마귀"
+          "fit": "얇고 섬세한 편평사마귀",
+          "image": "images/treatments/er-yag.jpg"
         },
         {
           "badge": "안정적 절삭·지혈 · 10600nm",
           "name": "CO₂ 레이저",
           "desc": "정교한 기화와 동시에 미세 혈관 지혈 및 소독 효과를 냅니다.",
           "feature": "정밀 기화 및 지혈 작용",
-          "fit": "융기된 쥐젖·지루각화증"
+          "fit": "융기된 쥐젖·지루각화증",
+          "image": "images/treatments/co2.jpg"
         }
       ],
       "laserNote": "원장님이 직접 얼굴 상태를 진찰한 뒤, 병변의 깊이와 분포에 따라 Er:YAG 단독, CO₂ 단독, 또는 듀얼 병행 시술로 최적의 조합을 설계합니다.",
@@ -267,17 +270,20 @@
         {
           "badge": "01 · 흉터 최소화",
           "name": "새살약침",
-          "desc": "침 자극과 정제 약침으로 자생력을 강화해, 패임이나 색소 흔적 없이 매끈한 결을 복원합니다."
+          "desc": "침 자극과 정제 약침으로 자생력을 강화해, 패임이나 색소 흔적 없이 매끈한 결을 복원합니다.",
+          "image": "images/treatments/pharmaco.jpg"
         },
         {
           "badge": "02 · 재발 예방",
           "name": "PDT 면역치료",
-          "desc": "광감작제와 특정 파장의 빛으로 잠복 바이러스 활동을 억제하고, 피부 본연의 면역력을 끌어올려 재발을 예방합니다."
+          "desc": "광감작제와 특정 파장의 빛으로 잠복 바이러스 활동을 억제하고, 피부 본연의 면역력을 끌어올려 재발을 예방합니다.",
+          "image": "images/treatments/pdt.jpg"
         },
         {
           "badge": "03 · 진정·재생",
           "name": "벨라룩스 LED",
-          "desc": "특수 광선 조사로 손상된 세포 회복을 촉진해, 시술 후 붉은기와 자극을 빠르게 완화합니다."
+          "desc": "특수 광선 조사로 손상된 세포 회복을 촉진해, 시술 후 붉은기와 자극을 빠르게 완화합니다.",
+          "image": "images/treatments/led.jpg"
         }
       ],
       "cta": "편평사마귀 상담 신청"
@@ -307,17 +313,20 @@
         {
           "name": "여드름 흉터",
           "shape": "아이스픽 · 박스카 · 롤링형",
-          "desc": "깊게 파인 흉터부터 경계가 뚜렷한 흉터까지, 유착된 진피층을 섬세하게 풀어줍니다."
+          "desc": "깊게 파인 흉터부터 경계가 뚜렷한 흉터까지, 유착된 진피층을 섬세하게 풀어줍니다.",
+          "image": "images/treatments/scar-acne.jpg"
         },
         {
           "name": "수두·대상포진 흉터",
           "shape": "함몰성 · 원형 흉터",
-          "desc": "어릴 적 생긴 동그랗고 깊게 패인 흉터의 단차를 줄여 자연스럽게 차오르게 합니다."
+          "desc": "어릴 적 생긴 동그랗고 깊게 패인 흉터의 단차를 줄여 자연스럽게 차오르게 합니다.",
+          "image": "images/treatments/scar-chicken.jpg"
         },
         {
           "name": "성형·수술·외상 흉터",
           "shape": "앞트임 · 봉합 · 손톱 자국",
-          "desc": "섬유화되어 단단하게 붙은 조직을 정교하게 박리해 흉터의 흔적을 얇게 만듭니다."
+          "desc": "섬유화되어 단단하게 붙은 조직을 정교하게 박리해 흉터의 흔적을 얇게 만듭니다.",
+          "image": "images/treatments/scar-surgery.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -361,7 +370,27 @@
         "코에 생긴 콕 찍힌 듯한 패인 흉터를 가지신 분",
         "양 볼에 생긴 찍히고 패인 느낌의 복합적인 흉터를 가지신 분"
       ],
-      "cta": "새살침 상담 신청"
+      "cta": "새살침 상담 신청",
+      "cases": [
+        {
+          "title": "여드름 패인 흉터 새살 회복 전후 비교",
+          "caption": "새살침 코라테라피로 차오른 매끄러운 피부 결",
+          "before": "images/treatments/case1-before.jpg",
+          "after": "images/treatments/case1-after.jpg"
+        },
+        {
+          "title": "미간·이마 흉터 새살 회복 전후 비교",
+          "caption": "1:1 원장 직접 진단 후 맞춤 새살 재생 케어",
+          "before": "images/treatments/case2-before.jpg",
+          "after": "images/treatments/case2-after.jpg"
+        },
+        {
+          "title": "볼·콧망울 흉터 새살 회복 전후 비교",
+          "caption": "주변 피부 손상을 줄인 정교한 새살 복원",
+          "before": "images/treatments/case3-before.jpg",
+          "after": "images/treatments/case3-after.jpg"
+        }
+      ]
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",

@@ -171,22 +171,6 @@
         }
       ],
       "duoTitle": "部位の深さに合わせたデュアルハンドピース",
-      "duo": [
-        {
-          "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
-          "name": "Shallow 3mm ハンドピース",
-          "tagline": "真皮コラーゲンリモデリング · 小じわ・弾力を集中改善",
-          "areas": "目もと · 額 · 法令紋周辺 · 首筋",
-          "effect": "脂肪減少の負担なく真皮の密度・弾力を強化"
-        },
-        {
-          "label": "02 · DEEP HANDPIECE · 7mm TARGET",
-          "name": "Deep 7mm ハンドピース",
-          "tagline": "局所脂肪コンタリング · 二重あご・たるんだ輪郭を整える",
-          "areas": "二重あご · 深層ほほえ · あご先 · えら横",
-          "effect": "余分な脂肪を整え、シャープな V ラインを完成"
-        }
-      ],
       "exclusiveTitle": "ロダム弘大店だけの頬こけ防止 1:1 設計",
       "exclusiveSubtitle": "施術前に顔の骨格と脂肪分布を診断し、部位ごとにエネルギーを精緻に配分します。",
       "exclusive": [
@@ -213,7 +197,24 @@
         "頬こけさせず自然な輪郭整理を望む方",
         "大事な予定を前に、即時タイトニングを望む方"
       ],
-      "cta": "オンダリフティング相談申し込み"
+      "cta": "オンダリフティング相談申し込み",
+      "lifting3": {
+        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "name": "Shallow 3mm ハンドピース",
+        "tagline": "真皮コラーゲンリモデリング · 小じわ・弾力を集中改善",
+        "areas": "目もと · 額 · 法令紋周辺 · 首筋",
+        "effect": "脂肪減少の負担なく真皮の密度・弾力を強化",
+        "image": "images/treatments/shallow3.jpg"
+      },
+      "lifting4": {
+        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "name": "Deep 7mm ハンドピース",
+        "tagline": "局所脂肪コンタリング · 二重あご・たるんだ輪郭を整える",
+        "areas": "二重あご · 深層ほほえ · あご先 · えら横",
+        "effect": "余分な脂肪を整え、シャープな V ラインを完成",
+        "image": "images/treatments/deep7.jpg"
+      },
+      "meshImage": "images/treatments/mesh.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -250,14 +251,16 @@
           "name": "Er:YAG レーザー",
           "desc": "病変部だけを薄く精密に削り、周囲の熱損傷を最小化します。",
           "feature": "熱損傷・赤みの最小化",
-          "fit": "薄く繊細な扁平疣贅"
+          "fit": "薄く繊細な扁平疣贅",
+          "image": "images/treatments/er-yag.jpg"
         },
         {
           "badge": "安定研磨・止血 · 10600nm",
           "name": "CO₂ レーザー",
           "desc": "精緻な気化と同時に微小血管の止血・消毒効果をもたらします。",
           "feature": "精密気化と止血作用",
-          "fit": "隆起したイボ・脂漏性角化症"
+          "fit": "隆起したイボ・脂漏性角化症",
+          "image": "images/treatments/co2.jpg"
         }
       ],
       "laserNote": "院長が直接お顔の状態を診察した上で、病変の深さと分布に応じて Er:YAG 単独、CO₂ 単独、またはデュアル併用の中で最適な組み合わせを設計します。",
@@ -267,17 +270,20 @@
         {
           "badge": "01 · 傷跡の最小化",
           "name": "新肉薬鍼",
-          "desc": "鍼刺激と精製薬鍼で自生力を強化し、へこみや色素の痕跡なく滑らかな肌質を回復させます。"
+          "desc": "鍼刺激と精製薬鍼で自生力を強化し、へこみや色素の痕跡なく滑らかな肌質を回復させます。",
+          "image": "images/treatments/pharmaco.jpg"
         },
         {
           "badge": "02 · 再発予防",
           "name": "PDT 免疫治療",
-          "desc": "光感受性物質と特定波長の光で潜伏ウイルスの活動を抑え、肌本来の免疫力を高めて再発を予防します。"
+          "desc": "光感受性物質と特定波長の光で潜伏ウイルスの活動を抑え、肌本来の免疫力を高めて再発を予防します。",
+          "image": "images/treatments/pdt.jpg"
         },
         {
           "badge": "03 · 鎮静・再生",
           "name": "ベラルックス LED",
-          "desc": "特殊光の照射で損傷細胞の回復を促進し、施術後の赤みと刺激をすばやく鎮めます。"
+          "desc": "特殊光の照射で損傷細胞の回復を促進し、施術後の赤みと刺激をすばやく鎮めます。",
+          "image": "images/treatments/led.jpg"
         }
       ],
       "cta": "扁平疣贅相談申し込み"
@@ -307,17 +313,20 @@
         {
           "name": "ニキビ跡",
           "shape": "アイスピック · ボックスカー · ローリング型",
-          "desc": "深いくぼんだ傷から境界のはっきりした傷まで、癒着した真皮層を繊細にほぐします。"
+          "desc": "深いくぼんだ傷から境界のはっきりした傷まで、癒着した真皮層を繊細にほぐします。",
+          "image": "images/treatments/scar-acne.jpg"
         },
         {
           "name": "水痘・帯状疱疹の跡",
           "shape": "陥凹型 · 円形の傷",
-          "desc": "幼い頃にできた丸く深いくぼみの段差を減らし、自然に満たしていきます。"
+          "desc": "幼い頃にできた丸く深いくぼみの段差を減らし、自然に満たしていきます。",
+          "image": "images/treatments/scar-chicken.jpg"
         },
         {
           "name": "整形・手術・外傷の跡",
           "shape": "切開 · 縫合 · 爪の跡",
-          "desc": "線維化して硬く癒着した組織を精緻に剥離し、傷の痕を薄くしていきます。"
+          "desc": "線維化して硬く癒着した組織を精緻に剥離し、傷の痕を薄くしていきます。",
+          "image": "images/treatments/scar-surgery.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -361,7 +370,27 @@
         "鼻にできた点状のくぼみ傷をお持ちの方",
         "両ほほにできた、凹凸が複合した傷をお持ちの方"
       ],
-      "cta": "新肉鍼相談申し込み"
+      "cta": "新肉鍼相談申し込み",
+      "cases": [
+        {
+          "title": "ニキビ跡の新肌回復 ビフォーアフター",
+          "caption": "新肉鍼コラセラピーで満たされた滑らかな肌質",
+          "before": "images/treatments/case1-before.jpg",
+          "after": "images/treatments/case1-after.jpg"
+        },
+        {
+          "title": "眉間・おでこの傷跡 新肌回復ビフォーアフター",
+          "caption": "1:1院長直接診断のオーダー新肌再生ケア",
+          "before": "images/treatments/case2-before.jpg",
+          "after": "images/treatments/case2-after.jpg"
+        },
+        {
+          "title": "ほほ・鼻頭の傷跡 新肌回復ビフォーアフター",
+          "caption": "周囲の皮膚への負担を抑えた精緻な新肌修復",
+          "before": "images/treatments/case3-before.jpg",
+          "after": "images/treatments/case3-after.jpg"
+        }
+      ]
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",

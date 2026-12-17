@@ -34,18 +34,31 @@ export default function LiftingPage({ t }) {
       </div>
 
       <section className="section">
-        <div className="wrap">
-          <h2 className="page-h2">{p.duoTitle}</h2>
-          <div className="cards duo">
-            {p.duo.map((d) => (
-              <article className="card" key={d.name}>
-                <p className="card-label">{d.label}</p>
-                <h3>{d.name}</h3>
-                <p className="card-tagline">{d.tagline}</p>
-                <p className="card-row"><strong>적용 부위</strong> {d.areas}</p>
-                <p className="card-row"><strong>기대 효과</strong> {d.effect}</p>
-              </article>
-            ))}
+        <div className="wrap story-split">
+          <div className="story-img">
+            <img src={p.lifting3.image} alt="" loading="lazy" />
+          </div>
+          <div>
+            <p className="card-label">{p.lifting3.label}</p>
+            <h2 className="page-h2">{p.lifting3.name}</h2>
+            <p className="card-tagline">{p.lifting3.tagline}</p>
+            <p className="card-row"><strong>적용 부위</strong> {p.lifting3.areas}</p>
+            <p className="card-row"><strong>기대 효과</strong> {p.lifting3.effect}</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section alt">
+        <div className="wrap story-split">
+          <div>
+            <p className="card-label">{p.lifting4.label}</p>
+            <h2 className="page-h2">{p.lifting4.name}</h2>
+            <p className="card-tagline">{p.lifting4.tagline}</p>
+            <p className="card-row"><strong>적용 부위</strong> {p.lifting4.areas}</p>
+            <p className="card-row"><strong>기대 효과</strong> {p.lifting4.effect}</p>
+          </div>
+          <div className="story-img">
+            <img src={p.lifting4.image} alt="" loading="lazy" />
           </div>
         </div>
       </section>
@@ -54,6 +67,9 @@ export default function LiftingPage({ t }) {
         <div className="wrap">
           <h2 className="page-h2">{p.exclusiveTitle}</h2>
           <p className="section-sub">{p.exclusiveSubtitle}</p>
+          <div className="story-img mesh-img">
+            <img src={p.meshImage} alt="" loading="lazy" />
+          </div>
           <ol className="steps">
             {p.exclusive.map((s) => (
               <li key={s.no}>

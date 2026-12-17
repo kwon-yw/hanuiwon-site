@@ -171,22 +171,6 @@
         }
       ],
       "duoTitle": "Dual handpieces matched to per-area depth",
-      "duo": [
-        {
-          "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
-          "name": "Shallow 3mm handpiece",
-          "tagline": "Dermal collagen remodeling · fine lines and elasticity",
-          "areas": "Eyes · forehead · smile lines · neck",
-          "effect": "Dermal density and elasticity without fat-loss concerns"
-        },
-        {
-          "label": "02 · DEEP HANDPIECE · 7mm TARGET",
-          "name": "Deep 7mm handpiece",
-          "tagline": "Localized fat contouring · double chin and jawline",
-          "areas": "Double chin · deep cheek · jaw · temples",
-          "effect": "Tidies excess fat — a sleek V-line"
-        }
-      ],
       "exclusiveTitle": "Rodam Hongdae's cheek-hollowing prevention, designed 1:1",
       "exclusiveSubtitle": "Before treatment we diagnose facial structure and fat distribution, then allocate energy precisely per area.",
       "exclusive": [
@@ -213,7 +197,24 @@
         "You want contour refinement without cheek hollowing",
         "You want immediate tightening before an important date"
       ],
-      "cta": "Book an Onda Lifting consultation"
+      "cta": "Book an Onda Lifting consultation",
+      "lifting3": {
+        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "name": "Shallow 3mm handpiece",
+        "tagline": "Dermal collagen remodeling · fine lines and elasticity",
+        "areas": "Eyes · forehead · smile lines · neck",
+        "effect": "Dermal density and elasticity without fat-loss concerns",
+        "image": "images/treatments/shallow3.jpg"
+      },
+      "lifting4": {
+        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "name": "Deep 7mm handpiece",
+        "tagline": "Localized fat contouring · double chin and jawline",
+        "areas": "Double chin · deep cheek · jaw · temples",
+        "effect": "Tidies excess fat — a sleek V-line",
+        "image": "images/treatments/deep7.jpg"
+      },
+      "meshImage": "images/treatments/mesh.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -250,14 +251,16 @@
           "name": "Er:YAG laser",
           "desc": "Shaves only the lesion, thin and precise, minimizing heat damage around it.",
           "feature": "Minimal heat damage and redness",
-          "fit": "Thin, delicate flat warts"
+          "fit": "Thin, delicate flat warts",
+          "image": "images/treatments/er-yag.jpg"
         },
         {
           "badge": "Stable ablation · hemostasis · 10600nm",
           "name": "CO₂ laser",
           "desc": "Precise vaporization with micro-vessel hemostasis and disinfection.",
           "feature": "Precise vaporization and hemostasis",
-          "fit": "Raised skin tags, seborrheic keratosis"
+          "fit": "Raised skin tags, seborrheic keratosis",
+          "image": "images/treatments/co2.jpg"
         }
       ],
       "laserNote": "The director examines your face in person, then designs the optimal mix — Er:YAG alone, CO₂ alone, or dual — based on lesion depth and distribution.",
@@ -267,17 +270,20 @@
         {
           "badge": "01 · Scar minimization",
           "name": "Saesal pharmacopuncture",
-          "desc": "Needle stimulation and refined pharmacopuncture strengthen self-repair — smooth texture without dents or pigmentation."
+          "desc": "Needle stimulation and refined pharmacopuncture strengthen self-repair — smooth texture without dents or pigmentation.",
+          "image": "images/treatments/pharmaco.jpg"
         },
         {
           "badge": "02 · Recurrence prevention",
           "name": "PDT immune therapy",
-          "desc": "A photosensitizer and specific wavelengths suppress latent virus activity and raise the skin's own immunity."
+          "desc": "A photosensitizer and specific wavelengths suppress latent virus activity and raise the skin's own immunity.",
+          "image": "images/treatments/pdt.jpg"
         },
         {
           "badge": "03 · Soothing · regeneration",
           "name": "Bellalux LED",
-          "desc": "Special light speeds recovery of damaged cells, quickly calming redness and irritation."
+          "desc": "Special light speeds recovery of damaged cells, quickly calming redness and irritation.",
+          "image": "images/treatments/led.jpg"
         }
       ],
       "cta": "Book a flat wart consultation"
@@ -307,17 +313,20 @@
         {
           "name": "Acne scars",
           "shape": "Icepick · boxcar · rolling",
-          "desc": "From deep pits to sharply edged scars, we delicately release the adhered dermis."
+          "desc": "From deep pits to sharply edged scars, we delicately release the adhered dermis.",
+          "image": "images/treatments/scar-acne.jpg"
         },
         {
           "name": "Chickenpox · shingles scars",
           "shape": "Depressed · round",
-          "desc": "We reduce the step-off of round, deep childhood scars so they fill naturally."
+          "desc": "We reduce the step-off of round, deep childhood scars so they fill naturally.",
+          "image": "images/treatments/scar-chicken.jpg"
         },
         {
           "name": "Surgical · trauma scars",
           "shape": "Incision · suture · nail marks",
-          "desc": "Fibrotic, hardened tissue is precisely dissected to thin the scar's trace."
+          "desc": "Fibrotic, hardened tissue is precisely dissected to thin the scar's trace.",
+          "image": "images/treatments/scar-surgery.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -361,7 +370,27 @@
         "Pitted, depressed scars on the nose",
         "Complex dented scars across both cheeks"
       ],
-      "cta": "Book a Saesalchim consultation"
+      "cta": "Book a Saesalchim consultation",
+      "cases": [
+        {
+          "title": "Acne scar Saesal recovery — before & after",
+          "caption": "Smooth skin texture restored with Saesalchim Cora Therapy",
+          "before": "images/treatments/case1-before.jpg",
+          "after": "images/treatments/case1-after.jpg"
+        },
+        {
+          "title": "Glabella & forehead scar — before & after",
+          "caption": "Custom regeneration care after a director's 1:1 diagnosis",
+          "before": "images/treatments/case2-before.jpg",
+          "after": "images/treatments/case2-after.jpg"
+        },
+        {
+          "title": "Cheek & nose-tip scar — before & after",
+          "caption": "Precise restoration with minimized damage to surrounding skin",
+          "before": "images/treatments/case3-before.jpg",
+          "after": "images/treatments/case3-after.jpg"
+        }
+      ]
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",

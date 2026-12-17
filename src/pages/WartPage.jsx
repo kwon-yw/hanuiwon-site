@@ -29,6 +29,9 @@ export default function WartPage({ t }) {
           <div className="cards duo">
             {p.lasers.map((l) => (
               <article className="card" key={l.name}>
+                <div className="card-img circle">
+                  <img src={l.image} alt={l.name} loading="lazy" />
+                </div>
                 <p className="card-label">{l.badge}</p>
                 <h3>{l.name}</h3>
                 <p>{l.desc}</p>
@@ -48,6 +51,9 @@ export default function WartPage({ t }) {
           <div className="cards">
             {p.care.map((c) => (
               <article className="card" key={c.name}>
+                <div className="card-img">
+                  <img src={c.image} alt={c.name} loading="lazy" />
+                </div>
                 <p className="card-label">{c.badge}</p>
                 <h3>{c.name}</h3>
                 <p>{c.desc}</p>

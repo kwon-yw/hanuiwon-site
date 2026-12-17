@@ -31,9 +31,36 @@ export default function RecoveryPage({ t }) {
           <div className="cards">
             {p.types.map((ty) => (
               <article className="card" key={ty.name}>
+                <div className="card-img">
+                  <img src={ty.image} alt={ty.name} loading="lazy" />
+                </div>
                 <h3>{ty.name}</h3>
                 <p className="card-tagline">{ty.shape}</p>
                 <p>{ty.desc}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <h2 className="page-h2">BEFORE &amp; AFTER</h2>
+          <div className="cases">
+            {p.cases.map((c) => (
+              <article className="case-card" key={c.title}>
+                <div className="case-pair">
+                  <figure>
+                    <img src={c.before} alt="" loading="lazy" />
+                    <figcaption>BEFORE</figcaption>
+                  </figure>
+                  <figure>
+                    <img src={c.after} alt="" loading="lazy" />
+                    <figcaption>AFTER</figcaption>
+                  </figure>
+                </div>
+                <h3>{c.title}</h3>
+                <p>{c.caption}</p>
               </article>
             ))}
           </div>

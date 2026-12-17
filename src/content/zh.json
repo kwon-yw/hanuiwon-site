@@ -171,22 +171,6 @@
         }
       ],
       "duoTitle": "按部位深度定制的双头手柄",
-      "duo": [
-        {
-          "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
-          "name": "Shallow 3mm 手柄",
-          "tagline": "真皮胶原蛋白重塑 · 集中改善细纹与弹性",
-          "areas": "眼周 · 苹果肌 · 法令纹周边 · 颈部",
-          "effect": "无脂肪减少负担，强化真皮密度与弹性"
-        },
-        {
-          "label": "02 · DEEP HANDPIECE · 7mm TARGET",
-          "name": "Deep 7mm 手柄",
-          "tagline": "局部脂肪塑形 · 改善双下巴与松弛下颌线",
-          "areas": "双下巴 · 深层脸颊 · 下颌 · 鬓角",
-          "effect": "整理多余脂肪 · 完成利落的 V 轮廓"
-        }
-      ],
       "exclusiveTitle": "로담弘大店独有的防脸颊凹陷 1:1 设计",
       "exclusiveSubtitle": "术前诊断面部骨架与脂肪分布，精准分配各部位能量。",
       "exclusive": [
@@ -213,7 +197,24 @@
         "希望不造成脸颊凹陷、自然整理轮廓者",
         "临近重要日程，希望立即紧致者"
       ],
-      "cta": "申请温达提升咨询"
+      "cta": "申请温达提升咨询",
+      "lifting3": {
+        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "name": "Shallow 3mm 手柄",
+        "tagline": "真皮胶原蛋白重塑 · 集中改善细纹与弹性",
+        "areas": "眼周 · 苹果肌 · 法令纹周边 · 颈部",
+        "effect": "无脂肪减少负担，强化真皮密度与弹性",
+        "image": "images/treatments/shallow3.jpg"
+      },
+      "lifting4": {
+        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "name": "Deep 7mm 手柄",
+        "tagline": "局部脂肪塑形 · 改善双下巴与松弛下颌线",
+        "areas": "双下巴 · 深层脸颊 · 下颌 · 鬓角",
+        "effect": "整理多余脂肪 · 完成利落的 V 轮廓",
+        "image": "images/treatments/deep7.jpg"
+      },
+      "meshImage": "images/treatments/mesh.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -250,14 +251,16 @@
           "name": "Er:YAG 激光",
           "desc": "只对病变部位进行轻薄精细磨削，最小化周边热损伤。",
           "feature": "热损伤·泛红最小化",
-          "fit": "薄而细腻的扁平疣"
+          "fit": "薄而细腻的扁平疣",
+          "image": "images/treatments/er-yag.jpg"
         },
         {
           "badge": "稳定磨削·止血 · 10600nm",
           "name": "CO₂ 激光",
           "desc": "精细气化的同时实现微血管止血与消毒效果。",
           "feature": "精准气化与止血作用",
-          "fit": "隆起的肉刺·脂溢性角化"
+          "fit": "隆起的肉刺·脂溢性角化",
+          "image": "images/treatments/co2.jpg"
         }
       ],
       "laserNote": "院长亲自检查面部状态后，根据病变的深度与分布，设计 Er:YAG 单独、CO₂ 单独或双激光并行的最佳组合。",
@@ -267,17 +270,20 @@
         {
           "badge": "01 · 疤痕最小化",
           "name": "新肉药针",
-          "desc": "以针刺激与精制药针强化自愈力，无凹痕或色素痕迹地恢复细腻肤质。"
+          "desc": "以针刺激与精制药针强化自愈力，无凹痕或色素痕迹地恢复细腻肤质。",
+          "image": "images/treatments/pharmaco.jpg"
         },
         {
           "badge": "02 · 复发预防",
           "name": "PDT 免疫治疗",
-          "desc": "以光敏剂与特定波长光线抑制潜伏病毒活动，提升皮肤自身免疫力预防复发。"
+          "desc": "以光敏剂与特定波长光线抑制潜伏病毒活动，提升皮肤自身免疫力预防复发。",
+          "image": "images/treatments/pdt.jpg"
         },
         {
           "badge": "03 · 舒缓·再生",
           "name": "벨라룩스 LED",
-          "desc": "以特殊光线照射促进受损细胞修复，快速缓解术后泛红与刺激。"
+          "desc": "以特殊光线照射促进受损细胞修复，快速缓解术后泛红与刺激。",
+          "image": "images/treatments/led.jpg"
         }
       ],
       "cta": "申请扁平疣咨询"
@@ -307,17 +313,20 @@
         {
           "name": "痤疮疤痕",
           "shape": "冰锥型 · 箱车型 · 滚动型",
-          "desc": "从深陷疤痕到边界清晰的疤痕，细腻松解粘连的真皮层。"
+          "desc": "从深陷疤痕到边界清晰的疤痕，细腻松解粘连的真皮层。",
+          "image": "images/treatments/scar-acne.jpg"
         },
         {
           "name": "水痘·带状疱疹疤痕",
           "shape": "凹陷型 · 圆形疤痕",
-          "desc": "缩小幼时形成的圆形深陷疤痕落差，使其自然填平。"
+          "desc": "缩小幼时形成的圆形深陷疤痕落差，使其自然填平。",
+          "image": "images/treatments/scar-chicken.jpg"
         },
         {
           "name": "整形·手术·外伤疤痕",
           "shape": "切开 · 缝合 · 指甲痕迹",
-          "desc": "精细剥离纤维化粘连的坚硬组织，淡化疤痕痕迹。"
+          "desc": "精细剥离纤维化粘连的坚硬组织，淡化疤痕痕迹。",
+          "image": "images/treatments/scar-surgery.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -361,7 +370,27 @@
         "鼻部有针扎样凹陷疤痕者",
         "两颊有复合型凹陷疤痕者"
       ],
-      "cta": "申请新肉针咨询"
+      "cta": "申请新肉针咨询",
+      "cases": [
+        {
+          "title": "痤疮凹陷疤痕 新肌修复前后对比",
+          "caption": "以新肉针Cora Therapy填平出光滑肤质",
+          "before": "images/treatments/case1-before.jpg",
+          "after": "images/treatments/case1-after.jpg"
+        },
+        {
+          "title": "印堂·额头疤痕 新肌修复前后对比",
+          "caption": "1:1院长亲自诊断后的定制新肌再生护理",
+          "before": "images/treatments/case2-before.jpg",
+          "after": "images/treatments/case2-after.jpg"
+        },
+        {
+          "title": "脸颊·鼻头疤痕 新肌修复前后对比",
+          "caption": "减少周边皮肤损伤的精细新肌修复",
+          "before": "images/treatments/case3-before.jpg",
+          "after": "images/treatments/case3-after.jpg"
+        }
+      ]
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",

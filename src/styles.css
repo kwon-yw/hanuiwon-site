@@ -541,3 +541,23 @@ a { color: inherit; text-decoration: none; }
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
+
+/* ---------- 시안 배선: 스플릿 페이지 · 전후비교 · 원형 이미지 ---------- */
+.wrap.story-split { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+@media (max-width: 799px) { .wrap.story-split { grid-template-columns: 1fr; gap: 26px; } }
+.story-split .story-img { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.story-split .story-img img { width: 100%; display: block; }
+.story-img.mesh-img { margin: 26px 0 30px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.story-img.mesh-img img { width: 100%; display: block; }
+.card-img.circle { aspect-ratio: 1 / 1; border-radius: 50%; width: 62%; margin: 0 auto 16px; }
+.cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px; }
+.case-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+.case-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.case-pair figure { margin: 0; position: relative; border-radius: 10px; overflow: hidden; }
+.case-pair img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.case-pair figcaption {
+  position: absolute; top: 8px; left: 8px; background: var(--ink); color: #fff;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; padding: 3px 8px; border-radius: 999px;
+}
+.case-card h3 { font-family: "Noto Serif KR", serif; font-weight: 500; font-size: 1rem; margin-bottom: 4px; }
+.case-card p { font-size: 0.85rem; color: var(--ink-soft); }
