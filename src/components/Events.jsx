@@ -27,6 +27,7 @@ function EventMedia({ p }) {
 }
 
 export default function Events({ t, lang, popups }) {
+  if (!popups.length) return null
   const now = new Date()
   const list = [...popups].sort((a, b) => String(b.start || '').localeCompare(String(a.start || '')))
   return (

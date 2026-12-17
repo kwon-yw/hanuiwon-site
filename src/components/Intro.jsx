@@ -23,7 +23,7 @@ export default function Intro({ t }) {
           </div>
         </div>
         <div className="intro-photo">
-          <img src="images/intro.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />
+          <img src="images/intro.jpg" alt="" loading="lazy" onError={(e) => e.currentTarget.parentElement.style.display = 'none'} />
         </div>
       </div>
     </section>
