@@ -564,3 +564,10 @@ a { color: inherit; text-decoration: none; }
 /* 원장 2인 사진 — 전체 노출 + 반응형 축소 */
 .band-fit { max-width: 940px; margin: 0 auto; padding: 0 20px; }
 .band-fit img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); display: block; }
+
+/* 이벤트 카드 — 유튜브 썸네일 크기, 3개 한 줄 (모바일 포함) */
+.promo-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.promo-card { display: block; border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.2s ease; }
+.promo-card:hover { transform: translateY(-3px); }
+.promo-card img { width: 100%; display: block; }
+.promo-note { margin-top: 14px; font-size: 0.82rem; color: var(--ink-soft); text-align: center; }
