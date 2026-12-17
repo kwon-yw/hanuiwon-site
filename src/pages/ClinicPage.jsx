@@ -39,6 +39,17 @@ export default function ClinicPage({ t }) {
   const p = t.pages.clinic
   return (
     <main className="page">
+      <section className="page-hero split">
+        <div className="page-hero-img tall">
+          <img src={p.reception} alt="" />
+        </div>
+        <div className="wrap page-hero-copy">
+          <p className="page-kicker">{p.kicker}</p>
+          <h1>{p.title}</h1>
+          <p className="page-sub">{p.subtitle}</p>
+        </div>
+      </section>
+
       {p.story.map((s, i) => (
         <section
           key={i}
@@ -68,8 +79,8 @@ export default function ClinicPage({ t }) {
         </section>
       ))}
 
-      <div className="impact-band">
-        <img src={p.reception} alt="" loading="lazy" />
+      <div className="impact-band top">
+        <img src={p.receptionWide} alt="" loading="lazy" />
       </div>
 
       <section className="section">
@@ -79,8 +90,8 @@ export default function ClinicPage({ t }) {
           <div className="doctors">
             {p.doctors.map((d) => (
               <div className="doctor" key={d.name}>
-                <div className="doctor-photo">
-                  <img src={d.photo} alt={d.name} loading="lazy" onError={(e) => e.currentTarget.remove()} />
+                <div className="doctor-photo lg">
+                  <img src={d.photo} alt={d.name} onError={(e) => e.currentTarget.parentElement.style.display = 'none'} />
                 </div>
                 <div className="doctor-info">
                   <p className="doctor-name">
@@ -99,7 +110,7 @@ export default function ClinicPage({ t }) {
         </div>
       </section>
 
-      <div className="impact-band">
+      <div className="impact-band top">
         <img src={p.directorsImage} alt="" loading="lazy" />
       </div>
 

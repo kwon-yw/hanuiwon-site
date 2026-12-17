@@ -463,7 +463,8 @@
         }
       ],
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg"
+      "directorsImage": "images/clinic/directors.jpg",
+      "receptionWide": "images/clinic/reception-wide.jpg"
     }
   },
   "bottom": {

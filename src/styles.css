@@ -500,3 +500,11 @@ a { color: inherit; text-decoration: none; }
   .story-items { gap: 14px; }
   .hero-copy-col { padding-top: 26px; padding-bottom: 36px; }
 }
+
+/* ---------- 사진 짤림 수정: 얼굴 위치 밴드 · 큰 원장 사진 ---------- */
+.impact-band.top img { object-position: center 20%; }
+.doctor-photo.lg {
+  width: clamp(120px, 16vw, 170px); height: auto; aspect-ratio: 3 / 4;
+  border-radius: 12px;
+}
+.doctor-photo.lg img { object-position: center 15%; }
