@@ -71,7 +71,7 @@ export default function Hero({ t }) {
   }, [sets.length, reduce])
 
   return (
-    <section className="hero" id="home">
+    <section className="hero" style={{ backgroundImage: 'url(images/hero-composed.jpg)' }}>
       <Particles />
       <div className="wrap hero-copy">
         <h1 className="sr-only">{sets[0].title}</h1>
