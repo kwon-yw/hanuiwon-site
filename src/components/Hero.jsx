@@ -72,31 +72,26 @@ export default function Hero({ t }) {
 
   return (
     <section className="hero" id="home">
-      <div className="hero-model" aria-hidden="true">
-        <img src="images/hero-model.jpg" alt="" />
-      </div>
-      <div className="hero-copy-col" style={hero.poster ? { backgroundImage: `url(${hero.poster})` } : undefined}>
-        <Particles />
-        <div className="hero-copy">
-          <h1 className="sr-only">{sets[0].title}</h1>
-          <div className="hero-sets">
-            {sets.map((s, i) => (
-              <div key={i} className={i === idx ? 'hero-set on' : 'hero-set'} aria-hidden={i !== idx}>
-                {s.kicker && <p className="hero-kicker">{s.kicker}</p>}
-                <span className="hero-divider" aria-hidden="true" />
-                <p className="hero-title">{s.title}</p>
-                <p className="hero-sub">{s.subtitle}</p>
-              </div>
-            ))}
-          </div>
-          <div className="hero-ctas">
-            <a className="btn btn-primary" href={t.links.consult} target="_blank" rel="noopener">
-              {hero.cta1}
-            </a>
-            <a className="btn btn-ghost" href={t.links.reserve} target="_blank" rel="noopener">
-              {hero.cta2}
-            </a>
-          </div>
+      <Particles />
+      <div className="wrap hero-copy">
+        <h1 className="sr-only">{sets[0].title}</h1>
+        <div className="hero-sets">
+          {sets.map((s, i) => (
+            <div key={i} className={i === idx ? 'hero-set on' : 'hero-set'} aria-hidden={i !== idx}>
+              {s.kicker && <p className="hero-kicker">{s.kicker}</p>}
+              <span className="hero-divider" aria-hidden="true" />
+              <p className="hero-title">{s.title}</p>
+              <p className="hero-sub">{s.subtitle}</p>
+            </div>
+          ))}
+        </div>
+        <div className="hero-ctas">
+          <a className="btn btn-primary" href={t.links.consult} target="_blank" rel="noopener">
+            {hero.cta1}
+          </a>
+          <a className="btn btn-ghost" href={t.links.reserve} target="_blank" rel="noopener">
+            {hero.cta2}
+          </a>
         </div>
       </div>
     </section>
