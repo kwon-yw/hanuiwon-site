@@ -19,7 +19,7 @@ export default function SectionBlock({ s, t }) {
       return (
         <section className={`story story-split${s.flip ? ' flip' : ''}${s.dark ? ' dark' : ''}`}>
           <div className="story-img" aria-hidden="true">
-            <img src={s.image} alt="" loading="lazy" />
+            <img src={s.image} alt="" />
           </div>
           <div className="wrap story-inner">
             <Reveal>
@@ -44,7 +44,7 @@ export default function SectionBlock({ s, t }) {
         <section className={`story story-steps${s.image ? ' has-img' : ''}${s.dark ? ' dark' : ''}`}>
           {s.image && (
             <div className="story-img" aria-hidden="true">
-              <img src={s.image} alt="" loading="lazy" />
+              <img src={s.image} alt="" />
             </div>
           )}
           <div className="wrap story-inner">
@@ -78,7 +78,7 @@ export default function SectionBlock({ s, t }) {
                 <article className="card card5" key={c.en || j}>
                   <Reveal delay={j * 110}>
                     <div className="card-img">
-                      <img src={c.image} alt={c.name} loading="lazy" />
+                      <img src={c.image} alt={c.name} />
                     </div>
                     <p className="card-label">
                       {String(j + 1).padStart(2, '0')} · {c.en}

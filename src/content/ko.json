@@ -157,17 +157,20 @@
         {
           "label": "01 · MICROWAVE ENERGY",
           "name": "2.45GHz 특수 마이크로파",
-          "desc": "에너지의 약 80%가 진피층에 직접 도달하여 불필요한 지방을 정돈하고 탄력을 강화합니다."
+          "desc": "에너지의 약 80%가 진피층에 직접 도달하여 불필요한 지방을 정돈하고 탄력을 강화합니다.",
+          "image": "images/treatments/feat-microwave.jpg"
         },
         {
           "label": "02 · CONTACT COOLING",
           "name": "사파이어 컨택트 쿨링",
-          "desc": "통합 냉각 시스템이 표피 온도를 차갑게 유지하여 마취 없이도 통증과 열감을 최소화합니다."
+          "desc": "통합 냉각 시스템이 표피 온도를 차갑게 유지하여 마취 없이도 통증과 열감을 최소화합니다.",
+          "image": "images/treatments/feat-cooling.jpg"
         },
         {
           "label": "03 · DUAL DEPTH HANDPIECE",
           "name": "3mm · 7mm 맞춤 듀얼 설계",
-          "desc": "부위별 피부 두께에 맞춰 3mm와 7mm 핸드피스를 교차 적용해 정교한 얼굴선을 완성합니다."
+          "desc": "부위별 피부 두께에 맞춰 3mm와 7mm 핸드피스를 교차 적용해 정교한 얼굴선을 완성합니다.",
+          "image": "images/treatments/feat-dual.jpg"
         }
       ],
       "duoTitle": "부위별 깊이에 맞춘 듀얼 핸드피스",
@@ -296,15 +299,18 @@
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
-          "name": "흉터에 새살을 채워 올리고"
+          "name": "흉터에 새살을 채워 올리고",
+          "image": "images/treatments/step-regeneration.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
-          "name": "흉터 주변의 조직을 정돈하고"
+          "name": "흉터 주변의 조직을 정돈하고",
+          "image": "images/treatments/step-remodeling.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
-          "name": "표면을 매끄럽게 다듬는"
+          "name": "표면을 매끄럽게 다듬는",
+          "image": "images/treatments/step-resurfacing.jpg"
         }
       ],
       "typesTitle": "오래되고 깊게 패인 흉터, 포기하지 마세요.",
@@ -452,7 +458,9 @@
         "title": "피부 속 지지층을 세우는 새살리프팅",
         "body": "새살침으로 진피조직의 복원을 이끌어 온 홍대 로담한의원의 10년, 축적된 데이터를 기반으로 표면의 결 개선을 넘어 깊은 탄력과 라인까지 통합 설계합니다.",
         "bg": "silk",
-        "type": "statement"
+        "type": "statement",
+        "link": "/#/lifting",
+        "linkLabel": "리프팅 자세히 보기"
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
@@ -464,7 +472,9 @@
           "맞춤형 레이저 시술 — 온다·울테라이트 등 내 피부에 꼭 맞는 정밀 시술"
         ],
         "image": "images/hero-model.jpg",
-        "type": "split"
+        "type": "split",
+        "link": "/#/wart",
+        "linkLabel": "편평사마귀 치료 안내"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",
@@ -477,7 +487,9 @@
         ],
         "type": "split",
         "flip": true,
-        "image": "images/main-skin.jpg"
+        "image": "images/main-skin.jpg",
+        "link": "/#/recovery",
+        "linkLabel": "새살 회복 자세히 보기"
       },
       {
         "kicker": "3-STEP RECOVERY PROTOCOL",
@@ -489,7 +501,9 @@
           "03 다듬기 — 피부 표면의 단차를 매끄럽게 다듬어 완성합니다."
         ],
         "type": "steps",
-        "image": "images/main-model.jpg"
+        "image": "images/main-model.jpg",
+        "link": "/#/recovery",
+        "linkLabel": "새살 회복 자세히 보기"
       },
       {
         "type": "cards5",
@@ -528,7 +542,9 @@
             "desc": "넓어진 모공을 수축하고 피부 탄력을 복원합니다.",
             "image": "images/therapy/therapy5.jpg"
           }
-        ]
+        ],
+        "link": "/#/clinic",
+        "linkLabel": "클리닉 둘러보기"
       },
       {
         "kicker": "RODAM MEDICAL TEAM",

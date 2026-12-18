@@ -157,17 +157,20 @@
         {
           "label": "01 · MICROWAVE ENERGY",
           "name": "2.45GHz 特殊微波",
-          "desc": "约 80% 的能量直达真皮层，整理多余脂肪并强化弹性。"
+          "desc": "约 80% 的能量直达真皮层，整理多余脂肪并强化弹性。",
+          "image": "images/treatments/feat-microwave.jpg"
         },
         {
           "label": "02 · CONTACT COOLING",
           "name": "蓝宝石接触冷却",
-          "desc": "一体化冷却系统保持表皮凉爽，无需麻醉即可将疼痛与灼热感降至最低。"
+          "desc": "一体化冷却系统保持表皮凉爽，无需麻醉即可将疼痛与灼热感降至最低。",
+          "image": "images/treatments/feat-cooling.jpg"
         },
         {
           "label": "03 · DUAL DEPTH HANDPIECE",
           "name": "3mm · 7mm 定制双头设计",
-          "desc": "根据部位皮肤厚度交替应用 3mm 与 7mm 手柄，塑造精致脸型。"
+          "desc": "根据部位皮肤厚度交替应用 3mm 与 7mm 手柄，塑造精致脸型。",
+          "image": "images/treatments/feat-dual.jpg"
         }
       ],
       "duoTitle": "按部位深度定制的双头手柄",
@@ -296,15 +299,18 @@
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
-          "name": "为疤痕注入新肌"
+          "name": "为疤痕注入新肌",
+          "image": "images/treatments/step-regeneration.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
-          "name": "整理疤痕周边组织"
+          "name": "整理疤痕周边组织",
+          "image": "images/treatments/step-remodeling.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
-          "name": "打磨出光滑表面"
+          "name": "打磨出光滑表面",
+          "image": "images/treatments/step-resurfacing.jpg"
         }
       ],
       "typesTitle": "陈旧而深陷的疤痕，请不要放弃。",
@@ -452,7 +458,9 @@
         "title": "重建肌肤深层支持结构的新肉提升",
         "body": "以新肉针引领真皮组织修复的弘大로담한의원十年经验，基于积累的数据，超越表面纹理改善，统一设计深层弹性与轮廓。",
         "bg": "silk",
-        "type": "statement"
+        "type": "statement",
+        "link": "/#/lifting",
+        "linkLabel": "了解提升详情"
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
@@ -464,7 +472,9 @@
           "定制激光治疗 — 温达、超声刀等精准匹配"
         ],
         "type": "split",
-        "image": "images/hero-model.jpg"
+        "image": "images/hero-model.jpg",
+        "link": "/#/wart",
+        "linkLabel": "扁平疣治疗"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",
@@ -477,7 +487,9 @@
         ],
         "type": "split",
         "flip": true,
-        "image": "images/main-skin.jpg"
+        "image": "images/main-skin.jpg",
+        "link": "/#/recovery",
+        "linkLabel": "新肌修复详情"
       },
       {
         "kicker": "3-STEP RECOVERY PROTOCOL",
@@ -489,7 +501,9 @@
           "03 打磨 — 将表面落差打磨至平滑完成"
         ],
         "type": "steps",
-        "image": "images/main-model.jpg"
+        "image": "images/main-model.jpg",
+        "link": "/#/recovery",
+        "linkLabel": "新肌修复详情"
       },
       {
         "type": "cards5",
@@ -528,7 +542,9 @@
             "desc": "收缩扩大的毛孔，恢复皮肤弹性。",
             "image": "images/therapy/therapy5.jpg"
           }
-        ]
+        ],
+        "link": "/#/clinic",
+        "linkLabel": "了解클리닉医院"
       },
       {
         "kicker": "RODAM MEDICAL TEAM",

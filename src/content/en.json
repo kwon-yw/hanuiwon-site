@@ -157,17 +157,20 @@
         {
           "label": "01 · MICROWAVE ENERGY",
           "name": "2.45GHz special microwave",
-          "desc": "About 80% of the energy reaches the dermis directly, tidying unnecessary fat and reinforcing elasticity."
+          "desc": "About 80% of the energy reaches the dermis directly, tidying unnecessary fat and reinforcing elasticity.",
+          "image": "images/treatments/feat-microwave.jpg"
         },
         {
           "label": "02 · CONTACT COOLING",
           "name": "Sapphire contact cooling",
-          "desc": "An integrated cooling system keeps the epidermis cool — less pain and heat without anesthesia."
+          "desc": "An integrated cooling system keeps the epidermis cool — less pain and heat without anesthesia.",
+          "image": "images/treatments/feat-cooling.jpg"
         },
         {
           "label": "03 · DUAL DEPTH HANDPIECE",
           "name": "3mm · 7mm dual-depth design",
-          "desc": "3mm and 7mm handpieces applied in combination, matched to the skin thickness of each area."
+          "desc": "3mm and 7mm handpieces applied in combination, matched to the skin thickness of each area.",
+          "image": "images/treatments/feat-dual.jpg"
         }
       ],
       "duoTitle": "Dual handpieces matched to per-area depth",
@@ -296,15 +299,18 @@
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
-          "name": "Fill the scar with new skin"
+          "name": "Fill the scar with new skin",
+          "image": "images/treatments/step-regeneration.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
-          "name": "Tidy the tissue around it"
+          "name": "Tidy the tissue around it",
+          "image": "images/treatments/step-remodeling.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
-          "name": "Refine the surface smooth"
+          "name": "Refine the surface smooth",
+          "image": "images/treatments/step-resurfacing.jpg"
         }
       ],
       "typesTitle": "Old, deep, depressed scars — don't give up.",
@@ -452,7 +458,9 @@
         "title": "Saesal Lifting — rebuilding the skin's inner support layer",
         "body": "Ten years of Saesalchim at Rodam Hongdae, restoring dermal structure. Built on accumulated data, we design beyond surface refinement — for deep elasticity and contour.",
         "bg": "silk",
-        "type": "statement"
+        "type": "statement",
+        "link": "/#/lifting",
+        "linkLabel": "Explore Lifting"
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
@@ -464,7 +472,9 @@
           "Tailored laser treatment — Onda, Ulthera and more, matched to your skin"
         ],
         "type": "split",
-        "image": "images/hero-model.jpg"
+        "image": "images/hero-model.jpg",
+        "link": "/#/wart",
+        "linkLabel": "Flat Wart Treatment"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",
@@ -477,7 +487,9 @@
         ],
         "type": "split",
         "flip": true,
-        "image": "images/main-skin.jpg"
+        "image": "images/main-skin.jpg",
+        "link": "/#/recovery",
+        "linkLabel": "Saesal Recovery Details"
       },
       {
         "kicker": "3-STEP RECOVERY PROTOCOL",
@@ -489,7 +501,9 @@
           "03 Refine — finish by smoothing the surface step-off"
         ],
         "type": "steps",
-        "image": "images/main-model.jpg"
+        "image": "images/main-model.jpg",
+        "link": "/#/recovery",
+        "linkLabel": "Saesal Recovery Details"
       },
       {
         "type": "cards5",
@@ -528,7 +542,9 @@
             "desc": "Contracts enlarged pores and restores elasticity.",
             "image": "images/therapy/therapy5.jpg"
           }
-        ]
+        ],
+        "link": "/#/clinic",
+        "linkLabel": "Explore the Clinic"
       },
       {
         "kicker": "RODAM MEDICAL TEAM",

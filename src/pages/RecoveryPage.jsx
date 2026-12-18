@@ -16,6 +16,9 @@ export default function RecoveryPage({ t }) {
           <div className="cards">
             {p.steps.map((s) => (
               <article className="card" key={s.label}>
+                <div className="card-img">
+                  <img src={s.image} alt={s.name} />
+                </div>
                 <p className="card-label">{s.label}</p>
                 <h3>{s.name}</h3>
               </article>
@@ -32,7 +35,7 @@ export default function RecoveryPage({ t }) {
             {p.types.map((ty) => (
               <article className="card" key={ty.name}>
                 <div className="card-img">
-                  <img src={ty.image} alt={ty.name} loading="lazy" />
+                  <img src={ty.image} alt={ty.name} />
                 </div>
                 <h3>{ty.name}</h3>
                 <p className="card-tagline">{ty.shape}</p>
@@ -51,11 +54,11 @@ export default function RecoveryPage({ t }) {
               <article className="case-card" key={c.title}>
                 <div className="case-pair">
                   <figure>
-                    <img src={c.before} alt="" loading="lazy" />
+                    <img src={c.before} alt="" />
                     <figcaption>BEFORE</figcaption>
                   </figure>
                   <figure>
-                    <img src={c.after} alt="" loading="lazy" />
+                    <img src={c.after} alt="" />
                     <figcaption>AFTER</figcaption>
                   </figure>
                 </div>
@@ -75,7 +78,7 @@ export default function RecoveryPage({ t }) {
             {p.complex.map((c) => (
               <article className="card" key={c.en}>
                 <div className="card-img">
-                  <img src={c.image} alt={c.name} loading="lazy" />
+                  <img src={c.image} alt={c.name} />
                 </div>
                 <p className="card-label">{c.en}</p>
                 <h3>{c.name}</h3>

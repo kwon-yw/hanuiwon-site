@@ -20,6 +20,9 @@ export default function LiftingPage({ t }) {
           <div className="cards">
             {p.features.map((f) => (
               <article className="card" key={f.label}>
+                <div className="card-img">
+                  <img src={f.image} alt={f.name} />
+                </div>
                 <p className="card-label">{f.label}</p>
                 <h3>{f.name}</h3>
                 <p>{f.desc}</p>
@@ -30,13 +33,13 @@ export default function LiftingPage({ t }) {
       </section>
 
       <div className="impact-band">
-        <img src="images/treatments/handpieces.jpg" alt="" loading="lazy" />
+        <img src="images/treatments/handpieces.jpg" alt="" />
       </div>
 
       <section className="section">
         <div className="wrap story-split">
           <div className="story-img">
-            <img src={p.lifting3.image} alt="" loading="lazy" />
+            <img src={p.lifting3.image} alt="" />
           </div>
           <div>
             <p className="card-label">{p.lifting3.label}</p>
@@ -58,7 +61,7 @@ export default function LiftingPage({ t }) {
             <p className="card-row"><strong>기대 효과</strong> {p.lifting4.effect}</p>
           </div>
           <div className="story-img">
-            <img src={p.lifting4.image} alt="" loading="lazy" />
+            <img src={p.lifting4.image} alt="" />
           </div>
         </div>
       </section>
@@ -68,7 +71,7 @@ export default function LiftingPage({ t }) {
           <h2 className="page-h2">{p.exclusiveTitle}</h2>
           <p className="section-sub">{p.exclusiveSubtitle}</p>
           <div className="story-img mesh-img">
-            <img src={p.meshImage} alt="" loading="lazy" />
+            <img src={p.meshImage} alt="" />
           </div>
           <ol className="steps">
             {p.exclusive.map((s) => (

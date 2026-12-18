@@ -78,7 +78,7 @@ export default function ClinicPage({ t }) {
       </section>
 
       <div className="band-fit">
-        <img src={p.directorsImage} alt="" loading="lazy" />
+        <img src={p.directorsImage} alt="" />
       </div>
 
       <section className="section alt">
@@ -86,7 +86,7 @@ export default function ClinicPage({ t }) {
           <h2 className="page-h2">{p.galleryTitle}</h2>
           <div className="gallery">
             {p.gallery.map((src, i) => (
-              <img key={src} src={src} alt={`${p.galleryTitle} ${i + 1}`} loading="lazy" />
+              <img key={src} src={src} alt={`${p.galleryTitle} ${i + 1}`} />
             ))}
           </div>
           <div className="page-cta">
