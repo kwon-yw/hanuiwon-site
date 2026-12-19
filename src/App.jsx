@@ -5,7 +5,6 @@ import shian from './data/shian.json'
 import videos from './data/videos.json'
 import popups from './data/popups.json'
 import Header from './components/Header.jsx'
-import Hero from './components/Hero.jsx'
 import SectionBlock from './components/SectionBlock.jsx'
 import PromoSection from './components/PromoSection.jsx'
 import YouTube from './components/YouTube.jsx'
@@ -25,9 +24,10 @@ function ScrollToTop() {
 
 function Home({ t, lang }) {
   return (
-    <main>
-      <Hero t={t} />
-      <ShianFlow images={shian.main} altPrefix="메인" />
+    <main className="silk-home">
+      {(t.main?.sections || []).map((s, i) => (
+        <SectionBlock key={i} s={s} t={t} />
+      ))}
       <PromoSection t={t} id="event" />
       <YouTube t={t} lang={lang} videos={videos.videos} />
       <Visit t={t} />
