@@ -147,7 +147,7 @@ export default function SectionBlock({ s, t }) {
                     <p className="ds-name">
                       {d.name} <span className="doctor-role">{d.title}</span>
                     </p>
-                    <ul className="doctor-history">
+                    <ul className="ds-history">
                       {(d.history || []).map((h) => (
                         <li key={h}>{h}</li>
                       ))}
