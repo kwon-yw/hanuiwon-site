@@ -361,6 +361,11 @@ a { color: inherit; text-decoration: none; }
   font-family: "Cormorant Garamond", serif; letter-spacing: 0.24em;
   text-transform: uppercase; color: var(--accent); font-weight: 500; font-size: 0.72rem;
 }
+.ps-line {
+  display: block; width: clamp(96px, 30vw, 150px); height: 1px;
+  margin: clamp(16px, 4.5vw, 24px) auto;
+  background: linear-gradient(90deg, transparent, #d8b98a 25%, #b98d4f 50%, #d8b98a 75%, transparent);
+}
 .ps-title {
   font-family: "Noto Serif KR", serif; font-weight: 500;
   font-size: clamp(1.35rem, 5.4vw, 1.95rem); line-height: 1.42;

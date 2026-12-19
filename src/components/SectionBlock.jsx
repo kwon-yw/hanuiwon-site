@@ -17,7 +17,9 @@ export default function SectionBlock({ s, t }) {
         <section className="ps ps-statement">
           <Reveal>
             <p className="ps-kicker">{s.kicker}</p>
+            <span className="ps-line" aria-hidden="true" />
             <h2 className="ps-title">{s.title}</h2>
+            <span className="ps-line" aria-hidden="true" />
             {s.body && <p className="ps-body">{s.body}</p>}
           </Reveal>
         </section>
