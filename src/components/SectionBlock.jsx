@@ -123,43 +123,6 @@ export default function SectionBlock({ s, t, event }) {
           </div>
         </section>
       )
-    case 'team':
-      return (
-        <section className="ps ps-team">
-          <div className="wrap-inner">
-            <Reveal>
-              <p className="ps-kicker">{s.kicker}</p>
-              <h2 className="ps-title">{s.title}</h2>
-            </Reveal>
-            <div className="doctors">
-              {((t.pages && t.pages.clinic && t.pages.clinic.doctors) || t.doctors || []).map((d) => (
-                <div className="doctor-story" key={d.name}>
-                  <Reveal className="ds-photo-wrap" delay={100}>
-                    <img
-                      className="ds-photo"
-                      src={d.photo}
-                      alt={d.name}
-                      onError={(e) => (e.currentTarget.parentElement.style.visibility = 'hidden')}
-                    />
-                  </Reveal>
-                  <Reveal className="ds-body" delay={280}>
-                    <p className="ds-quote">{d.quote}</p>
-                    <p className="ds-name">
-                      {d.name} <span className="doctor-role">{d.title}</span>
-                    </p>
-                    <ul className="ds-history">
-                      {(d.history || []).map((h) => (
-                        <li key={h}>{h}</li>
-                      ))}
-                    </ul>
-                  </Reveal>
-                </div>
-              ))}
-            </div>
-            {linkBtn}
-          </div>
-        </section>
-      )
     case 'recovery-open': {
       const lines = s.title.split('\n')
       return (
