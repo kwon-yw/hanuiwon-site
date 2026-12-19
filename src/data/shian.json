@@ -2,166 +2,166 @@
   "main": [
     {
       "src": "images/pages/main/1.jpg",
-      "w": 1024,
-      "h": 1535
+      "w": 998,
+      "h": 1465
     },
     {
       "src": "images/pages/main/2.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/main/3.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/main/4.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/main/5.jpg",
       "w": 1500,
-      "h": 643
+      "h": 629
     },
     {
       "src": "images/pages/main/6.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     }
   ],
   "lifting": [
     {
       "src": "images/pages/lifting/1.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/lifting/2.jpg",
       "w": 1500,
-      "h": 1125
+      "h": 1101
     },
     {
       "src": "images/pages/lifting/3.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/lifting/4.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/lifting/5.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/lifting/6.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/lifting/7.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     }
   ],
   "wart": [
     {
       "src": "images/pages/wart/1.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/wart/2.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/wart/3.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/wart/4.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     }
   ],
   "recovery": [
     {
       "src": "images/pages/recovery/1.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/recovery/2.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/recovery/3.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/recovery/4.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/recovery/5.jpg",
       "w": 1500,
-      "h": 2000
+      "h": 1959
     },
     {
       "src": "images/pages/recovery/6.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     }
   ],
   "clinic": [
     {
       "src": "images/pages/clinic/1.jpg",
-      "w": 1500,
-      "h": 1013
+      "w": 1487,
+      "h": 984
     },
     {
       "src": "images/pages/clinic/2.jpg",
       "w": 1500,
-      "h": 843
+      "h": 826
     },
     {
       "src": "images/pages/clinic/3.jpg",
-      "w": 1352,
-      "h": 856
+      "w": 1318,
+      "h": 817
     },
     {
       "src": "images/pages/clinic/4.jpg",
-      "w": 1481,
-      "h": 856
+      "w": 1443,
+      "h": 817
     },
     {
       "src": "images/pages/clinic/5.jpg",
       "w": 1500,
-      "h": 808
+      "h": 791
     },
     {
       "src": "images/pages/clinic/6.jpg",
       "w": 1500,
-      "h": 819
+      "h": 802
     },
     {
       "src": "images/pages/clinic/7.jpg",
-      "w": 1437,
-      "h": 787
+      "w": 1401,
+      "h": 751
     },
     {
       "src": "images/pages/clinic/8.jpg",
-      "w": 1025,
-      "h": 856
+      "w": 999,
+      "h": 817
     }
   ]
 }
