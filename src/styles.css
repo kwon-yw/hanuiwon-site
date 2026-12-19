@@ -384,7 +384,7 @@ a { color: inherit; text-decoration: none; }
   aspect-ratio: 3 / 2;
   background: linear-gradient(175deg, #fbf8f2 0%, #f3ede1 55%, #e9e1d0 100%);
 }
-.ps-photo.big { aspect-ratio: 3 / 2; }
+.ps-photo.big { aspect-ratio: 3 / 4; }
 .ps-photo img {
   width: 100%; height: 100%; object-fit: contain;
   object-position: bottom center; display: block;
@@ -716,7 +716,6 @@ a { color: inherit; text-decoration: none; }
   font-size: clamp(0.95rem, 4vw, 1.45rem); white-space: nowrap;
   color: var(--ink); margin: 0 0 10px;
 }
-.ps-split .ps-title { white-space: nowrap; }
 
 /* 모바일: 사진 위 · 글 아래 통일 */
 @media (max-width: 699px) {
@@ -729,10 +728,9 @@ a { color: inherit; text-decoration: none; }
 .ps-link::after { content: "→"; font-family: sans-serif; }
 /* 5 COMPLEX 카드 높이 통일 */
 .ps-cards5 { align-items: stretch; }
-.ps-cards5 .reveal { display: flex; }
 .ps-cards5 .card5 { display: flex; flex-direction: column; width: 100%; }
 .card5-body { flex: 1; }
-.ps-photo, .ps-photo.big { aspect-ratio: 3 / 2; }
+.ps-photo, .ps-photo.big { aspect-ratio: 3 / 4; }
 .ps-photo img, .ps-photo.big img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 
 /* 5 COMPLEX — 모든 폼팩터 세로 배열 (카드 세로 스택, 넓은 화면에서 카드 내부 좌우) */
