@@ -353,7 +353,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- 메인: 연속 실크 캔버스 + 세로 포트레이트 섹션 ---------- */
 .silk-home {
-  background: var(--bg) url("images/bg-silk-pair.jpg") top center / 100% auto repeat-y;
+  background: var(--bg) url("./assets/bg-silk-pair.jpg") top center / 100% auto repeat-y;
 }
 .ps { max-width: 500px; margin: 0 auto; padding: clamp(64px, 16vw, 110px) 24px; }
 .ps-statement { text-align: center; padding-block: clamp(110px, 30vw, 220px); }
