@@ -160,6 +160,154 @@ export default function SectionBlock({ s, t, event }) {
           </div>
         </section>
       )
+    case 'recovery-open': {
+      const lines = s.title.split('\n')
+      return (
+        <section className="ps ps-rec-open">
+          <div className="wrap-inner">
+            <Reveal>
+              <h2 className="ps-title rec-open-title">
+                {lines[0]}
+                {lines.length > 1 && <span className="rec-gold">{lines.slice(1).join('\n')}</span>}
+              </h2>
+              <p className="ps-body rec-open-sub">{s.subtitle}</p>
+            </Reveal>
+            <Reveal>
+              <p className="rec-process-label">{s.processLabel}</p>
+            </Reveal>
+            <div className="rec-steps">
+              {s.cards.map((c, j) => (
+                <Reveal key={j} delay={j * 120} className="rec-step-reveal">
+                  <div className="rec-step-card">
+                    <div className="rec-step-img">
+                      <img src={c.image} alt={c.name} loading="lazy" />
+                    </div>
+                    <p className="rec-step-badge">{c.label}</p>
+                    <p className="rec-step-text">{c.name}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
+    }
+    case 'scar-types':
+      return (
+        <section className="ps ps-scar">
+          <div className="wrap-inner">
+            <Reveal>
+              <h2 className="ps-title">{s.title}</h2>
+              <p className="ps-body scar-sub">{s.subtitle}</p>
+            </Reveal>
+            <div className="scar-list">
+              {s.cards.map((c, j) => (
+                <Reveal key={j} delay={j * 110}>
+                  <div className={"scar-card" + (j % 2 === 1 ? " flip" : "")}>
+                    <div className="scar-photo">
+                      <img src={c.image} alt={c.name} loading="lazy" />
+                    </div>
+                    <div className="scar-copy">
+                      <span className="scar-no">{String(j + 1).padStart(2, '0')}</span>
+                      <h3>{c.name}</h3>
+                      <p className="scar-tag">{c.shape}</p>
+                      <p className="scar-desc">{c.desc}</p>
+                    </div>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
+    case 'recommend':
+      return (
+        <section className="ps ps-recommend">
+          <div className="wrap-inner">
+            <Reveal>
+              <p className="ps-kicker">{s.kicker}</p>
+              <h2 className="ps-title">{s.title}</h2>
+            </Reveal>
+            <div className="recmd-grid">
+              {s.cards.map((c, j) => (
+                <Reveal key={j} delay={j * 90} className="recmd-reveal">
+                  <div className="recmd-card">
+                    <span className="recmd-no">{String(j + 1).padStart(2, '0')}</span>
+                    <p>{c}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
+    case 'clinic-hero':
+      return (
+        <section className="clinic-hero">
+          <img className="clinic-hero-bg" src={s.image} alt="" />
+          <div className="clinic-hero-shade" aria-hidden="true" />
+          <div className="clinic-hero-copy wrap-inner">
+            <Reveal>
+              <p className="ps-kicker">{s.kicker}</p>
+              <h1 className="clinic-hero-title">{s.title}</h1>
+              <p className="clinic-hero-body">{s.subtitle}</p>
+            </Reveal>
+          </div>
+        </section>
+      )
+    case 'doctors':
+      return (
+        <section className="ps ps-docs2">
+          <div className="wrap-inner">
+            <Reveal>
+              <p className="ps-kicker">{s.kicker}</p>
+              <h2 className="ps-title">{s.title}</h2>
+              <p className="ps-body docs2-sub">{s.subtitle}</p>
+            </Reveal>
+            <div className="docs2-grid">
+              {(s.doctors || []).map((d, j) => (
+                <Reveal key={d.name} delay={j * 130} className="docs2-reveal">
+                  <div className="docs2-card">
+                    <div className="docs2-photo">
+                      <img src={d.photo} alt={d.name} loading="lazy" />
+                    </div>
+                    <p className="docs2-clinic">{s.clinicLabel}</p>
+                    <h3>
+                      {d.name} <span>{d.title}</span>
+                    </h3>
+                    <p className="docs2-quote">{`“${d.quote}”`}</p>
+                    <ul className="docs2-history">
+                      {(d.history || []).map((h) => (
+                        <li key={h}>{h}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
+    case 'gallery':
+      return (
+        <section className="ps ps-gallery">
+          <div className="wrap-inner">
+            <Reveal>
+              <p className="ps-kicker">{s.kicker}</p>
+              <h2 className="ps-title">{s.title}</h2>
+            </Reveal>
+            <div className="gallery-grid">
+              {(s.images || []).map((src, j) => (
+                <Reveal key={j} delay={(j % 3) * 100} className="gallery-reveal">
+                  <figure className="gallery-item">
+                    <img src={src} alt={s.altPrefix ? `${s.altPrefix} ${j + 1}` : ''} loading="lazy" />
+                  </figure>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
     case 'laser2':
       return (
         <section className="ps ps-laser2">

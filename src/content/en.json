@@ -275,13 +275,13 @@
           "badge": "01 · Scar minimization",
           "name": "Saesal pharmacopuncture",
           "desc": "Needle stimulation and refined pharmacopuncture strengthen self-repair — smooth texture without dents or pigmentation.",
-          "image": "images/treatments/wart-acu.png"
+          "image": "images/treatments/wart-acu.jpg"
         },
         {
           "badge": "02 · Recurrence prevention",
           "name": "PDT immune therapy",
           "desc": "A photosensitizer and specific wavelengths suppress latent virus activity and raise the skin's own immunity.",
-          "image": "images/treatments/wart-pdt.png"
+          "image": "images/treatments/wart-pdt.jpg"
         },
         {
           "badge": "03 · Soothing · regeneration",
@@ -302,35 +302,35 @@
         "photos": [
           {
             "label": "BEFORE",
-            "src": "images/treatments/wart-before.png"
+            "src": "images/treatments/wart-before.jpg"
           },
           {
             "label": "AFTER",
-            "src": "images/treatments/wart-after.png"
+            "src": "images/treatments/wart-after.jpg"
           }
         ]
       }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",
-      "title": "Depressed scars — not shaved away, but filled with the skin's own strength.",
+      "title": "Depressed scars — not shaved away,\nbut filled with the skin's own strength.",
       "subtitle": "The authentic know-how of Saesalchim Cora Therapy since 2006 · 10+ years of clinical experience, 10,000+ patient data",
       "processTitle": "The 3-step Saesal RECOVERY process",
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
           "name": "Fill the scar with new skin",
-          "image": "images/treatments/step-regeneration.jpg"
+          "image": "images/treatments/rec-step1.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
           "name": "Tidy the tissue around it",
-          "image": "images/treatments/step-remodeling.jpg"
+          "image": "images/treatments/rec-step2.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
           "name": "Refine the surface smooth",
-          "image": "images/treatments/step-resurfacing.jpg"
+          "image": "images/treatments/rec-step3.jpg"
         }
       ],
       "typesTitle": "Old, deep, depressed scars — don't give up.",
@@ -340,19 +340,19 @@
           "name": "Acne scars",
           "shape": "Icepick · boxcar · rolling",
           "desc": "From deep pits to sharply edged scars, we delicately release the adhered dermis.",
-          "image": "images/treatments/scar-acne.jpg"
+          "image": "images/treatments/rec-scar1.png"
         },
         {
           "name": "Chickenpox · shingles scars",
           "shape": "Depressed · round",
           "desc": "We reduce the step-off of round, deep childhood scars so they fill naturally.",
-          "image": "images/treatments/scar-chicken.jpg"
+          "image": "images/treatments/rec-scar2.jpg"
         },
         {
           "name": "Surgical · trauma scars",
           "shape": "Incision · suture · nail marks",
           "desc": "Fibrotic, hardened tissue is precisely dissected to thin the scar's trace.",
-          "image": "images/treatments/scar-surgery.jpg"
+          "image": "images/treatments/rec-scar3.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -399,37 +399,38 @@
       "cta": "Book a Saesalchim consultation",
       "cases": [
         {
-          "title": "Acne scar Saesal recovery — before & after",
+          "title": "Acne scar\nSaesal recovery — before & after",
           "caption": "Smooth skin texture restored with Saesalchim Cora Therapy",
-          "before": "images/treatments/case1-before.jpg",
-          "after": "images/treatments/case1-after.jpg"
+          "before": "images/treatments/rec-case1-before.jpg",
+          "after": "images/treatments/rec-case1-after.jpg"
         },
         {
-          "title": "Glabella & forehead scar — before & after",
+          "title": "Glabella & forehead scar\nSaesal recovery — before & after",
           "caption": "Custom regeneration care after a director's 1:1 diagnosis",
-          "before": "images/treatments/case2-before.jpg",
-          "after": "images/treatments/case2-after.jpg"
+          "before": "images/treatments/rec-case2-before.jpg",
+          "after": "images/treatments/rec-case2-after.jpg"
         },
         {
-          "title": "Cheek & nose-tip scar — before & after",
+          "title": "Cheek & nose-tip scar\nSaesal recovery — before & after",
           "caption": "Precise restoration with minimized damage to surrounding skin",
-          "before": "images/treatments/case3-before.jpg",
-          "after": "images/treatments/case3-after.jpg"
+          "before": "images/treatments/rec-case3-before.jpg",
+          "after": "images/treatments/rec-case3-after.jpg"
         }
-      ]
+      ],
+      "recommendedKicker": "RECOMMENDED FOR"
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",
       "title": "Rodam Korean Medicine Clinic Hongdae Sinchon",
       "subtitle": "Deep expertise in Saesalchim and Cora Therapy. With delicate hands that awaken the skin's own regeneration, we accompany healthy change — from scar recovery to elastic lifting.",
       "doctorsTitle": "Medical Team",
-      "doctorsSubtitle": "Two directors with 25 years of shared practice — thinking together, treating precisely.",
+      "doctorsSubtitle": "Meet the directors of Rodam Korean Medicine Clinic Hongdae Sinchon",
       "doctors": [
         {
           "name": "Jung Sang-woo",
           "title": "Director",
           "photo": "images/doctor1.jpg",
-          "quote": "We start the scar restoration you hope for with trust — through consultation and diagnosis — and promise meticulous treatment for your future happiness.",
+          "quote": "We begin with trust through consultation and diagnosis, and promise meticulous care for your future happiness.",
           "history": [
             "Director, Rodam Hongdae Sinchon",
             "Former director, Rodam Gangnam",
@@ -462,7 +463,9 @@
       ],
       "cta": "Book a consultation",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg"
+      "directorsImage": "images/clinic/directors.jpg",
+      "clinicLabel": "Rodam Clinic · Hongdae Sinchon",
+      "galleryKicker": "CLINIC TOUR"
     }
   },
   "bottom": {

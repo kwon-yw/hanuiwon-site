@@ -976,3 +976,114 @@ a { color: inherit; text-decoration: none; }
   border-radius: 999px; padding: 6px 18px;
 }
 .cmp-caption { margin-top: 28px; font-family: "Noto Serif KR", serif; font-weight: 500; font-size: 1.04rem; color: var(--ink); }
+
+/* ---------- 새살RECOVERY: 오프닝 + 3단계 프로세스 ---------- */
+.ps-rec-open .ps-title, .ps-rec-open .ps-body { text-align: center; }
+.rec-open-title { white-space: pre-line; }
+.rec-open-title .rec-gold { display: block; color: var(--accent); }
+.rec-open-sub { max-width: 520px; margin: 14px auto 0; font-size: 0.86rem; color: var(--ink-soft); line-height: 1.7; }
+.rec-process-label {
+  text-align: center; margin: 40px 0 18px;
+  font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1rem; color: #6b5b3e;
+  letter-spacing: 0.04em;
+}
+.rec-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 920px; margin: 0 auto; }
+@media (max-width: 899px) { .rec-steps { grid-template-columns: 1fr; max-width: 380px; gap: 18px; } }
+.rec-step-reveal { display: flex; }
+.rec-step-card {
+  flex: 1; background: rgba(255, 255, 255, 0.92); border: 1px solid var(--line);
+  border-radius: 20px; padding: 20px 18px 24px; text-align: center;
+  box-shadow: 0 14px 36px rgba(30, 28, 26, 0.09);
+}
+.rec-step-img { width: 100%; aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; background: #f1ede4; margin-bottom: 16px; }
+.rec-step-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rec-step-badge {
+  display: inline-block; font-size: 0.64rem; letter-spacing: 0.08em; font-weight: 700; color: #6b5b3e;
+  background: #f7f2e7; border-radius: 999px; padding: 5px 14px; margin-bottom: 12px;
+}
+.rec-step-text { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1rem; color: var(--ink); margin: 0; line-height: 1.6; }
+
+/* ---------- 새살RECOVERY: 흉터 유형 3카드 (대칭 플립) ---------- */
+.ps-scar .ps-title, .ps-scar .ps-body { text-align: center; }
+.scar-sub { max-width: 520px; margin: 12px auto 0; font-size: 0.86rem; color: #6b5b3e; }
+.scar-list { max-width: 860px; margin: 34px auto 0; display: flex; flex-direction: column; gap: 18px; }
+.scar-card {
+  display: flex; gap: 20px; align-items: center;
+  background: rgba(255, 255, 255, 0.92); border: 1px solid var(--line);
+  border-radius: 22px; padding: 22px; box-shadow: 0 14px 36px rgba(30, 28, 26, 0.09);
+}
+.scar-card.flip { flex-direction: row-reverse; }
+.scar-photo { flex: none; width: 42%; min-width: 150px; border-radius: 16px; overflow: hidden; background: #f1ede4; }
+.scar-photo img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.scar-copy { flex: 1; }
+.scar-no {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border-radius: 50%; background: var(--accent);
+  color: #fff; font-size: 0.8rem; font-weight: 700; margin-bottom: 10px;
+}
+.scar-card h3 { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1.12rem; margin: 0 0 6px; color: var(--ink); }
+.scar-tag { font-size: 0.78rem; font-weight: 600; color: #8a6d3b; margin: 0 0 8px; }
+.scar-desc { font-size: 0.84rem; color: var(--ink-soft); line-height: 1.65; margin: 0; }
+@media (max-width: 719px) {
+  .scar-card { flex-direction: column; gap: 14px; padding: 18px; }
+  .scar-card.flip { flex-direction: column; }
+  .scar-photo { width: 100%; }
+}
+
+/* ---------- 새살RECOVERY: RECOMMENDED FOR 4카드 ---------- */
+.ps-recommend .ps-title { text-align: center; }
+.recmd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 820px; margin: 30px auto 0; }
+@media (max-width: 719px) { .recmd-grid { grid-template-columns: 1fr; max-width: 420px; } }
+.recmd-reveal { display: flex; }
+.recmd-card {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  background: #f2efe9; border: 1px solid var(--line); border-radius: 16px;
+  padding: 22px 26px; text-align: center;
+}
+.recmd-no { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 0.95rem; color: var(--accent); margin-bottom: 8px; }
+.recmd-card p { font-size: 0.84rem; color: var(--ink); line-height: 1.7; margin: 0; }
+
+/* ---------- CLINIC: 히어로 (리셉션 풀블리드) ---------- */
+.clinic-hero { position: relative; min-height: clamp(420px, 58vw, 620px); overflow: hidden; display: flex; align-items: flex-end; }
+.clinic-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.clinic-hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(24, 20, 16, 0.72) 0%, rgba(24, 20, 16, 0.42) 48%, rgba(24, 20, 16, 0.12) 100%); }
+.clinic-hero-copy { position: relative; z-index: 1; width: 100%; padding-bottom: clamp(40px, 6vw, 76px); }
+.clinic-hero-copy .ps-kicker { color: #e9d9b8; }
+.clinic-hero-title { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: clamp(1.5rem, 3.4vw, 2.3rem); color: #fff; margin: 0 0 16px; line-height: 1.35; }
+.clinic-hero-body { max-width: 480px; font-size: 0.92rem; line-height: 1.75; color: rgba(255, 250, 240, 0.92); margin: 0; }
+
+/* ---------- CLINIC: 의료진 카드 ---------- */
+.ps-docs2 .ps-title { text-align: center; }
+.docs2-sub { text-align: center; max-width: 520px; margin: 12px auto 0; font-size: 0.88rem; color: var(--ink-soft); }
+.docs2-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 880px; margin: 34px auto 0; }
+@media (max-width: 719px) { .docs2-grid { grid-template-columns: 1fr; max-width: 400px; } }
+.docs2-reveal { display: flex; }
+.docs2-card {
+  flex: 1; background: rgba(255, 255, 255, 0.92); border: 1px solid var(--line);
+  border-radius: 22px; padding: 26px 24px 24px; text-align: center;
+  box-shadow: 0 14px 36px rgba(30, 28, 26, 0.09);
+}
+.docs2-photo {
+  width: min(200px, 68%); aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: #eceae5; margin: 0 auto 16px;
+}
+.docs2-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.docs2-clinic { font-size: 0.74rem; font-weight: 600; color: #8a6d3b; letter-spacing: 0.02em; margin: 0 0 4px; }
+.docs2-card h3 { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1.2rem; color: var(--ink); margin: 0 0 12px; }
+.docs2-card h3 span { font-size: 0.86rem; font-weight: 500; color: var(--ink-soft); margin-left: 4px; }
+.docs2-quote {
+  font-size: 0.85rem; line-height: 1.7; color: var(--ink-soft); margin: 0 0 16px;
+  text-align: left; background: #faf7f0; border-radius: 12px; padding: 14px 16px;
+}
+.docs2-history { list-style: none; margin: 0; padding: 0; text-align: left; }
+.docs2-history li { font-size: 0.8rem; color: var(--ink-soft); padding: 5px 0 5px 14px; position: relative; border-bottom: 1px solid var(--line); }
+.docs2-history li:last-child { border-bottom: none; }
+.docs2-history li::before { content: ""; position: absolute; left: 0; top: 12px; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+/* ---------- CLINIC: 둘러보기 갤러리 ---------- */
+.ps-gallery .ps-title { text-align: center; }
+.gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 960px; margin: 32px auto 0; }
+@media (max-width: 719px) { .gallery-grid { grid-template-columns: 1fr; max-width: 440px; } }
+.gallery-reveal { display: flex; }
+.gallery-item { margin: 0; flex: 1; border-radius: 18px; overflow: hidden; box-shadow: 0 14px 36px rgba(30, 28, 26, 0.1); border: 4px solid #fff; }
+.gallery-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }

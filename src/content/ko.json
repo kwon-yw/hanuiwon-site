@@ -275,13 +275,13 @@
           "badge": "01 · 흉터 최소화",
           "name": "새살약침",
           "desc": "침 자극과 정제 약침으로 자생력을 강화해, 패임이나 색소 흔적 없이 매끈한 결을 복원합니다.",
-          "image": "images/treatments/wart-acu.png"
+          "image": "images/treatments/wart-acu.jpg"
         },
         {
           "badge": "02 · 재발 예방",
           "name": "PDT 면역치료",
           "desc": "광감작제와 특정 파장의 빛으로 잠복 바이러스 활동을 억제하고, 피부 본연의 면역력을 끌어올려 재발을 예방합니다.",
-          "image": "images/treatments/wart-pdt.png"
+          "image": "images/treatments/wart-pdt.jpg"
         },
         {
           "badge": "03 · 진정·재생",
@@ -302,35 +302,35 @@
         "photos": [
           {
             "label": "BEFORE",
-            "src": "images/treatments/wart-before.png"
+            "src": "images/treatments/wart-before.jpg"
           },
           {
             "label": "AFTER",
-            "src": "images/treatments/wart-after.png"
+            "src": "images/treatments/wart-after.jpg"
           }
         ]
       }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",
-      "title": "패인 흉터, 짧아내지 않고 피부 본연의 힘으로 새살을 채웁니다.",
+      "title": "패인 흉터, 깎아내지 않고\n피부 본연의 힘으로 새살을 채웁니다.",
       "subtitle": "2006년부터 시작된 새살침 코라테라피의 정통 노하우 · 10년 이상의 임상 경험과 10,000건 이상의 진료 데이터",
       "processTitle": "새살 RECOVERY 3단계 프로세스",
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
           "name": "흉터에 새살을 채워 올리고",
-          "image": "images/treatments/step-regeneration.jpg"
+          "image": "images/treatments/rec-step1.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
           "name": "흉터 주변의 조직을 정돈하고",
-          "image": "images/treatments/step-remodeling.jpg"
+          "image": "images/treatments/rec-step2.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
           "name": "표면을 매끄럽게 다듬는",
-          "image": "images/treatments/step-resurfacing.jpg"
+          "image": "images/treatments/rec-step3.jpg"
         }
       ],
       "typesTitle": "오래되고 깊게 패인 흉터, 포기하지 마세요.",
@@ -340,19 +340,19 @@
           "name": "여드름 흉터",
           "shape": "아이스픽 · 박스카 · 롤링형",
           "desc": "깊게 파인 흉터부터 경계가 뚜렷한 흉터까지, 유착된 진피층을 섬세하게 풀어줍니다.",
-          "image": "images/treatments/scar-acne.jpg"
+          "image": "images/treatments/rec-scar1.png"
         },
         {
-          "name": "수두·대상포진 흉터",
+          "name": "수두 · 대상포진 흉터",
           "shape": "함몰성 · 원형 흉터",
           "desc": "어릴 적 생긴 동그랗고 깊게 패인 흉터의 단차를 줄여 자연스럽게 차오르게 합니다.",
-          "image": "images/treatments/scar-chicken.jpg"
+          "image": "images/treatments/rec-scar2.jpg"
         },
         {
-          "name": "성형·수술·외상 흉터",
+          "name": "성형 · 수술 · 외상 흉터",
           "shape": "앞트임 · 봉합 · 손톱 자국",
           "desc": "섬유화되어 단단하게 붙은 조직을 정교하게 박리해 흉터의 흔적을 얇게 만듭니다.",
-          "image": "images/treatments/scar-surgery.jpg"
+          "image": "images/treatments/rec-scar3.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -399,37 +399,38 @@
       "cta": "새살침 상담 신청",
       "cases": [
         {
-          "title": "여드름 패인 흉터 새살 회복 전후 비교",
+          "title": "여드름 패인 흉터\n새살 회복 전후 비교",
           "caption": "새살침 코라테라피로 차오른 매끄러운 피부 결",
-          "before": "images/treatments/case1-before.jpg",
-          "after": "images/treatments/case1-after.jpg"
+          "before": "images/treatments/rec-case1-before.jpg",
+          "after": "images/treatments/rec-case1-after.jpg"
         },
         {
-          "title": "미간·이마 흉터 새살 회복 전후 비교",
+          "title": "미간 · 이마 흉터\n새살 회복 전후 비교",
           "caption": "1:1 원장 직접 진단 후 맞춤 새살 재생 케어",
-          "before": "images/treatments/case2-before.jpg",
-          "after": "images/treatments/case2-after.jpg"
+          "before": "images/treatments/rec-case2-before.jpg",
+          "after": "images/treatments/rec-case2-after.jpg"
         },
         {
-          "title": "볼·콧망울 흉터 새살 회복 전후 비교",
+          "title": "볼 · 콧망울 흉터\n새살 회복 전후 비교",
           "caption": "주변 피부 손상을 줄인 정교한 새살 복원",
-          "before": "images/treatments/case3-before.jpg",
-          "after": "images/treatments/case3-after.jpg"
+          "before": "images/treatments/rec-case3-before.jpg",
+          "after": "images/treatments/rec-case3-after.jpg"
         }
-      ]
+      ],
+      "recommendedKicker": "RECOMMENDED FOR"
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",
       "title": "로담한의원 홍대신촌점을 소개합니다",
       "subtitle": "새살침·코라테라피의 깊은 노하우, 로담한의원 홍대신촌점. 피부 본연의 재생력을 깨우는 섬세한 손길로, 흉터 복원부터 탄력 리프팅까지 건강한 변화를 함께합니다.",
       "doctorsTitle": "의료진 소개",
-      "doctorsSubtitle": "25년 동안 인연을 쌓아온 두 명의 원장이, 함께 고민하고 정밀하게 시술합니다.",
+      "doctorsSubtitle": "로담한의원 홍대신촌점의 대표원장을 소개합니다",
       "doctors": [
         {
           "name": "정상우",
           "title": "대표원장",
           "photo": "images/doctor1.jpg",
-          "quote": "환자분들이 원하시는 흉터의 새살 복원을 상담과 진단을 통해 신뢰로 시작하고, 꼼꼼한 시술로 미래의 행복을 가질 수 있도록 해드리겠습니다.",
+          "quote": "상담과 진단을 통해 신뢰로 시작하고 약속한 꼼꼼한 시술로 미래의 행복을 가질 수 있도록 해드리겠습니다.",
           "history": [
             "現 로담한의원 홍대신촌점 대표원장",
             "前 로담한의원 강남점 원장",
@@ -462,7 +463,9 @@
       ],
       "cta": "상담 신청",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg"
+      "directorsImage": "images/clinic/directors.jpg",
+      "clinicLabel": "로담한의원 홍대신촌점",
+      "galleryKicker": "CLINIC TOUR"
     }
   },
   "bottom": {

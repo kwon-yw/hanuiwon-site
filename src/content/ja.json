@@ -275,13 +275,13 @@
           "badge": "01 · 傷跡の最小化",
           "name": "新肉薬鍼",
           "desc": "鍼刺激と精製薬鍼で自生力を強化し、へこみや色素の痕跡なく滑らかな肌質を回復させます。",
-          "image": "images/treatments/wart-acu.png"
+          "image": "images/treatments/wart-acu.jpg"
         },
         {
           "badge": "02 · 再発予防",
           "name": "PDT 免疫治療",
           "desc": "光感受性物質と特定波長の光で潜伏ウイルスの活動を抑え、肌本来の免疫力を高めて再発を予防します。",
-          "image": "images/treatments/wart-pdt.png"
+          "image": "images/treatments/wart-pdt.jpg"
         },
         {
           "badge": "03 · 鎮静・再生",
@@ -302,35 +302,35 @@
         "photos": [
           {
             "label": "BEFORE",
-            "src": "images/treatments/wart-before.png"
+            "src": "images/treatments/wart-before.jpg"
           },
           {
             "label": "AFTER",
-            "src": "images/treatments/wart-after.png"
+            "src": "images/treatments/wart-after.jpg"
           }
         ]
       }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",
-      "title": "くぼんだ傷を削るのではなく、肌がもつ力で新しい肌を満たしていきます。",
+      "title": "くぼんだ傷を削るのではなく、\n肌がもつ力で新しい肌を満たしていきます。",
       "subtitle": "2006 年から続く新肉鍼コラセラピーの正統なノウハウ · 10 年以上の臨床経験と 10,000 件超の診療データ",
       "processTitle": "新肌 RECOVERY 3 段階プロセス",
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
           "name": "傷に新しい肌を満たし",
-          "image": "images/treatments/step-regeneration.jpg"
+          "image": "images/treatments/rec-step1.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
           "name": "傷の周囲の組織を整え",
-          "image": "images/treatments/step-remodeling.jpg"
+          "image": "images/treatments/rec-step2.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
           "name": "表面を滑らかに仕上げる",
-          "image": "images/treatments/step-resurfacing.jpg"
+          "image": "images/treatments/rec-step3.jpg"
         }
       ],
       "typesTitle": "古くて深いくぼんだ傷、あきらめないでください。",
@@ -340,19 +340,19 @@
           "name": "ニキビ跡",
           "shape": "アイスピック · ボックスカー · ローリング型",
           "desc": "深いくぼんだ傷から境界のはっきりした傷まで、癒着した真皮層を繊細にほぐします。",
-          "image": "images/treatments/scar-acne.jpg"
+          "image": "images/treatments/rec-scar1.png"
         },
         {
           "name": "水痘・帯状疱疹の跡",
           "shape": "陥凹型 · 円形の傷",
           "desc": "幼い頃にできた丸く深いくぼみの段差を減らし、自然に満たしていきます。",
-          "image": "images/treatments/scar-chicken.jpg"
+          "image": "images/treatments/rec-scar2.jpg"
         },
         {
           "name": "整形・手術・外傷の跡",
           "shape": "切開 · 縫合 · 爪の跡",
           "desc": "線維化して硬く癒着した組織を精緻に剥離し、傷の痕を薄くしていきます。",
-          "image": "images/treatments/scar-surgery.jpg"
+          "image": "images/treatments/rec-scar3.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -399,37 +399,38 @@
       "cta": "新肉鍼相談申し込み",
       "cases": [
         {
-          "title": "ニキビ跡の新肌回復 ビフォーアフター",
+          "title": "ニキビ跡の新肌回復\nビフォーアフター",
           "caption": "新肉鍼コラセラピーで満たされた滑らかな肌質",
-          "before": "images/treatments/case1-before.jpg",
-          "after": "images/treatments/case1-after.jpg"
+          "before": "images/treatments/rec-case1-before.jpg",
+          "after": "images/treatments/rec-case1-after.jpg"
         },
         {
-          "title": "眉間・おでこの傷跡 新肌回復ビフォーアフター",
+          "title": "眉間・おでこの傷跡\n新肌回復ビフォーアフター",
           "caption": "1:1院長直接診断のオーダー新肌再生ケア",
-          "before": "images/treatments/case2-before.jpg",
-          "after": "images/treatments/case2-after.jpg"
+          "before": "images/treatments/rec-case2-before.jpg",
+          "after": "images/treatments/rec-case2-after.jpg"
         },
         {
-          "title": "ほほ・鼻頭の傷跡 新肌回復ビフォーアフター",
+          "title": "ほほ・鼻頭の傷跡\n新肌回復ビフォーアフター",
           "caption": "周囲の皮膚への負担を抑えた精緻な新肌修復",
-          "before": "images/treatments/case3-before.jpg",
-          "after": "images/treatments/case3-after.jpg"
+          "before": "images/treatments/rec-case3-before.jpg",
+          "after": "images/treatments/rec-case3-after.jpg"
         }
-      ]
+      ],
+      "recommendedKicker": "RECOMMENDED FOR"
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",
       "title": "ロダム韓医院弘大新村店",
       "subtitle": "新肉鍼・コラセラピーの深いノウハウ、ロダム韓医院弘大新村店。肌本来の再生力を目覚めさせる繊細な手つきで、傷跡の回復から弾力リフティングまで、健やかな変化をともにします。",
       "doctorsTitle": "医療陣のご紹介",
-      "doctorsSubtitle": "25 年にわたり縁を積み重ねてきた二人の院長が、ともに悩み、精密に施術します。",
+      "doctorsSubtitle": "ロダン韓方医院弘大新村店の代表院長をご紹介します",
       "doctors": [
         {
           "name": "정상우",
           "title": "代表院長",
           "photo": "images/doctor1.jpg",
-          "quote": "患者様が望む傷跡の新肌回復を、相談と診断を通じて信頼から始め、丁寧な施術で未来の幸福につながるようお約束します。",
+          "quote": "カウンセリングと診断を通じて信頼から始まり、約束した丁寧な施術で未来の幸せにつなげます。",
           "history": [
             "現 ロダム韓医院 弘大新村店 代表院長",
             "元 ロダム韓医院 江南店 院長",
@@ -462,7 +463,9 @@
       ],
       "cta": "相談申し込み",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg"
+      "directorsImage": "images/clinic/directors.jpg",
+      "clinicLabel": "ロダン韓方医院弘大新村店",
+      "galleryKicker": "CLINIC TOUR"
     }
   },
   "bottom": {

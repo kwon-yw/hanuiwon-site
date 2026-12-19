@@ -275,13 +275,13 @@
           "badge": "01 · 疤痕最小化",
           "name": "新肉药针",
           "desc": "以针刺激与精制药针强化自愈力，无凹痕或色素痕迹地恢复细腻肤质。",
-          "image": "images/treatments/wart-acu.png"
+          "image": "images/treatments/wart-acu.jpg"
         },
         {
           "badge": "02 · 复发预防",
           "name": "PDT 免疫治疗",
           "desc": "以光敏剂与特定波长光线抑制潜伏病毒活动，提升皮肤自身免疫力预防复发。",
-          "image": "images/treatments/wart-pdt.png"
+          "image": "images/treatments/wart-pdt.jpg"
         },
         {
           "badge": "03 · 舒缓·再生",
@@ -302,35 +302,35 @@
         "photos": [
           {
             "label": "BEFORE",
-            "src": "images/treatments/wart-before.png"
+            "src": "images/treatments/wart-before.jpg"
           },
           {
             "label": "AFTER",
-            "src": "images/treatments/wart-after.png"
+            "src": "images/treatments/wart-after.jpg"
           }
         ]
       }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",
-      "title": "凹陷疤痕不切除，以肌肤本原的力量长出新肌。",
+      "title": "凹陷疤痕不切除，\n以肌肤本原的力量长出新肌。",
       "subtitle": "始于 2006 年的新肉针 Cora Therapy 正统经验 · 10 年以上临床经验与超过 10,000 例诊疗数据",
       "processTitle": "新肌 RECOVERY 三阶段流程",
       "steps": [
         {
           "label": "STEP 01 · REGENERATION",
           "name": "为疤痕注入新肌",
-          "image": "images/treatments/step-regeneration.jpg"
+          "image": "images/treatments/rec-step1.jpg"
         },
         {
           "label": "STEP 02 · REMODELING",
           "name": "整理疤痕周边组织",
-          "image": "images/treatments/step-remodeling.jpg"
+          "image": "images/treatments/rec-step2.jpg"
         },
         {
           "label": "STEP 03 · RESURFACING",
           "name": "打磨出光滑表面",
-          "image": "images/treatments/step-resurfacing.jpg"
+          "image": "images/treatments/rec-step3.jpg"
         }
       ],
       "typesTitle": "陈旧而深陷的疤痕，请不要放弃。",
@@ -340,19 +340,19 @@
           "name": "痤疮疤痕",
           "shape": "冰锥型 · 箱车型 · 滚动型",
           "desc": "从深陷疤痕到边界清晰的疤痕，细腻松解粘连的真皮层。",
-          "image": "images/treatments/scar-acne.jpg"
+          "image": "images/treatments/rec-scar1.png"
         },
         {
           "name": "水痘·带状疱疹疤痕",
           "shape": "凹陷型 · 圆形疤痕",
           "desc": "缩小幼时形成的圆形深陷疤痕落差，使其自然填平。",
-          "image": "images/treatments/scar-chicken.jpg"
+          "image": "images/treatments/rec-scar2.jpg"
         },
         {
           "name": "整形·手术·外伤疤痕",
           "shape": "切开 · 缝合 · 指甲痕迹",
           "desc": "精细剥离纤维化粘连的坚硬组织，淡化疤痕痕迹。",
-          "image": "images/treatments/scar-surgery.jpg"
+          "image": "images/treatments/rec-scar3.jpg"
         }
       ],
       "complexTitle": "5 COMPLEX THERAPIES",
@@ -399,37 +399,38 @@
       "cta": "申请新肉针咨询",
       "cases": [
         {
-          "title": "痤疮凹陷疤痕 新肌修复前后对比",
+          "title": "痤疮凹陷疤痕\n新肌修复前后对比",
           "caption": "以新肉针Cora Therapy填平出光滑肤质",
-          "before": "images/treatments/case1-before.jpg",
-          "after": "images/treatments/case1-after.jpg"
+          "before": "images/treatments/rec-case1-before.jpg",
+          "after": "images/treatments/rec-case1-after.jpg"
         },
         {
-          "title": "印堂·额头疤痕 新肌修复前后对比",
+          "title": "印堂 · 额头疤痕\n新肌修复前后对比",
           "caption": "1:1院长亲自诊断后的定制新肌再生护理",
-          "before": "images/treatments/case2-before.jpg",
-          "after": "images/treatments/case2-after.jpg"
+          "before": "images/treatments/rec-case2-before.jpg",
+          "after": "images/treatments/rec-case2-after.jpg"
         },
         {
-          "title": "脸颊·鼻头疤痕 新肌修复前后对比",
+          "title": "脸颊 · 鼻头疤痕\n新肌修复前后对比",
           "caption": "减少周边皮肤损伤的精细新肌修复",
-          "before": "images/treatments/case3-before.jpg",
-          "after": "images/treatments/case3-after.jpg"
+          "before": "images/treatments/rec-case3-before.jpg",
+          "after": "images/treatments/rec-case3-after.jpg"
         }
-      ]
+      ],
+      "recommendedKicker": "RECOMMENDED FOR"
     },
     "clinic": {
       "kicker": "ABOUT CLINIC",
       "title": "로담한의원 弘大新村院",
       "subtitle": "新肉针·Cora Therapy 的深厚经验，로담한의원弘大新村院。以唤醒皮肤本原再生力的细腻之手，陪伴您从疤痕修复到弹性提升的健康蜕变。",
       "doctorsTitle": "医疗团队介绍",
-      "doctorsSubtitle": "25 年来积累深厚缘分的两位院长，一起商议并精准施术。",
+      "doctorsSubtitle": "为您介绍罗丹韩医院弘大新村店的代表院长",
       "doctors": [
         {
           "name": "정상우",
           "title": "代表院长",
           "photo": "images/doctor1.jpg",
-          "quote": "通过咨询与诊断，以信任开启患者所期望的疤痕新肌修复，并以细致的施术带来未来的幸福。",
+          "quote": "通过商谈与诊断以信任开始，用承诺的细致施术为您带来未来的幸福。",
           "history": [
             "现 로담한의원 弘大新村院 代表院长",
             "前 로담한의원 江南店 院长",
@@ -451,7 +452,7 @@
           ]
         }
       ],
-      "galleryTitle": "클리닉 둘러보기",
+      "galleryTitle": "诊所环境一览",
       "gallery": [
         "images/clinic/interior1.jpg",
         "images/clinic/interior2.jpg",
@@ -462,7 +463,9 @@
       ],
       "cta": "申请咨询",
       "reception": "images/clinic/reception.jpg",
-      "directorsImage": "images/clinic/directors.jpg"
+      "directorsImage": "images/clinic/directors.jpg",
+      "clinicLabel": "罗丹韩医院弘大新村店",
+      "galleryKicker": "CLINIC TOUR"
     }
   },
   "bottom": {

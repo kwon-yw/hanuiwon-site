@@ -15,6 +15,8 @@ import BottomBar from './components/BottomBar.jsx'
 import Popup from './components/Popup.jsx'
 import { ShianFlow, ShianPage } from './components/ShianFlow.jsx'
 import WartPage from './pages/WartPage.jsx'
+import RecoveryPage from './pages/RecoveryPage.jsx'
+import ClinicPage from './pages/ClinicPage.jsx'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -74,8 +76,8 @@ export default function App() {
         <Route path="/" element={<Home t={t} lang={lang} />} />
         <Route path="/lifting" element={<ShianPage t={t} images={shian.lifting} altPrefix="리프팅" />} />
         <Route path="/wart" element={<WartPage t={t} />} />
-        <Route path="/recovery" element={<ShianPage t={t} images={shian.recovery} altPrefix="새살" />} />
-        <Route path="/clinic" element={<ShianPage t={t} images={shian.clinic} altPrefix="클리닉" />} />
+        <Route path="/recovery" element={<RecoveryPage t={t} />} />
+        <Route path="/clinic" element={<ClinicPage t={t} />} />
         <Route path="*" element={<Home t={t} lang={lang} />} />
       </Routes>
       <Footer t={t} />
