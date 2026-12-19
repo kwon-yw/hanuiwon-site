@@ -101,7 +101,7 @@ export default function SectionBlock({ s, t }) {
               <h2 className="ps-title">{s.title}</h2>
               {s.body && <p className="ps-body">{s.body}</p>}
             </Reveal>
-            <div className="ps-cards5">
+            <div className="cards5-grid">
               {s.cards.map((c, j) => (
                 <Reveal key={c.en || j} delay={(j % 5) * 90} className="card5-reveal">
                   <div className="card5">
@@ -157,6 +157,41 @@ export default function SectionBlock({ s, t }) {
               ))}
             </div>
             {linkBtn}
+          </div>
+        </section>
+      )
+    case 'event':
+      return (
+        <section className="ps ps-event">
+          <div className="wrap-inner">
+            <Reveal>
+              <p className="ps-kicker">{s.kicker}</p>
+              <h2 className="ps-title">{s.title}</h2>
+            </Reveal>
+            <div className="ev-grid">
+              {s.cards.map((c, j) => (
+                <Reveal key={j} delay={j * 110} className="ev-reveal">
+                  <div className="ev-card">
+                    <div className="ev-photo">
+                      <img src={c.image} alt={c.title} loading="lazy" />
+                    </div>
+                    <p className="ev-badge">{c.badge}</p>
+                    <h3 className="ev-title">{c.title}</h3>
+                    <p className="ev-sub">{c.sub}</p>
+                    <p className="ev-price">
+                      {c.price}
+                      <span>{c.unit}</span>
+                    </p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+            <p className="ev-note">{s.note}</p>
+            <Reveal>
+              <a className="btn btn-dark ev-more" href={s.moreLink} target="_blank" rel="noopener">
+                {s.moreLabel}
+              </a>
+            </Reveal>
           </div>
         </section>
       )

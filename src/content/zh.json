@@ -474,8 +474,8 @@
         ],
         "type": "split",
         "image": "images/cutouts/main2-t.png",
-        "link": "/#/wart",
-        "linkLabel": "扁平疣治疗",
+        "link": "/#/recovery",
+        "linkLabel": "新肌修复详情",
         "subtitle": "为什么在韩医馆做提升？"
       },
       {
@@ -490,8 +490,8 @@
         "type": "split",
         "flip": true,
         "image": "images/main-skin.jpg",
-        "link": "/#/recovery",
-        "linkLabel": "新肌修复详情"
+        "link": "/#/wart",
+        "linkLabel": "扁平疣治疗详情"
       },
       {
         "kicker": "3-STEP RECOVERY PROTOCOL",
@@ -546,13 +546,47 @@
           }
         ],
         "link": "/#/clinic",
-        "linkLabel": "了解클리닉医院"
+        "linkLabel": "了解医院"
       },
       {
         "kicker": "RODAM MEDICAL TEAM",
         "title": "25 年来积累深厚缘分的两位院长，一起商议、精准施术。",
         "body": "",
         "type": "team"
+      },
+      {
+        "type": "event",
+        "kicker": "RODAM HONGDAE · EVENT",
+        "title": "进行中的活动",
+        "cards": [
+          {
+            "badge": "扁平疣 · 全脸",
+            "title": "全脸",
+            "sub": "扁平疣集中护理",
+            "price": "198,000",
+            "unit": " 韩元",
+            "image": "images/event/event1.jpg"
+          },
+          {
+            "badge": "扁平疣 · 全颈",
+            "title": "全颈",
+            "sub": "颈部线条护理",
+            "price": "154,000",
+            "unit": " 韩元",
+            "image": "images/event/event2.jpg"
+          },
+          {
+            "badge": "单颗特惠",
+            "title": "扁平疣、皮赘、脂肪粒",
+            "sub": "单颗 1万韩元",
+            "price": "1",
+            "unit": "万韩元",
+            "image": "images/event/event3.jpg"
+          }
+        ],
+        "note": "价格含 VAT。详情请通过 Kakao 咨询。",
+        "moreLabel": "通过 Kakao 咨询",
+        "moreLink": "https://pf.kakao.com/_SfHxnu/chat"
       }
     ]
   },

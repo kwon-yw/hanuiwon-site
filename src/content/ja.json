@@ -474,8 +474,8 @@
         ],
         "type": "split",
         "image": "images/cutouts/main2-t.png",
-        "link": "/#/wart",
-        "linkLabel": "扁平疣贅治療",
+        "link": "/#/recovery",
+        "linkLabel": "新肌回復の詳細",
         "subtitle": "なぜ韓医院のリフティング？"
       },
       {
@@ -490,8 +490,8 @@
         "type": "split",
         "flip": true,
         "image": "images/main-skin.jpg",
-        "link": "/#/recovery",
-        "linkLabel": "新肌回復の詳細"
+        "link": "/#/wart",
+        "linkLabel": "扁平疣治療の詳細"
       },
       {
         "kicker": "3-STEP RECOVERY PROTOCOL",
@@ -553,6 +553,40 @@
         "title": "25 年にわたり縁を積み重ねた二人の院長が、ともに悩み精密に施術します。",
         "body": "",
         "type": "team"
+      },
+      {
+        "type": "event",
+        "kicker": "RODAM HONGDAE · EVENT",
+        "title": "開催中のイベント",
+        "cards": [
+          {
+            "badge": "扁平疣 · 顔全体",
+            "title": "顔全体",
+            "sub": "扁平疣集中ケア",
+            "price": "198,000",
+            "unit": "ウォン",
+            "image": "images/event/event1.jpg"
+          },
+          {
+            "badge": "扁平疣 · 首全体",
+            "title": "首全体",
+            "sub": "首のラインケア",
+            "price": "154,000",
+            "unit": "ウォン",
+            "image": "images/event/event2.jpg"
+          },
+          {
+            "badge": "1つごとに特別価格",
+            "title": "扁平疣・イボ・脂肪粒",
+            "sub": "1つあたり1万ウォン",
+            "price": "1",
+            "unit": "万ウォン",
+            "image": "images/event/event3.jpg"
+          }
+        ],
+        "note": "価格はVAT込みです。詳細はKakaoトークにてご案内します。",
+        "moreLabel": "Kakaoで問い合わせる",
+        "moreLink": "https://pf.kakao.com/_SfHxnu/chat"
       }
     ]
   },
