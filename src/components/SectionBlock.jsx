@@ -2,7 +2,7 @@ import Reveal from './Reveal.jsx'
 import { Link } from 'react-router-dom'
 
 /** 메인 시리즈 — 반응형 최적 배치 (모바일 세로 스택 / 태블릿 2단 / PC 여유 2~3단) */
-export default function SectionBlock({ s, t }) {
+export default function SectionBlock({ s, t, event }) {
   const linkBtn = s.link && (
     <Reveal>
       <Link className="btn btn-ghost btn-sm ps-link" to={s.link}>
@@ -160,16 +160,18 @@ export default function SectionBlock({ s, t }) {
           </div>
         </section>
       )
-    case 'event':
+    case 'event': {
+      const ev = event || s
+      if (!ev.cards) return null
       return (
         <section className="ps ps-event">
           <div className="wrap-inner">
             <Reveal>
-              <p className="ps-kicker">{s.kicker}</p>
-              <h2 className="ps-title">{s.title}</h2>
+              <p className="ps-kicker">{ev.kicker}</p>
+              <h2 className="ps-title">{ev.title}</h2>
             </Reveal>
             <div className="ev-grid">
-              {s.cards.map((c, j) => (
+              {ev.cards.map((c, j) => (
                 <Reveal key={j} delay={j * 110} className="ev-reveal">
                   <div className="ev-card">
                     <div className="ev-photo">
@@ -186,15 +188,16 @@ export default function SectionBlock({ s, t }) {
                 </Reveal>
               ))}
             </div>
-            <p className="ev-note">{s.note}</p>
+            <p className="ev-note">{ev.note}</p>
             <Reveal>
-              <a className="btn btn-dark ev-more" href={s.moreLink} target="_blank" rel="noopener">
-                {s.moreLabel}
+              <a className="btn btn-dark ev-more" href={t.links.consult} target="_blank" rel="noopener">
+                {ev.moreLabel}
               </a>
             </Reveal>
           </div>
         </section>
       )
+    }
     default:
       return null
   }

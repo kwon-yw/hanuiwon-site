@@ -1,8 +1,9 @@
-import { Routes, Route, useLocation } from 'react-router-dom'
-import { detectLang, CONTENT } from './i18n.js'
-import { useEffect } from 'react'
+import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
+import { detectLang, initLang, writeLangCookie, CONTENT } from './i18n.js'
+import { useEffect, useState } from 'react'
 import shian from './data/shian.json'
 import videos from './data/videos.json'
+import events from './data/events.json'
 import popups from './data/popups.json'
 import Header from './components/Header.jsx'
 import SectionBlock from './components/SectionBlock.jsx'
@@ -37,7 +38,8 @@ function Home({ t, lang }) {
 
 export default function App() {
   const { pathname } = useLocation()
-  const lang = detectLang(pathname)
+  const navigate = useNavigate()
+  const [lang, setLang] = useState(() => initLang(window.location.pathname))
   const t = CONTENT[lang]
 
   useEffect(() => {
@@ -47,10 +49,27 @@ export default function App() {
     if (desc) desc.setAttribute('content', t.meta.description)
   }, [lang, t])
 
+  // 과거 언어 경로(/en·/zh·/ja)는 쿠키로 승격 후 홈으로 조용히 교체 — 언어는 경로가 아니라 쿠키가 소유
+  useEffect(() => {
+    const m = pathname.match(/^\/(en|zh|ja)(\/|$)/)
+    if (m) {
+      writeLangCookie(m[1])
+      setLang(m[1])
+      navigate('/', { replace: true })
+    }
+  }, [pathname, navigate])
+
+  const changeLang = (code) => {
+    if (code !== lang) {
+      writeLangCookie(code)
+      setLang(code)
+    }
+  }
+
   return (
     <>
       <ScrollToTop />
-      <Header t={t} lang={lang} />
+      <Header t={t} lang={lang} onLang={changeLang} />
       <Routes>
         <Route path="/" element={<Home t={t} lang={lang} />} />
         <Route path="/lifting" element={<ShianPage t={t} images={shian.lifting} altPrefix="리프팅" />} />

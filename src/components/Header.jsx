@@ -10,7 +10,7 @@ const MENU = [
   { to: '/clinic', key: 'clinic' },
 ]
 
-function LangDropdown({ lang }) {
+function LangDropdown({ lang, onLang }) {
   const [open, setOpen] = useState(false)
   const ref = useRef(null)
   useEffect(() => {
@@ -28,15 +28,18 @@ function LangDropdown({ lang }) {
       {open && (
         <div className="lang-dd-menu" role="menu">
           {Object.keys(LANG_CODES).map((code) => (
-            <Link
+            <button
               key={code}
-              to={code === 'ko' ? '/' : `/${code}`}
+              type="button"
               role="menuitem"
               className={code === lang ? 'on' : ''}
-              onClick={() => setOpen(false)}
+              onClick={() => {
+                setOpen(false)
+                onLang(code)
+              }}
             >
               <b>{LANG_CODES[code]}</b> {LANG_NAMES[code]}
-            </Link>
+            </button>
           ))}
         </div>
       )}
@@ -44,7 +47,7 @@ function LangDropdown({ lang }) {
   )
 }
 
-export default function Header({ t, lang }) {
+export default function Header({ t, lang, onLang }) {
   return (
     <header className="site-header">
       <div className="wrap header-row">
@@ -61,7 +64,7 @@ export default function Header({ t, lang }) {
           ))}
         </nav>
         <div className="header-actions">
-          <LangDropdown lang={lang} />
+          <LangDropdown lang={lang} onLang={onLang} />
         </div>
       </div>
     </header>
