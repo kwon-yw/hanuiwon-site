@@ -35,6 +35,9 @@ export default function Visit({ t }) {
           </a>
         </div>
       </div>
+      <div className="visit-map">
+        <img src="images/map-visit.jpg" alt={t.visit.address} loading="lazy" />
+      </div>
     </section>
   )
 }
