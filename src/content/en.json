@@ -555,38 +555,7 @@
         "type": "team"
       },
       {
-        "type": "event",
-        "kicker": "RODAM HONGDAE · EVENT",
-        "title": "Ongoing Events",
-        "cards": [
-          {
-            "badge": "FLAT WART · FULL FACE",
-            "title": "Full Face",
-            "sub": "Intensive flat-wart care",
-            "price": "198,000",
-            "unit": " KRW",
-            "image": "images/event/event1.jpg"
-          },
-          {
-            "badge": "FLAT WART · FULL NECK",
-            "title": "Full Neck",
-            "sub": "Neck line care",
-            "price": "154,000",
-            "unit": " KRW",
-            "image": "images/event/event2.jpg"
-          },
-          {
-            "badge": "PER PIECE · SPECIAL",
-            "title": "Flat warts, skin tags, milia",
-            "sub": "Special price per piece",
-            "price": "10,000",
-            "unit": " KRW each",
-            "image": "images/event/event3.jpg"
-          }
-        ],
-        "note": "Prices include VAT. Please contact us via KakaoTalk for details.",
-        "moreLabel": "Ask via KakaoTalk",
-        "moreLink": "https://pf.kakao.com/_SfHxnu/chat"
+        "type": "event"
       }
     ]
   },

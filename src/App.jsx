@@ -27,7 +27,7 @@ function Home({ t, lang }) {
   return (
     <main className="silk-home">
       {(t.main?.sections || []).map((s, i) => (
-        <SectionBlock key={i} s={s} t={t} />
+        <SectionBlock key={i} s={s} t={t} event={events[lang] || events.ko} />
       ))}
       <YouTube t={t} lang={lang} videos={videos.videos} />
       <Visit t={t} />

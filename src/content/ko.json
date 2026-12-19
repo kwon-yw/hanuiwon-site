@@ -555,38 +555,7 @@
         "type": "team"
       },
       {
-        "type": "event",
-        "kicker": "RODAM HONGDAE · EVENT",
-        "title": "진행 중인 이벤트",
-        "cards": [
-          {
-            "badge": "FLAT WART · 얼굴전체",
-            "title": "얼굴전체",
-            "sub": "편평사마귀 집중 케어",
-            "price": "198,000",
-            "unit": "원",
-            "image": "images/event/event1.jpg"
-          },
-          {
-            "badge": "FLAT WART · 목 전체",
-            "title": "목 전체",
-            "sub": "목 라인 케어",
-            "price": "154,000",
-            "unit": "원",
-            "image": "images/event/event2.jpg"
-          },
-          {
-            "badge": "PER PIECE · 개당 특가",
-            "title": "편평사마귀, 쥐젖, 비립종",
-            "sub": "개당 1만원",
-            "price": "1",
-            "unit": "만원",
-            "image": "images/event/event3.jpg"
-          }
-        ],
-        "note": "가격은 VAT 포함. 자세한 내용은 카톡 상담으로 안내드립니다.",
-        "moreLabel": "카톡으로 문의하기",
-        "moreLink": "https://pf.kakao.com/_SfHxnu/chat"
+        "type": "event"
       }
     ]
   },
