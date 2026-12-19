@@ -464,7 +464,7 @@
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
-        "title": "왜 한의원 리프팅일까요? 피부를 가장 잘 알기 때문입니다",
+        "title": "피부를 가장 잘 알기 때문입니다",
         "body": "표면만 당기는 것이 아닌, 피부 속부터 채우는 탄력.",
         "items": [
           "피부 재생 노하우 — 오랜 재생 치료 경험으로 피부 속부터 채우는 탄력",
@@ -474,7 +474,8 @@
         "image": "images/hero-model.jpg",
         "type": "split",
         "link": "/#/wart",
-        "linkLabel": "편평사마귀 치료 안내"
+        "linkLabel": "편평사마귀 치료 안내",
+        "subtitle": "왜 한의원 리프팅일까요?"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",

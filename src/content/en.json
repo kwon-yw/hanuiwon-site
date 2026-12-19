@@ -464,7 +464,7 @@
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
-        "title": "Why lifting at a Korean medicine clinic? Because we know skin best.",
+        "title": "Because we know skin best",
         "body": "Not just pulling the surface — elasticity that fills from within.",
         "items": [
           "Skin regeneration know-how — years of restorative treatment experience",
@@ -474,7 +474,8 @@
         "type": "split",
         "image": "images/hero-model.jpg",
         "link": "/#/wart",
-        "linkLabel": "Flat Wart Treatment"
+        "linkLabel": "Flat Wart Treatment",
+        "subtitle": "Why lifting at a Korean medicine clinic?"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",

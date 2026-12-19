@@ -400,3 +400,10 @@ a { color: inherit; text-decoration: none; }
 .silk-home .section, .silk-home .shian-flow { background: transparent; }
 .ps-body, .hero-sub, .story-body { white-space: pre-line; }
 .ps-statement .ps-title { white-space: nowrap; font-size: clamp(0.95rem, 4.2vw, 1.55rem); }
+.ps-title { white-space: pre-line; font-size: clamp(0.95rem, 4vw, 1.7rem); }
+.ps-subtitle {
+  font-family: "Noto Serif KR", serif; font-weight: 600;
+  font-size: clamp(0.95rem, 4vw, 1.45rem); white-space: nowrap;
+  color: var(--ink); margin: 0 0 10px;
+}
+.ps-split .ps-title { white-space: nowrap; }

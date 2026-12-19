@@ -464,7 +464,7 @@
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
-        "title": "为什么在韩医馆做提升？因为我们最懂皮肤",
+        "title": "因为我们最懂皮肤",
         "body": "不是只提拉表面，而是从肌肤内部充实的弹性。",
         "items": [
           "皮肤再生经验 — 长期再生治疗积累的深厚功底",
@@ -474,7 +474,8 @@
         "type": "split",
         "image": "images/hero-model.jpg",
         "link": "/#/wart",
-        "linkLabel": "扁平疣治疗"
+        "linkLabel": "扁平疣治疗",
+        "subtitle": "为什么在韩医馆做提升？"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",

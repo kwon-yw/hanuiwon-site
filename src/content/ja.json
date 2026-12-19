@@ -464,7 +464,7 @@
       },
       {
         "kicker": "RODAM HONGDAE · LIFTING",
-        "title": "なぜ韓医院のリフティング？ 肌を一番知っているから",
+        "title": "肌を一番知っているから",
         "body": "表面を引っ張るだけではなく、肌の内側から満たす弾力。",
         "items": [
           "肌再生のノウハウ — 長年の再生治療で培った経験",
@@ -474,7 +474,8 @@
         "type": "split",
         "image": "images/hero-model.jpg",
         "link": "/#/wart",
-        "linkLabel": "扁平疣贅治療"
+        "linkLabel": "扁平疣贅治療",
+        "subtitle": "なぜ韓医院のリフティング？"
       },
       {
         "kicker": "RODAM HONGDAE · DUAL LASER",

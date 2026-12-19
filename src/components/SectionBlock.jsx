@@ -26,9 +26,10 @@ export default function SectionBlock({ s, t }) {
       )
     case 'split':
       return (
-        <section className="ps">
+        <section className="ps ps-split">
           <Reveal>
             <p className="ps-kicker">{s.kicker}</p>
+            {s.subtitle && <p className="ps-subtitle">{s.subtitle}</p>}
             <h2 className="ps-title">{s.title}</h2>
             {s.body && <p className="ps-body">{s.body}</p>}
           </Reveal>
