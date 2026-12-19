@@ -742,3 +742,28 @@ a { color: inherit; text-decoration: none; }
   .ps-cards5 .card5 .card5-img { width: 42%; aspect-ratio: auto; flex: none; }
   .ps-cards5 .card5 .card5-body { width: 58%; }
 }
+
+/* ---------- 원장님 말씀 카드 (사진 | 글귀, 느린 등장) ---------- */
+.ps-team .reveal { transition-duration: 1.5s; }
+.ps-team .reveal { transform: translateY(36px); }
+.ps-team .reveal.in { transform: none; }
+.doctor-story {
+  display: grid; grid-template-columns: clamp(150px, 38%, 240px) 1fr; gap: clamp(18px, 4vw, 30px);
+  align-items: center; background: rgba(255, 255, 255, 0.85); border: 1px solid var(--line);
+  border-radius: 24px; padding: clamp(18px, 4vw, 28px); margin-bottom: 22px;
+}
+.ds-photo-wrap { border-radius: 16px; overflow: hidden; }
+.ds-photo { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center 12%; display: block; }
+.ds-quote {
+  font-family: "Noto Serif KR", serif; font-weight: 500;
+  font-size: clamp(1rem, 3.6vw, 1.22rem); line-height: 1.72;
+  color: #3a3226; margin: 0 0 16px; letter-spacing: -0.005em;
+}
+.ds-quote::before { content: "“"; display: block; font-family: "Cormorant Garamond", serif; font-size: 2.2rem; line-height: 0.6; color: var(--accent); margin-bottom: 10px; }
+.ds-name { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1.02rem; color: var(--ink); margin: 0 0 10px; }
+@media (max-width: 559px) {
+  .doctor-story { grid-template-columns: 116px 1fr; gap: 14px; align-items: start; }
+  .ds-quote { font-size: 0.92rem; line-height: 1.62; }
+  .ds-quote::before { font-size: 1.7rem; margin-bottom: 6px; }
+  .ds-name { font-size: 0.95rem; }
+}

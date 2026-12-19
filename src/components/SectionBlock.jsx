@@ -133,25 +133,26 @@ export default function SectionBlock({ s, t }) {
             </Reveal>
             <div className="doctors">
               {((t.pages && t.pages.clinic && t.pages.clinic.doctors) || t.doctors || []).map((d) => (
-                <div className="doctor" key={d.name}>
-                  <div className="doctor-photo lg">
+                <div className="doctor-story" key={d.name}>
+                  <Reveal className="ds-photo-wrap" delay={100}>
                     <img
+                      className="ds-photo"
                       src={d.photo}
                       alt={d.name}
-                      onError={(e) => (e.currentTarget.parentElement.style.display = 'none')}
+                      onError={(e) => (e.currentTarget.parentElement.style.visibility = 'hidden')}
                     />
-                  </div>
-                  <div className="doctor-info">
-                    <p className="doctor-name">
+                  </Reveal>
+                  <Reveal className="ds-body" delay={280}>
+                    <p className="ds-quote">{d.quote}</p>
+                    <p className="ds-name">
                       {d.name} <span className="doctor-role">{d.title}</span>
                     </p>
-                    {d.quote && <p className="doctor-quote">“{d.quote}”</p>}
                     <ul className="doctor-history">
                       {(d.history || []).map((h) => (
                         <li key={h}>{h}</li>
                       ))}
                     </ul>
-                  </div>
+                  </Reveal>
                 </div>
               ))}
             </div>
