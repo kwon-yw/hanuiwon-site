@@ -460,7 +460,7 @@
         "body": "Ten years of Saesalchim at Rodam Hongdae,\nrestoring the dermal structure built on accumulated data —\ndesigning deep elasticity and contour, beyond the surface.",
         "bg": "silk",
         "type": "statement",
-        "link": "/#/lifting",
+        "link": "/lifting",
         "linkLabel": "Explore Lifting"
       },
       {
@@ -474,7 +474,7 @@
         ],
         "type": "split",
         "image": "images/cutouts/main2-t.png",
-        "link": "/#/recovery",
+        "link": "/recovery",
         "linkLabel": "Saesal Recovery Details",
         "subtitle": "Why lifting at a Korean medicine clinic?"
       },
@@ -490,7 +490,7 @@
         "type": "split",
         "flip": true,
         "image": "images/main-skin.jpg",
-        "link": "/#/wart",
+        "link": "/wart",
         "linkLabel": "Flat Wart Treatment"
       },
       {
@@ -504,7 +504,7 @@
         ],
         "type": "steps",
         "image": "images/cutouts/main4-t.png",
-        "link": "/#/recovery",
+        "link": "/recovery",
         "linkLabel": "Saesal Recovery Details"
       },
       {
@@ -545,7 +545,7 @@
             "image": "images/therapy/therapy5.jpg"
           }
         ],
-        "link": "/#/clinic",
+        "link": "/clinic",
         "linkLabel": "Explore the Clinic"
       },
       {

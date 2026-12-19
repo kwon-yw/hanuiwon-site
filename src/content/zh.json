@@ -460,7 +460,7 @@
         "body": "以新肉针引领真皮组织修复的弘大로담한의원十年经验，\n基于积累的数据，超越表面纹理改善，\n统一设计深层弹性与轮廓。",
         "bg": "silk",
         "type": "statement",
-        "link": "/#/lifting",
+        "link": "/lifting",
         "linkLabel": "了解提升详情"
       },
       {
@@ -474,7 +474,7 @@
         ],
         "type": "split",
         "image": "images/cutouts/main2-t.png",
-        "link": "/#/recovery",
+        "link": "/recovery",
         "linkLabel": "新肌修复详情",
         "subtitle": "为什么在韩医馆做提升？"
       },
@@ -490,7 +490,7 @@
         "type": "split",
         "flip": true,
         "image": "images/main-skin.jpg",
-        "link": "/#/wart",
+        "link": "/wart",
         "linkLabel": "扁平疣治疗详情"
       },
       {
@@ -504,7 +504,7 @@
         ],
         "type": "steps",
         "image": "images/cutouts/main4-t.png",
-        "link": "/#/recovery",
+        "link": "/recovery",
         "linkLabel": "新肌修复详情"
       },
       {
@@ -545,7 +545,7 @@
             "image": "images/therapy/therapy5.jpg"
           }
         ],
-        "link": "/#/clinic",
+        "link": "/clinic",
         "linkLabel": "了解医院"
       },
       {

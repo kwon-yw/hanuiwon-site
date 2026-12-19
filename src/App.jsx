@@ -29,7 +29,6 @@ function Home({ t, lang }) {
       {(t.main?.sections || []).map((s, i) => (
         <SectionBlock key={i} s={s} t={t} />
       ))}
-      <PromoSection t={t} id="event" />
       <YouTube t={t} lang={lang} videos={videos.videos} />
       <Visit t={t} />
     </main>

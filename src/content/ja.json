@@ -460,7 +460,7 @@
         "body": "新肉鍼で真皮組織の回復を導いてきた弘大ロダム韓医院の10年、\n蓄積されたデータをもとに、\n表面のキメ改善を超えて、深い弾力とラインまで統合設計します。",
         "bg": "silk",
         "type": "statement",
-        "link": "/#/lifting",
+        "link": "/lifting",
         "linkLabel": "リフティング詳細"
       },
       {
@@ -474,7 +474,7 @@
         ],
         "type": "split",
         "image": "images/cutouts/main2-t.png",
-        "link": "/#/recovery",
+        "link": "/recovery",
         "linkLabel": "新肌回復の詳細",
         "subtitle": "なぜ韓医院のリフティング？"
       },
@@ -490,7 +490,7 @@
         "type": "split",
         "flip": true,
         "image": "images/main-skin.jpg",
-        "link": "/#/wart",
+        "link": "/wart",
         "linkLabel": "扁平疣治療の詳細"
       },
       {
@@ -504,7 +504,7 @@
         ],
         "type": "steps",
         "image": "images/cutouts/main4-t.png",
-        "link": "/#/recovery",
+        "link": "/recovery",
         "linkLabel": "新肌回復の詳細"
       },
       {
@@ -545,7 +545,7 @@
             "image": "images/therapy/therapy5.jpg"
           }
         ],
-        "link": "/#/clinic",
+        "link": "/clinic",
         "linkLabel": "クリニック内覧"
       },
       {
