@@ -471,7 +471,7 @@
           "1:1 원장 전담 설계 — 부위별 피부 두께와 처짐에 맞춘 1:1 맞춤 에너지",
           "맞춤형 레이저 시술 — 온다·울테라이트 등 내 피부에 꼭 맞는 정밀 시술"
         ],
-        "image": "images/hero-model.jpg",
+        "image": "images/cutouts/main2-t.png",
         "type": "split",
         "link": "/#/wart",
         "linkLabel": "편평사마귀 치료 안내",
@@ -502,7 +502,7 @@
           "03 다듬기 — 피부 표면의 단차를 매끄럽게 다듬어 완성합니다."
         ],
         "type": "steps",
-        "image": "images/main-model.jpg",
+        "image": "images/cutouts/main4-t.png",
         "link": "/#/recovery",
         "linkLabel": "새살 회복 자세히 보기"
       },

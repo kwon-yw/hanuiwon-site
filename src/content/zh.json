@@ -472,7 +472,7 @@
           "定制激光治疗 — 温达、超声刀等精准匹配"
         ],
         "type": "split",
-        "image": "images/hero-model.jpg",
+        "image": "images/cutouts/main2-t.png",
         "link": "/#/wart",
         "linkLabel": "扁平疣治疗",
         "subtitle": "为什么在韩医馆做提升？"
@@ -502,7 +502,7 @@
           "03 打磨 — 将表面落差打磨至平滑完成"
         ],
         "type": "steps",
-        "image": "images/main-model.jpg",
+        "image": "images/cutouts/main4-t.png",
         "link": "/#/recovery",
         "linkLabel": "新肌修复详情"
       },

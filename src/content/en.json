@@ -472,7 +472,7 @@
           "Tailored laser treatment — Onda, Ulthera and more, matched to your skin"
         ],
         "type": "split",
-        "image": "images/hero-model.jpg",
+        "image": "images/cutouts/main2-t.png",
         "link": "/#/wart",
         "linkLabel": "Flat Wart Treatment",
         "subtitle": "Why lifting at a Korean medicine clinic?"
@@ -502,7 +502,7 @@
           "03 Refine — finish by smoothing the surface step-off"
         ],
         "type": "steps",
-        "image": "images/main-model.jpg",
+        "image": "images/cutouts/main4-t.png",
         "link": "/#/recovery",
         "linkLabel": "Saesal Recovery Details"
       },

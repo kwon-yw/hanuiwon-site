@@ -472,7 +472,7 @@
           "オーダーメイドレーザー — オンダ・ウルセラなど、肌に合った精密施術"
         ],
         "type": "split",
-        "image": "images/hero-model.jpg",
+        "image": "images/cutouts/main2-t.png",
         "link": "/#/wart",
         "linkLabel": "扁平疣贅治療",
         "subtitle": "なぜ韓医院のリフティング？"
@@ -502,7 +502,7 @@
           "03 仕上げ — 表面の段差を滑らかに整えて完成させます"
         ],
         "type": "steps",
-        "image": "images/main-model.jpg",
+        "image": "images/cutouts/main4-t.png",
         "link": "/#/recovery",
         "linkLabel": "新肌回復の詳細"
       },
