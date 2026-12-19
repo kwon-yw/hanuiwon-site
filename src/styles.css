@@ -395,7 +395,7 @@ a { color: inherit; text-decoration: none; }
 .ps-items li { background: rgba(255, 255, 255, 0.82); border: 1px solid var(--line); border-radius: 16px; padding: 15px 18px; }
 .ps-items .ps-no { font-family: "Cormorant Garamond", serif; color: var(--accent); font-weight: 600; margin-right: 8px; font-size: 1.05rem; }
 .ps-items p { font-size: 0.92rem; line-height: 1.6; color: var(--ink); }
-.ps-link { margin-top: 8px; }
+.ps-link { margin-top: 16px; }
 .ps-steps3 { display: grid; gap: 12px; margin: 24px 0; }
 .step-card { display: flex; gap: 14px; align-items: flex-start; background: rgba(255, 255, 255, 0.88); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
 .step-card span { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; color: var(--accent); font-weight: 600; line-height: 1.2; }
