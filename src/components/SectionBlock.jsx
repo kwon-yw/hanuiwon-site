@@ -103,7 +103,7 @@ export default function SectionBlock({ s, t }) {
             </Reveal>
             <div className="ps-cards5">
               {s.cards.map((c, j) => (
-                <Reveal key={c.en || j} delay={(j % 5) * 90}>
+                <Reveal key={c.en || j} delay={(j % 5) * 90} className="card5-reveal">
                   <div className="card5">
                     <div className="card5-img">
                       <img src={c.image} alt={c.name} loading="lazy" />

@@ -223,7 +223,7 @@
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
       "title": "シミだと思っていた扁平疣贅、傷跡なくきれいに取り除きます",
       "subtitle": "ヒトパピローマウイルス（HPV）による皮膚病変。早期診断と再発防止が鍵です。",
-      "image": "images/wart-photo.jpg",
+      "image": "images/cutouts/wart1-t.png",
       "facts": [
         {
           "no": "01",
@@ -472,7 +472,7 @@
           "オーダーメイドレーザー — オンダ・ウルセラなど、肌に合った精密施術"
         ],
         "type": "split",
-        "image": "images/main2-photo.jpg",
+        "image": "images/cutouts/main2-t.png",
         "link": "/#/wart",
         "linkLabel": "扁平疣贅治療",
         "subtitle": "なぜ韓医院のリフティング？"

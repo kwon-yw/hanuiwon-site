@@ -378,8 +378,17 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: 0.04em; line-height: 1.2;
 }
 .ps-body { color: var(--ink-soft); font-size: 0.95rem; line-height: 1.78; }
-.ps-photo { border-radius: 22px; overflow: hidden; box-shadow: 0 14px 38px rgba(30, 28, 26, 0.16); margin: 26px 0 24px; aspect-ratio: 3 / 2; }
-.ps-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.ps-photo {
+  border-radius: 22px; overflow: hidden;
+  box-shadow: 0 14px 38px rgba(30, 28, 26, 0.14); margin: 26px 0 24px;
+  aspect-ratio: 3 / 2;
+  background: linear-gradient(175deg, #fbf8f2 0%, #f3ede1 55%, #e9e1d0 100%);
+}
+.ps-photo.big { aspect-ratio: 3 / 2; }
+.ps-photo img {
+  width: 100%; height: 100%; object-fit: contain;
+  object-position: bottom center; display: block;
+}
 .ps-photo.big { border-radius: 24px; }
 .ps-items { list-style: none; display: grid; gap: 12px; margin: 22px 0 24px; }
 .ps-items li { background: rgba(255, 255, 255, 0.82); border: 1px solid var(--line); border-radius: 16px; padding: 15px 18px; }
@@ -408,7 +417,6 @@ a { color: inherit; text-decoration: none; }
 .silk-home {
   background: var(--bg) url("./assets/bg-silk.jpg") top center / 100% auto repeat-y;
 }
-.ps-statement .ps-title { white-space: nowrap; font-size: clamp(0.95rem, 4.2vw, 1.55rem); }
 
 /* 태블릿·폴드 펼침 이상: 2단 그리드 */
 @media (min-width: 700px) {
@@ -421,10 +429,7 @@ a { color: inherit; text-decoration: none; }
   .ps-split.flip .ps-photo-wrap { order: -1; }
   .ps-photo { margin: 0; }
   .ps-photo.big { border-radius: 26px; }
-  .ps-items { grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .ps-items li { padding: 18px; }
-  .ps-steps3 { grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .ps-cards5 { grid-template-columns: repeat(2, 1fr); gap: 24px; }
   .ps-team .doctors { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   .wrap-inner { max-width: 1080px; margin: 0 auto; }
 }
@@ -433,7 +438,6 @@ a { color: inherit; text-decoration: none; }
 }
 /* PC: 5 COMPLEX 5열, 카드 여유 */
 @media (min-width: 1100px) {
-  .ps-cards5 { grid-template-columns: repeat(5, 1fr); gap: 20px; }
   .ps-items { gap: 20px; }
 }
 /* ---------- 언어 드롭다운 ---------- */
@@ -703,7 +707,6 @@ a { color: inherit; text-decoration: none; }
 .promo-note { margin-top: 14px; font-size: 0.82rem; color: var(--ink-soft); text-align: center; }
 
 .ps-body, .hero-sub, .story-body { white-space: pre-line; }
-.ps-statement .ps-title { white-space: nowrap; font-size: clamp(0.95rem, 4.2vw, 1.55rem); }
 .ps-title { white-space: pre-line; font-size: clamp(0.95rem, 4vw, 1.7rem); }
 .silk-home {
   background: var(--bg) url("./assets/bg-silk.jpg") top center / 100% auto repeat-y;
@@ -731,3 +734,13 @@ a { color: inherit; text-decoration: none; }
 .card5-body { flex: 1; }
 .ps-photo, .ps-photo.big { aspect-ratio: 3 / 2; }
 .ps-photo img, .ps-photo.big img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+/* 5 COMPLEX — 모든 폼팩터 세로 배열 (카드 세로 스택, 넓은 화면에서 카드 내부 좌우) */
+.ps-cards5 .card5-reveal { display: flex; }
+.ps-cards5 .card5 { display: flex; flex-direction: column; width: 100%; }
+.card5-body { flex: 1; }
+@media (min-width: 700px) {
+  .ps-cards5 .card5 { flex-direction: row; align-items: stretch; }
+  .ps-cards5 .card5 .card5-img { width: 42%; aspect-ratio: auto; flex: none; }
+  .ps-cards5 .card5 .card5-body { width: 58%; }
+}
