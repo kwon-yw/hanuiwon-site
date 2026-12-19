@@ -255,16 +255,16 @@
           "name": "Er:YAG レーザー",
           "desc": "病変部だけを薄く精密に削り、周囲の熱損傷を最小化します。",
           "feature": "熱損傷・赤みの最小化",
-          "fit": "薄く繊細な扁平疣贅",
-          "image": "images/treatments/er-yag.jpg"
+          "image": "images/treatments/wart-eryag.png",
+          "suit": "薄く繊細な扁平疣贅"
         },
         {
           "badge": "安定研磨・止血 · 10600nm",
           "name": "CO₂ レーザー",
           "desc": "精緻な気化と同時に微小血管の止血・消毒効果をもたらします。",
           "feature": "精密気化と止血作用",
-          "fit": "隆起したイボ・脂漏性角化症",
-          "image": "images/treatments/co2.jpg"
+          "image": "images/treatments/wart-co2.png",
+          "suit": "隆起したイボ・脂漏性角化症"
         }
       ],
       "laserNote": "院長が直接お顔の状態を診察した上で、病変の深さと分布に応じて Er:YAG 単独、CO₂ 単独、またはデュアル併用の中で最適な組み合わせを設計します。",
@@ -275,22 +275,41 @@
           "badge": "01 · 傷跡の最小化",
           "name": "新肉薬鍼",
           "desc": "鍼刺激と精製薬鍼で自生力を強化し、へこみや色素の痕跡なく滑らかな肌質を回復させます。",
-          "image": "images/treatments/pharmaco.jpg"
+          "image": "images/treatments/wart-acu.png"
         },
         {
           "badge": "02 · 再発予防",
           "name": "PDT 免疫治療",
           "desc": "光感受性物質と特定波長の光で潜伏ウイルスの活動を抑え、肌本来の免疫力を高めて再発を予防します。",
-          "image": "images/treatments/pdt.jpg"
+          "image": "images/treatments/wart-pdt.png"
         },
         {
           "badge": "03 · 鎮静・再生",
           "name": "ベラルックス LED",
           "desc": "特殊光の照射で損傷細胞の回復を促進し、施術後の赤みと刺激をすばやく鎮めます。",
-          "image": "images/treatments/led.jpg"
+          "image": "images/treatments/wart-led.png"
         }
       ],
-      "cta": "扁平疣贅相談申し込み"
+      "cta": "扁平疣贅相談申し込み",
+      "laserKicker": "CLEAR REMOVAL",
+      "careKicker": "CLEAR DEFENSE",
+      "featureLabel": "核心特徴",
+      "suitLabel": "適応病変",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "扁平疣贅\n施術ビフォーアフター",
+        "caption": "扁平疣贅を集中除去して滑らかで整った肌理へ",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-before.png"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-after.png"
+          }
+        ]
+      }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",

@@ -255,16 +255,16 @@
           "name": "Er:YAG 레이저",
           "desc": "병변 부위만 얇고 정밀하게 깎아 주변 열손상을 최소화합니다.",
           "feature": "열손상·붉음증 최소화",
-          "fit": "얇고 섬세한 편평사마귀",
-          "image": "images/treatments/er-yag.jpg"
+          "image": "images/treatments/wart-eryag.png",
+          "suit": "얇고 섬세한 편평사마귀"
         },
         {
           "badge": "안정적 절삭·지혈 · 10600nm",
           "name": "CO₂ 레이저",
           "desc": "정교한 기화와 동시에 미세 혈관 지혈 및 소독 효과를 냅니다.",
           "feature": "정밀 기화 및 지혈 작용",
-          "fit": "융기된 쥐젖·지루각화증",
-          "image": "images/treatments/co2.jpg"
+          "image": "images/treatments/wart-co2.png",
+          "suit": "융기된 쥐젖·지루각화증"
         }
       ],
       "laserNote": "원장님이 직접 얼굴 상태를 진찰한 뒤, 병변의 깊이와 분포에 따라 Er:YAG 단독, CO₂ 단독, 또는 듀얼 병행 시술로 최적의 조합을 설계합니다.",
@@ -275,22 +275,41 @@
           "badge": "01 · 흉터 최소화",
           "name": "새살약침",
           "desc": "침 자극과 정제 약침으로 자생력을 강화해, 패임이나 색소 흔적 없이 매끈한 결을 복원합니다.",
-          "image": "images/treatments/pharmaco.jpg"
+          "image": "images/treatments/wart-acu.png"
         },
         {
           "badge": "02 · 재발 예방",
           "name": "PDT 면역치료",
           "desc": "광감작제와 특정 파장의 빛으로 잠복 바이러스 활동을 억제하고, 피부 본연의 면역력을 끌어올려 재발을 예방합니다.",
-          "image": "images/treatments/pdt.jpg"
+          "image": "images/treatments/wart-pdt.png"
         },
         {
           "badge": "03 · 진정·재생",
           "name": "벨라룩스 LED",
           "desc": "특수 광선 조사로 손상된 세포 회복을 촉진해, 시술 후 붉은기와 자극을 빠르게 완화합니다.",
-          "image": "images/treatments/led.jpg"
+          "image": "images/treatments/wart-led.png"
         }
       ],
-      "cta": "편평사마귀 상담 신청"
+      "cta": "편평사마귀 상담 신청",
+      "laserKicker": "CLEAR REMOVAL",
+      "careKicker": "CLEAR DEFENSE",
+      "featureLabel": "핵심 특징",
+      "suitLabel": "적합 병변",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "편평사마귀\n시술 전후 비교",
+        "caption": "편평사마귀 집중 제거로 매끄럽고 정돈된 피부 결",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-before.png"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-after.png"
+          }
+        ]
+      }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",

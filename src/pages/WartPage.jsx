@@ -1,10 +1,27 @@
+import SectionBlock from '../components/SectionBlock.jsx'
 import Reveal from '../components/Reveal.jsx'
-import { ShianFlow } from '../components/ShianFlow.jsx'
-import shian from '../data/shian.json'
 
-/** 편평사마귀 페이지 — 증상 사진 + 진단 표 (시안 1) + 시안 2~4 플로우 */
+/** 편평사마귀 페이지 — 시안 1~4를 HTML 섹션으로 재구성 (리드 · CLEAR REMOVAL · CLEAR DEFENSE · BEFORE & AFTER) */
 export default function WartPage({ t }) {
   const w = t.pages.wart
+  const laser = {
+    type: 'laser2',
+    kicker: w.laserKicker,
+    title: w.laserTitle,
+    subtitle: w.laserSubtitle,
+    featureLabel: w.featureLabel,
+    suitLabel: w.suitLabel,
+    banner: w.laserNote,
+    cards: w.lasers,
+  }
+  const care = {
+    type: 'defense3',
+    kicker: w.careKicker,
+    title: w.careTitle,
+    subtitle: w.careSubtitle,
+    cards: w.care,
+  }
+  const compare = { type: 'compare', ...w.compare }
   return (
     <main className="page">
       <section className="ps ps-split">
@@ -32,10 +49,12 @@ export default function WartPage({ t }) {
           </div>
         </div>
       </section>
-      <ShianFlow images={shian.wart.slice(1)} altPrefix="편평사마귀" />
+      <SectionBlock s={laser} t={t} />
+      <SectionBlock s={care} t={t} />
+      <SectionBlock s={compare} t={t} />
       <div className="page-cta" style={{ paddingBottom: 28 }}>
         <a className="btn btn-primary" href={t.links.consult} target="_blank" rel="noopener">
-          {t.nav.consult}
+          {w.cta}
         </a>
       </div>
     </main>

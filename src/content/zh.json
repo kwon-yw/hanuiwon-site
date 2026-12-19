@@ -255,16 +255,16 @@
           "name": "Er:YAG 激光",
           "desc": "只对病变部位进行轻薄精细磨削，最小化周边热损伤。",
           "feature": "热损伤·泛红最小化",
-          "fit": "薄而细腻的扁平疣",
-          "image": "images/treatments/er-yag.jpg"
+          "image": "images/treatments/wart-eryag.png",
+          "suit": "薄而细腻的扁平疣"
         },
         {
           "badge": "稳定磨削·止血 · 10600nm",
           "name": "CO₂ 激光",
           "desc": "精细气化的同时实现微血管止血与消毒效果。",
           "feature": "精准气化与止血作用",
-          "fit": "隆起的肉刺·脂溢性角化",
-          "image": "images/treatments/co2.jpg"
+          "image": "images/treatments/wart-co2.png",
+          "suit": "隆起的肉刺·脂溢性角化"
         }
       ],
       "laserNote": "院长亲自检查面部状态后，根据病变的深度与分布，设计 Er:YAG 单独、CO₂ 单独或双激光并行的最佳组合。",
@@ -275,22 +275,41 @@
           "badge": "01 · 疤痕最小化",
           "name": "新肉药针",
           "desc": "以针刺激与精制药针强化自愈力，无凹痕或色素痕迹地恢复细腻肤质。",
-          "image": "images/treatments/pharmaco.jpg"
+          "image": "images/treatments/wart-acu.png"
         },
         {
           "badge": "02 · 复发预防",
           "name": "PDT 免疫治疗",
           "desc": "以光敏剂与特定波长光线抑制潜伏病毒活动，提升皮肤自身免疫力预防复发。",
-          "image": "images/treatments/pdt.jpg"
+          "image": "images/treatments/wart-pdt.png"
         },
         {
           "badge": "03 · 舒缓·再生",
           "name": "벨라룩스 LED",
           "desc": "以特殊光线照射促进受损细胞修复，快速缓解术后泛红与刺激。",
-          "image": "images/treatments/led.jpg"
+          "image": "images/treatments/wart-led.png"
         }
       ],
-      "cta": "申请扁平疣咨询"
+      "cta": "申请扁平疣咨询",
+      "laserKicker": "CLEAR REMOVAL",
+      "careKicker": "CLEAR DEFENSE",
+      "featureLabel": "核心特点",
+      "suitLabel": "适用病变",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "扁平疣\n治疗前后对比",
+        "caption": "集中祛除扁平疣，打造光滑细腻的肤理",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-before.png"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-after.png"
+          }
+        ]
+      }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",

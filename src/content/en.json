@@ -255,16 +255,16 @@
           "name": "Er:YAG laser",
           "desc": "Shaves only the lesion, thin and precise, minimizing heat damage around it.",
           "feature": "Minimal heat damage and redness",
-          "fit": "Thin, delicate flat warts",
-          "image": "images/treatments/er-yag.jpg"
+          "image": "images/treatments/wart-eryag.png",
+          "suit": "Thin, delicate flat warts"
         },
         {
           "badge": "Stable ablation · hemostasis · 10600nm",
           "name": "CO₂ laser",
           "desc": "Precise vaporization with micro-vessel hemostasis and disinfection.",
           "feature": "Precise vaporization and hemostasis",
-          "fit": "Raised skin tags, seborrheic keratosis",
-          "image": "images/treatments/co2.jpg"
+          "image": "images/treatments/wart-co2.png",
+          "suit": "Raised skin tags, seborrheic keratosis"
         }
       ],
       "laserNote": "The director examines your face in person, then designs the optimal mix — Er:YAG alone, CO₂ alone, or dual — based on lesion depth and distribution.",
@@ -275,22 +275,41 @@
           "badge": "01 · Scar minimization",
           "name": "Saesal pharmacopuncture",
           "desc": "Needle stimulation and refined pharmacopuncture strengthen self-repair — smooth texture without dents or pigmentation.",
-          "image": "images/treatments/pharmaco.jpg"
+          "image": "images/treatments/wart-acu.png"
         },
         {
           "badge": "02 · Recurrence prevention",
           "name": "PDT immune therapy",
           "desc": "A photosensitizer and specific wavelengths suppress latent virus activity and raise the skin's own immunity.",
-          "image": "images/treatments/pdt.jpg"
+          "image": "images/treatments/wart-pdt.png"
         },
         {
           "badge": "03 · Soothing · regeneration",
           "name": "Bellalux LED",
           "desc": "Special light speeds recovery of damaged cells, quickly calming redness and irritation.",
-          "image": "images/treatments/led.jpg"
+          "image": "images/treatments/wart-led.png"
         }
       ],
-      "cta": "Book a flat wart consultation"
+      "cta": "Book a flat wart consultation",
+      "laserKicker": "CLEAR REMOVAL",
+      "careKicker": "CLEAR DEFENSE",
+      "featureLabel": "Key Feature",
+      "suitLabel": "Suitable Lesions",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "Flat Wart\nBefore & After",
+        "caption": "Smooth, refined skin texture through intensive flat-wart removal",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-before.png"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-after.png"
+          }
+        ]
+      }
     },
     "recovery": {
       "kicker": "SAESAL RECOVERY",
