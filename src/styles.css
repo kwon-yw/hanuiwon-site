@@ -351,12 +351,12 @@ a { color: inherit; text-decoration: none; }
 .promo-card img { width: 100%; display: block; }
 .promo-note { margin-top: 14px; font-size: 0.82rem; color: var(--ink-soft); text-align: center; }
 
-/* ---------- 메인: 연속 실크 캔버스 + 세로 포트레이트 섹션 ---------- */
+/* ---------- 메인: 연속 실크 캔버스 + 반응형 최적 배치 ---------- */
 .silk-home {
-  background: var(--bg) url("./assets/bg-silk.jpg") top center / 100% auto repeat-y;
+  background: var(--bg) url("./assets/bg-silk-pair.jpg") top center / 100% auto repeat-y;
 }
-.ps { max-width: 500px; margin: 0 auto; padding: clamp(64px, 16vw, 110px) 24px; }
-.ps-statement { text-align: center; padding-block: clamp(110px, 30vw, 220px); }
+.ps { max-width: 560px; margin: 0 auto; padding: clamp(64px, 15vw, 104px) 22px; }
+.ps-statement { text-align: center; padding-block: clamp(110px, 28vw, 220px); max-width: 760px; }
 .ps-kicker {
   font-family: "Cormorant Garamond", serif; letter-spacing: 0.24em;
   text-transform: uppercase; color: var(--accent); font-weight: 500; font-size: 0.72rem;
@@ -370,6 +370,7 @@ a { color: inherit; text-decoration: none; }
   font-family: "Noto Serif KR", serif; font-weight: 500;
   font-size: clamp(1.35rem, 5.4vw, 1.95rem); line-height: 1.42;
   letter-spacing: -0.01em; margin: 12px 0 14px; color: var(--ink);
+  white-space: pre-line;
 }
 .ps-title-en {
   font-family: "Cormorant Garamond", serif; font-weight: 500;
@@ -389,7 +390,7 @@ a { color: inherit; text-decoration: none; }
 .step-card { display: flex; gap: 14px; align-items: flex-start; background: rgba(255, 255, 255, 0.88); border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; }
 .step-card span { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; color: var(--accent); font-weight: 600; line-height: 1.2; }
 .step-card p { font-size: 0.92rem; line-height: 1.6; color: var(--ink); }
-.ps-cards5 { display: grid; gap: 20px; margin: 26px 0 24px; }
+.ps-cards5 { display: grid; gap: 18px; margin: 26px 0 24px; }
 .card5 { background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(30, 28, 26, 0.1); }
 .card5-img { aspect-ratio: 4 / 3; overflow: hidden; }
 .card5-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -397,10 +398,316 @@ a { color: inherit; text-decoration: none; }
 .card5-no { font-family: "Cormorant Garamond", serif; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; font-size: 0.72rem; margin-bottom: 6px; }
 .card5 h3 { font-family: "Noto Serif KR", serif; font-weight: 500; font-size: 1.05rem; margin-bottom: 6px; }
 .card5 p { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.6; }
+.ps-subtitle {
+  font-family: "Noto Serif KR", serif; font-weight: 600;
+  font-size: clamp(0.95rem, 4vw, 1.45rem); white-space: nowrap;
+  color: var(--ink); margin: 0 0 10px;
+}
 .silk-home .section, .silk-home .shian-flow { background: transparent; }
+.ps-title { white-space: pre-line; font-size: clamp(0.95rem, 4vw, 1.7rem); }
+.silk-home {
+  background: var(--bg) url("./assets/bg-silk.jpg") top center / 100% auto repeat-y;
+}
+.ps-statement .ps-title { white-space: nowrap; font-size: clamp(0.95rem, 4.2vw, 1.55rem); }
+
+/* 태블릿·폴드 펼침 이상: 2단 그리드 */
+@media (min-width: 700px) {
+  .ps { max-width: 1080px; padding: clamp(96px, 11vw, 160px) 40px; }
+  .ps-statement { max-width: 860px; padding-block: clamp(120px, 14vw, 200px); }
+  .ps-statement .ps-title { font-size: clamp(1.7rem, 2.6vw + 0.8rem, 2.6rem); white-space: normal; }
+  .ps-title { font-size: clamp(1.5rem, 2vw + 0.9rem, 2.3rem); }
+  .ps-body { font-size: 1.02rem; }
+  .ps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 5vw, 72px); align-items: center; }
+  .ps-split.flip .ps-photo-wrap { order: -1; }
+  .ps-photo { margin: 0; }
+  .ps-photo.big { border-radius: 26px; }
+  .ps-items { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .ps-items li { padding: 18px; }
+  .ps-steps3 { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .ps-cards5 { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .ps-team .doctors { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .wrap-inner { max-width: 1080px; margin: 0 auto; }
+}
+@media (max-width: 699px) {
+  .wrap-inner { padding: 0 2px; }
+}
+/* PC: 5 COMPLEX 5열, 카드 여유 */
+@media (min-width: 1100px) {
+  .ps-cards5 { grid-template-columns: repeat(5, 1fr); gap: 20px; }
+  .ps-items { gap: 20px; }
+}
+/* ---------- 언어 드롭다운 ---------- */
+.lang-dd { position: relative; }
+.lang-dd-btn {
+  display: flex; align-items: center; gap: 6px; padding: 8px 12px;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--card);
+  font-size: 0.8rem; font-weight: 700; color: var(--ink); cursor: pointer;
+}
+.lang-dd-menu {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 70;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: var(--shadow); min-width: 160px; padding: 6px;
+}
+.lang-dd-menu a {
+  display: flex; gap: 8px; align-items: center; padding: 8px 10px;
+  border-radius: 6px; font-size: 0.85rem; color: var(--ink);
+}
+.lang-dd-menu a:hover { background: var(--bg-alt); }
+.lang-dd-menu a.on { color: var(--primary); font-weight: 700; }
+.lang-dd-menu b { font-size: 0.72rem; color: var(--ink-soft); min-width: 20px; }
+.lang-dd-menu a.on b { color: var(--primary); }
+
+/* ---------- 하단 고정 바 (전화·카톡·네이버·유튜브) ---------- */
+.bottom-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  display: grid; grid-template-columns: 0.6fr 1fr 1fr 1fr;
+  background: var(--ink); color: #fff;
+  padding-bottom: env(safe-area-inset-bottom);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.bb-cell {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px; color: #fff; font-size: 0.82rem; font-weight: 600;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+.bb-cell:first-child { border-left: none; }
+.bb-cell:hover { background: rgba(255, 255, 255, 0.07); }
+.bb-kakao { color: #fee500; }
+.bb-naver { color: #fff; }
+.bb-n {
+  font-family: Arial, sans-serif; font-weight: 800; font-size: 0.85rem;
+  background: #03c75a; color: #fff; border-radius: 4px;
+  width: 20px; height: 20px; display: grid; place-items: center;
+}
+.site-footer { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+
+/* ---------- 서브페이지 공통 ---------- */
+.page-hero { padding-top: clamp(48px, 7vw, 80px); }
+.page-kicker {
+  font-family: "Cormorant Garamond", serif; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--accent); font-weight: 500; font-size: 0.9rem;
+}
+.page-hero h1 {
+  font-family: "Noto Serif KR", serif; font-weight: 400;
+  font-size: clamp(1.6rem, 2.4vw + 0.7rem, 2.5rem);
+  line-height: 1.35; letter-spacing: -0.01em; margin: 14px 0 16px;
+}
+.page-sub { color: var(--ink-soft); max-width: 720px; }
+.page-hero-img { margin-top: clamp(28px, 5vw, 48px); }
+.page-hero-img img { width: 100%; border-radius: var(--radius); }
+.page-hero.split { display: grid; grid-template-columns: 0.8fr 1.2fr; align-items: center; padding-top: 0; }
+.page-hero.split .page-hero-img { margin: 0; height: 100%; }
+.page-hero.split .page-hero-img img { height: 100%; object-fit: cover; border-radius: 0; }
+.page-hero.split .page-hero-copy { padding-block: clamp(40px, 6vw, 72px); }
+@media (max-width: 799px) {
+  .page-hero.split { grid-template-columns: 1fr; }
+  .page-hero.split .page-hero-img { height: 42svh; }
+  .page-hero.split .page-hero-img img { height: 100%; }
+}
+.page-h2 { font-family: "Noto Serif KR", serif; font-weight: 400; font-size: clamp(1.4rem, 1.6vw + 0.9rem, 1.9rem); margin-bottom: 8px; }
+.card-label {
+  font-family: "Cormorant Garamond", serif; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--accent); font-weight: 500;
+  font-size: 0.75rem; margin-bottom: 8px;
+}
+.card-tagline { color: var(--accent); font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; }
+.card-row { font-size: 0.88rem; color: var(--ink-soft); margin-top: 6px; }
+.card-row strong { color: var(--ink); font-weight: 600; margin-right: 6px; }
+.fact-table { margin-top: 26px; border-top: 1px solid var(--line); max-width: 640px; }
+.fact-row {
+  display: grid; grid-template-columns: 44px 110px 1fr; gap: 14px;
+  padding: 14px 0; border-bottom: 1px solid var(--line);
+  font-size: 0.92rem; align-items: baseline;
+}
+.fact-no { font-family: "Cormorant Garamond", serif; color: var(--accent); font-weight: 600; }
+.note-bar {
+  margin-top: 28px; padding: 18px 22px; border-radius: var(--radius);
+  background: var(--ink); color: #d9cfc3; font-size: 0.9rem; line-height: 1.7;
+}
+.steps { list-style: none; border-top: 1px solid var(--line); }
+.steps li {
+  display: grid; grid-template-columns: 48px 1fr; gap: 14px;
+  padding: 22px 0; border-bottom: 1px solid var(--line); align-items: start;
+}
+.step-no { font-family: "Cormorant Garamond", serif; font-size: 1.4rem; font-weight: 600; color: var(--accent); }
+.steps h3 { font-family: "Noto Serif KR", serif; font-weight: 500; margin-bottom: 4px; }
+.steps p { color: var(--ink-soft); font-size: 0.92rem; }
+.rec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.rec-item {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px 20px; font-size: 0.92rem; box-shadow: var(--shadow);
+}
+@media (max-width: 700px) { .rec-grid { grid-template-columns: 1fr; } }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 14px; }
+.gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
+.doctor-quote { font-family: "Noto Serif KR", serif; font-size: 0.95rem; color: var(--ink); line-height: 1.6; margin: 6px 0 10px; }
+.doctor-history { list-style: none; font-size: 0.85rem; color: var(--ink-soft); }
+.doctor-history li { padding: 2px 0; }
+.doctor-history li::before { content: "· "; }
+.page-cta { margin-top: 40px; text-align: center; }
+
+/* ---------- 클리닉 스크롤 프레젠테이션 (애플식) ---------- */
+.story {
+  min-height: 88vh; display: flex; align-items: center;
+  padding: clamp(48px, 8vw, 96px) 0;
+  background: var(--bg);
+}
+.story + .story { border-top: 1px solid var(--line); }
+.story-silk {
+  background-size: cover; background-position: center;
+  text-align: center;
+}
+.story-silk .story-inner { margin: 0 auto; }
+.story-silk .story-title { font-size: clamp(1.9rem, 3vw + 0.8rem, 3rem); }
+.story-split .story-inner { display: grid; grid-template-columns: 1fr; gap: 32px; }
+@media (min-width: 900px) {
+  .story-split .story-inner { grid-template-columns: 1fr 0.9fr; align-items: center; }
+  .story-split .story-img { order: 2; }
+}
+.story-img { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.story-img img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+.story-title { font-family: "Noto Serif KR", serif; font-weight: 400; font-size: clamp(1.7rem, 2.6vw + 0.8rem, 2.8rem); line-height: 1.32; letter-spacing: -0.01em; margin: 14px 0 18px; }
+.story-body { color: var(--ink-soft); max-width: 640px; font-size: clamp(1rem, 0.4vw + 0.9rem, 1.15rem); }
+.story-items { list-style: none; display: grid; gap: 12px; max-width: 640px; }
+.story-items .reveal {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px 20px; font-size: 0.95rem; box-shadow: var(--shadow);
+}
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.9s ease, transform 0.9s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+.story-silk { background-image: url("./assets/hero-poster.jpg"); }
+
+/* ---------- 화려함 업그레이드 (시안 무드) ---------- */
+.section.dark { background: var(--ink); color: #d9cfc3; }
+.section.dark .page-h2 { color: #fff; }
+.section.dark .section-sub { color: #a89c8d; }
+.section.dark .card { background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.12); box-shadow: none; }
+.section.dark .card h3 { color: #fff; }
+.section.dark .card p { color: #cfc4b6; }
+.section.dark .card-row { color: #b3a795; }
+.section.dark .card-row strong { color: #fff; }
+.section.dark .rec-item { background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.12); color: #e8e0d4; box-shadow: none; }
+.section.dark .page-cta .btn-ghost { border-color: var(--accent); color: var(--accent); }
+.impact-band { display: block; height: clamp(220px, 42vw, 460px); overflow: hidden; }
+.impact-band img { width: 100%; height: 100%; object-fit: cover; }
+.card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(30, 28, 26, 0.14); }
+.card .card-img {
+  border-radius: calc(var(--radius) - 4px); overflow: hidden;
+  margin-bottom: 14px; aspect-ratio: 4 / 3; background: var(--bg-alt);
+}
+.card .card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; display: block; }
+.card:hover .card-img img { transform: scale(1.05); }
+.section.dark .card .card-img { background: rgba(255, 255, 255, 0.06); }
+.gallery img { transition: transform 0.5s ease, box-shadow 0.3s ease; }
+.gallery img:hover { transform: scale(1.02); box-shadow: 0 12px 32px rgba(30, 28, 26, 0.18); }
+
+/* ---------- 리뷰 반영: 간격 · 메뉴 넘침 · 실크 에셋 ---------- */
+.section { padding: clamp(64px, 9vw, 104px) 0; }
+.cards { gap: 22px; }
+.section.alt {
+  background: var(--bg-alt) url("./assets/hero-poster.jpg") center / cover no-repeat;
+  background-blend-mode: luminosity;
+}
+.page-hero {
+  background: var(--bg) url("./assets/hero-poster.jpg") center / cover no-repeat;
+  background-blend-mode: luminosity;
+  padding-bottom: clamp(40px, 6vw, 64px);
+}
+@media (max-width: 699px) {
+  .main-nav { padding: 8px 0 10px; gap: 0; }
+  .main-nav a, .main-nav button { font-size: 0.66rem; letter-spacing: 0.05em; }
+}
+.story { min-height: 72vh; }
+@media (max-width: 799px) {
+  .story { min-height: 0; padding: 72px 0; }
+  .story + .story { border-top: none; }
+  .section { padding: 60px 0; }
+  .story-items { gap: 14px; }
+  .hero-copy-col { padding-top: 26px; padding-bottom: 36px; }
+}
+
+/* ---------- 사진 짤림 수정: 얼굴 위치 밴드 · 큰 원장 사진 ---------- */
+.doctor-photo.lg {
+  width: clamp(120px, 16vw, 170px); height: auto; aspect-ratio: 3 / 4;
+  border-radius: 12px;
+}
+.doctor-photo.lg img { object-position: center 15%; }
+
+/* ---------- 메인 시리즈 (시안 그대로) ---------- */
+.story-cards5 .story-title-en {
+  font-family: "Cormorant Garamond", serif; font-weight: 500;
+  font-size: clamp(1.6rem, 2.4vw + 0.6rem, 2.6rem);
+  color: var(--accent); letter-spacing: 0.04em; margin: 0 0 2px;
+}
+.story-cards5 .story-title { font-size: clamp(1.5rem, 1.8vw + 0.8rem, 2.2rem); margin-top: 6px; }
+.cards5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 36px; }
+@media (max-width: 1099px) { .cards5 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 559px) { .cards5 { grid-template-columns: 1fr; } }
+.story-team .doctors { margin-top: 36px; }
+.story.center .story-inner { text-align: center; }
+.story.center .story-body { margin: 0 auto; }
+.story-steps .steps { max-width: 720px; }
+
+/* ---------- 스토리 모바일 세로 스택 + 시안 좌우 배치 ---------- */
+@media (max-width: 799px) {
+  .story { flex-direction: column; align-items: stretch; }
+  .story-img { width: 100%; }
+  .story-img img { aspect-ratio: 16 / 10; }
+  .story-inner { max-width: 100%; }
+}
+@media (min-width: 900px) {
+  .story-split:not(.flip) .story-img { order: 2; }
+}
+.story-steps .steps li { grid-template-columns: 1fr; gap: 0; }
+
+/* 스크린리더 전용 (hero h1) */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ---------- 시안 배선: 스플릿 페이지 · 전후비교 · 원형 이미지 ---------- */
+.wrap.story-split { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+@media (max-width: 799px) { .wrap.story-split { grid-template-columns: 1fr; gap: 26px; } }
+.story-split .story-img { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.story-split .story-img img { width: 100%; display: block; }
+.story-img.mesh-img { margin: 26px 0 30px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.story-img.mesh-img img { width: 100%; display: block; }
+.card-img.circle { aspect-ratio: 1 / 1; border-radius: 50%; width: 62%; margin: 0 auto 16px; }
+.cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 22px; }
+.case-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+.case-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.case-pair figure { margin: 0; position: relative; border-radius: 10px; overflow: hidden; }
+.case-pair img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.case-pair figcaption {
+  position: absolute; top: 8px; left: 8px; background: var(--ink); color: #fff;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em; padding: 3px 8px; border-radius: 999px;
+}
+.case-card h3 { font-family: "Noto Serif KR", serif; font-weight: 500; font-size: 1rem; margin-bottom: 4px; }
+.case-card p { font-size: 0.85rem; color: var(--ink-soft); }
+
+/* 원장 2인 사진 — 전체 노출 + 반응형 축소 */
+.band-fit { max-width: 940px; margin: 0 auto; padding: 0 20px; }
+.band-fit img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); display: block; }
+
+/* 이벤트 카드 — 유튜브 썸네일 크기, 3개 한 줄 (모바일 포함) */
+.promo-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.promo-card { display: block; border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.2s ease; }
+.promo-card:hover { transform: translateY(-3px); }
+.promo-card img { width: 100%; display: block; }
+.promo-note { margin-top: 14px; font-size: 0.82rem; color: var(--ink-soft); text-align: center; }
+
 .ps-body, .hero-sub, .story-body { white-space: pre-line; }
 .ps-statement .ps-title { white-space: nowrap; font-size: clamp(0.95rem, 4.2vw, 1.55rem); }
 .ps-title { white-space: pre-line; font-size: clamp(0.95rem, 4vw, 1.7rem); }
+.silk-home {
+  background: var(--bg) url("./assets/bg-silk.jpg") top center / 100% auto repeat-y;
+}
 .ps-subtitle {
   font-family: "Noto Serif KR", serif; font-weight: 600;
   font-size: clamp(0.95rem, 4vw, 1.45rem); white-space: nowrap;
