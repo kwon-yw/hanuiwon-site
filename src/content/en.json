@@ -223,7 +223,7 @@
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
       "title": "Flat warts you thought were spots — removed cleanly, without scars",
       "subtitle": "A skin lesion caused by HPV. Early diagnosis and preventing recurrence are key.",
-      "image": "images/treatments/wart.jpg",
+      "image": "images/wart-photo.jpg",
       "facts": [
         {
           "no": "01",
@@ -472,7 +472,7 @@
           "Tailored laser treatment — Onda, Ulthera and more, matched to your skin"
         ],
         "type": "split",
-        "image": "images/cutouts/main2-t.png",
+        "image": "images/main2-photo.jpg",
         "link": "/#/wart",
         "linkLabel": "Flat Wart Treatment",
         "subtitle": "Why lifting at a Korean medicine clinic?"

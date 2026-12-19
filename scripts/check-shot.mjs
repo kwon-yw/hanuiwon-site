@@ -15,7 +15,7 @@ for (const [tag, path, vp, full] of shots) {
     } catch (e) {}
   })
   const page = await ctx.newPage()
-  await page.goto('http://localhost:8191' + path, { waitUntil: 'networkidle', timeout: 30000 }).catch(() => {})
+  await page.goto('https://kwon-yw.github.io/hanuiwon-site' + path, { waitUntil: 'networkidle', timeout: 30000 }).catch(() => {})
   await page.evaluate(() => document.fonts.ready).catch(() => {})
   await page.evaluate(async () => {
     await new Promise((r) => {

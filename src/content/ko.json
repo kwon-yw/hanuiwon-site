@@ -223,7 +223,7 @@
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
       "title": "잡티인 줄 알았던 편평사마귀, 흉터 없이 깔끔하게 지웁니다",
       "subtitle": "인유두종 바이러스(HPV)에 의한 피부 병변, 초기 진단과 재발 방지가 핵심입니다.",
-      "image": "images/treatments/wart.jpg",
+      "image": "images/wart-photo.jpg",
       "facts": [
         {
           "no": "01",
@@ -471,7 +471,7 @@
           "1:1 원장 전담 설계 — 부위별 피부 두께와 처짐에 맞춘 1:1 맞춤 에너지",
           "맞춤형 레이저 시술 — 온다·울테라이트 등 내 피부에 꼭 맞는 정밀 시술"
         ],
-        "image": "images/cutouts/main2-t.png",
+        "image": "images/main2-photo.jpg",
         "type": "split",
         "link": "/#/wart",
         "linkLabel": "편평사마귀 치료 안내",

@@ -223,7 +223,7 @@
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
       "title": "以为是斑点的扁平疣，无疤痕干净去除",
       "subtitle": "由人乳头瘤病毒（HPV）引起的皮肤病变，关键在于早期诊断与防止复发。",
-      "image": "images/treatments/wart.jpg",
+      "image": "images/wart-photo.jpg",
       "facts": [
         {
           "no": "01",
@@ -472,7 +472,7 @@
           "定制激光治疗 — 温达、超声刀等精准匹配"
         ],
         "type": "split",
-        "image": "images/cutouts/main2-t.png",
+        "image": "images/main2-photo.jpg",
         "link": "/#/wart",
         "linkLabel": "扁平疣治疗",
         "subtitle": "为什么在韩医馆做提升？"

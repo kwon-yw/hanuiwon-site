@@ -378,8 +378,8 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: 0.04em; line-height: 1.2;
 }
 .ps-body { color: var(--ink-soft); font-size: 0.95rem; line-height: 1.78; }
-.ps-photo { border-radius: 22px; overflow: hidden; box-shadow: 0 14px 38px rgba(30, 28, 26, 0.16); margin: 26px 0 24px; }
-.ps-photo img { width: 100%; display: block; }
+.ps-photo { border-radius: 22px; overflow: hidden; box-shadow: 0 14px 38px rgba(30, 28, 26, 0.16); margin: 26px 0 24px; aspect-ratio: 3 / 2; }
+.ps-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
 .ps-photo.big { border-radius: 24px; }
 .ps-items { list-style: none; display: grid; gap: 12px; margin: 22px 0 24px; }
 .ps-items li { background: rgba(255, 255, 255, 0.82); border: 1px solid var(--line); border-radius: 16px; padding: 15px 18px; }
