@@ -7,6 +7,9 @@ export default function Visit({ t }) {
       <div className="wrap visit-grid">
         <div className="visit-info">
           <h2>{t.visit.title}</h2>
+          <div className="visit-map">
+            <img src="images/map-visit.jpg" alt={t.visit.address} loading="lazy" />
+          </div>
           <h3 className="visit-sub">{t.visit.hoursTitle}</h3>
           <table className="hours">
             <tbody>
@@ -34,9 +37,6 @@ export default function Visit({ t }) {
             {t.nav.consult}
           </a>
         </div>
-      </div>
-      <div className="visit-map">
-        <img src="images/map-visit.jpg" alt={t.visit.address} loading="lazy" />
       </div>
     </section>
   )
