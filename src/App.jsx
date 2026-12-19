@@ -1,7 +1,6 @@
 import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { detectLang, initLang, writeLangCookie, CONTENT } from './i18n.js'
 import { useEffect, useState } from 'react'
-import shian from './data/shian.json'
 import videos from './data/videos.json'
 import events from './data/events.json'
 import popups from './data/popups.json'
@@ -13,10 +12,10 @@ import Visit from './components/Visit.jsx'
 import Footer from './components/Footer.jsx'
 import BottomBar from './components/BottomBar.jsx'
 import Popup from './components/Popup.jsx'
-import { ShianFlow, ShianPage } from './components/ShianFlow.jsx'
 import WartPage from './pages/WartPage.jsx'
 import RecoveryPage from './pages/RecoveryPage.jsx'
 import ClinicPage from './pages/ClinicPage.jsx'
+import LiftingPage from './pages/LiftingPage.jsx'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -74,7 +73,7 @@ export default function App() {
       <Header t={t} lang={lang} onLang={changeLang} />
       <Routes>
         <Route path="/" element={<Home t={t} lang={lang} />} />
-        <Route path="/lifting" element={<ShianPage t={t} images={shian.lifting} altPrefix="리프팅" />} />
+        <Route path="/lifting" element={<LiftingPage t={t} />} />
         <Route path="/wart" element={<WartPage t={t} />} />
         <Route path="/recovery" element={<RecoveryPage t={t} />} />
         <Route path="/clinic" element={<ClinicPage t={t} />} />

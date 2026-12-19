@@ -149,9 +149,9 @@
   "pages": {
     "lifting": {
       "kicker": "ITALY DEKA · ONDA LIFTING",
-      "title": "表皮へのダメージと痛みの負担は抑え、肌の内側の弾力と輪郭だけを精緻に満たします。",
+      "title": "表皮のダメージと痛みの負担は抑え、\n肌の奥のハリと輪郭を精緻に整えます。",
       "subtitle": "イタリア DEKA 社 2.45GHz 特殊マイクロ波 Coolwaves™ 技术",
-      "image": "images/treatments/onda.jpg",
+      "image": "images/treatments/onda-device.png",
       "whyTitle": "なぜロダム韓医院弘大店のオンダ(ONDA)なのか？",
       "whySubtitle": "従来の超音波・高周波と異なり、2.45GHz 特殊マイクロ波で深い皮膚層だけを選択的にリモデリングします。",
       "features": [
@@ -159,29 +159,29 @@
           "label": "01 · MICROWAVE ENERGY",
           "name": "2.45GHz 特殊マイクロ波",
           "desc": "エネルギーの約 80% が真皮層に直接届き、余分な脂肪を整え弾力を強化します。",
-          "image": "images/treatments/feat-microwave.jpg"
+          "image": "images/treatments/onda-micro.jpg"
         },
         {
           "label": "02 · CONTACT COOLING",
           "name": "サファイア接触冷却",
           "desc": "一体化した冷却システムが表皮温度を保ち、麻酔なしでも痛みと熱感を最小化します。",
-          "image": "images/treatments/feat-cooling.jpg"
+          "image": "images/treatments/onda-cool.jpg"
         },
         {
           "label": "03 · DUAL DEPTH HANDPIECE",
           "name": "3mm · 7mm オーダーデュアル設計",
           "desc": "部位ごとの皮膚の厚さに合わせ 3mm と 7mm ハンドピースを交差適用し、精緻なフェイスラインを仕上げます。",
-          "image": "images/treatments/feat-dual.jpg"
+          "image": "images/treatments/onda-dual.jpg"
         }
       ],
       "duoTitle": "部位の深さに合わせたデュアルハンドピース",
-      "exclusiveTitle": "ロダム弘大店だけの頬こけ防止 1:1 設計",
+      "exclusiveTitle": "ロダン弘大店だけの\nほほ陥没防止 1:1 設計",
       "exclusiveSubtitle": "施術前に顔の骨格と脂肪分布を診断し、部位ごとにエネルギーを精緻に配分します。",
       "exclusive": [
         {
           "no": "01",
           "name": "部位別脂肪の厚さ診断",
-          "desc": "ほほ・頬骨の下のくぼみ部位を写真でチェック"
+          "desc": "ほほ・頬骨の下のくぼみ部位を事前チェック"
         },
         {
           "no": "02",
@@ -203,22 +203,97 @@
       ],
       "cta": "オンダリフティング相談申し込み",
       "lifting3": {
-        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "label": "01 — SHALLOW HANDPIECE · 3mm TARGET",
         "name": "Shallow 3mm ハンドピース",
         "tagline": "真皮コラーゲンリモデリング · 小じわ・弾力を集中改善",
         "areas": "目もと · 額 · 法令紋周辺 · 首筋",
         "effect": "脂肪減少の負担なく真皮の密度・弾力を強化",
-        "image": "images/treatments/shallow3.jpg"
+        "image": "images/treatments/onda-model-s.jpg",
+        "desc": "エネルギーの浸透深さを3mmに精密に制御し、真皮層のコラーゲン繊維を刺激して再配置します。脂肪減少の負担が少なく、皮膚が薄い部分や小じわが気になる部分に適しています。",
+        "labels": [
+          {
+            "text": "目もと · 額",
+            "x": 31,
+            "y": 48,
+            "rev": 1
+          },
+          {
+            "text": "3mm",
+            "sub": "Dermal Layer",
+            "x": 51,
+            "y": 40
+          },
+          {
+            "text": "ほうれい線 · 首",
+            "x": 48,
+            "y": 57
+          }
+        ],
+        "rows": [
+          {
+            "k": "適用部位",
+            "v": "目もと · 額 · 法令紋周辺 · 首筋"
+          },
+          {
+            "k": "期待効果",
+            "v": "脂肪減少の負担なく真皮の密度・弾力を強化"
+          }
+        ]
       },
       "lifting4": {
-        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "label": "02 — DEEP HANDPIECE · 7mm TARGET",
         "name": "Deep 7mm ハンドピース",
         "tagline": "局所脂肪コンタリング · 二重あご・たるんだ輪郭を整える",
         "areas": "二重あご · 深層ほほえ · あご先 · えら横",
         "effect": "余分な脂肪を整え、シャープな V ラインを完成",
-        "image": "images/treatments/deep7.jpg"
+        "image": "images/treatments/onda-model-d.jpg",
+        "labels": [
+          {
+            "text": "7mm",
+            "sub": "Deep Layer",
+            "x": 44,
+            "y": 66,
+            "rev": 1
+          },
+          {
+            "text": "フェイスライン · 深層ほほ",
+            "x": 50,
+            "y": 53
+          },
+          {
+            "text": "二重あご · あご先",
+            "x": 43,
+            "y": 63
+          }
+        ],
+        "rows": [
+          {
+            "k": "適用部位",
+            "v": "二重あご · 深層ほほえ · あご先 · えら横"
+          },
+          {
+            "k": "期待効果",
+            "v": "余分な脂肪を整え、シャープな V ラインを完成"
+          }
+        ]
       },
-      "meshImage": "images/treatments/mesh.jpg"
+      "meshImage": "images/treatments/mesh.jpg",
+      "exclusiveKicker": "RODAM EXCLUSIVE SYSTEM",
+      "exclusiveLabels": [
+        {
+          "text": "3mm Target",
+          "sub": "（真皮ハリ）",
+          "x": 53,
+          "y": 47
+        },
+        {
+          "text": "7mm Target",
+          "sub": "（二重あご · 深層ほほ）",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "exclusiveImage": "images/treatments/onda-model-x.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",

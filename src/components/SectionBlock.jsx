@@ -308,6 +308,146 @@ export default function SectionBlock({ s, t, event }) {
           </div>
         </section>
       )
+    case 'lifting-open':
+      return (
+        <section className="ps ps-lift-open">
+          <div className="wrap-inner">
+            <Reveal>
+              <p className="ps-kicker">{s.kicker}</p>
+              <h2 className="ps-title lift-open-title">{s.title}</h2>
+              <p className="ps-body">{s.subtitle}</p>
+            </Reveal>
+            <Reveal className="lift-open-photo" delay={160}>
+              <img src={s.image} alt="ONDA" />
+            </Reveal>
+          </div>
+        </section>
+      )
+    case 'why-onda':
+      return (
+        <section className="ps ps-why">
+          <div className="wrap-inner">
+            <Reveal>
+              <h2 className="ps-title">{s.title}</h2>
+              <p className="ps-body why-sub">{s.subtitle}</p>
+            </Reveal>
+            <div className="why-grid">
+              {(s.cards || []).map((c, j) => (
+                <Reveal key={j} delay={j * 120} className="why-reveal">
+                  <div className="why-card">
+                    <div className="why-img">
+                      <img src={c.image} alt={c.name} loading="lazy" />
+                    </div>
+                    <p className="why-label">{c.label}</p>
+                    <h3>{c.name}</h3>
+                    <p className="why-desc">{c.desc}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )
+    case 'full-photo':
+      return (
+        <section className="ps ps-fullphoto">
+          <Reveal>
+            <img src={s.image} alt={s.alt || ''} loading="lazy" />
+          </Reveal>
+        </section>
+      )
+    case 'handpiece':
+      return (
+        <section className={"ps ps-handpiece" + (s.flip ? " hp-flip" : "")}>
+          <div className="wrap-inner">
+            <div className="hp-grid">
+              <Reveal className="hp-photo-wrap">
+                <div className="hp-photo">
+                  <img src={s.image} alt={s.name} loading="lazy" />
+                  {(s.labels || []).map((l, j) => (
+                    <span key={j} className={"hp-label" + (l.rev ? " rev" : "")} style={{ left: `${l.x}%`, top: `${l.y}%` }}>
+                      <i aria-hidden="true" />
+                      <span className="hp-lt">
+                        <b>{l.text}</b>
+                        {l.sub && <em className="hp-sub">{l.sub}</em>}
+                      </span>
+                    </span>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal className="hp-copy" delay={140}>
+                <p className="ps-kicker">{s.label}</p>
+                <h2 className="ps-title hp-name">{s.name}</h2>
+                <p className="ps-body hp-tag">{s.tagline}</p>
+                {s.desc && <p className="hp-desc">{s.desc}</p>}
+                <div className="hp-table">
+                  {(s.rows || []).map((r, j) => (
+                    <div className="hp-row" key={j}>
+                      <span>{r.k}</span>
+                      <b>{r.v}</b>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </section>
+      )
+    case 'exclusive':
+      return (
+        <section className="ps ps-exclusive">
+          <div className="wrap-inner">
+            <div className="hp-grid">
+              <Reveal className="hp-copy" delay={140}>
+                <p className="ps-kicker">{s.kicker}</p>
+                <h2 className="ps-title hp-name">{s.title}</h2>
+                <p className="ps-body hp-tag">{s.subtitle}</p>
+                <div className="ex-list">
+                  {(s.steps || []).map((st, j) => (
+                    <div className="ex-row" key={j}>
+                      <span className="ex-no">{st.no}</span>
+                      <div>
+                        <b>{st.name}</b>
+                        <p>{st.desc}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </Reveal>
+              <Reveal className="hp-photo-wrap" delay={200}>
+                <div className="hp-photo ex-photo">
+                  <img src={s.image} alt="" loading="lazy" />
+                  <svg className="ex-mesh" viewBox="0 0 100 118" preserveAspectRatio="none" aria-hidden="true">
+                    <g className="ex-frame" fill="none" stroke="#8a8580" strokeWidth="0.5">
+                      <path d="M14 8 L14 14 M14 8 L20 8" />
+                      <path d="M86 8 L86 14 M86 8 L80 8" />
+                      <path d="M14 102 L14 96 M14 102 L20 102" />
+                      <path d="M86 102 L86 96 M86 102 L80 102" />
+                    </g>
+                    <g fill="none" stroke="#f5f2ec" strokeWidth="0.4" opacity="0.85">
+                      <path d="M50 12 L34 22 L50 20 L62 24 L50 12 M34 22 L30 34 L42 30 L50 20 M50 20 L62 24 L68 34 L58 34 M42 30 L58 34 M30 34 L36 46 L46 38 L50 20 M58 34 L54 44 L46 38 M54 44 L64 50 L68 34 M36 46 L44 54 L46 38 M54 44 L52 56 L44 54 M64 50 L56 58 L52 56 M30 34 L26 48 L36 46 M68 34 L72 46 L64 50 M26 48 L34 60 L44 54 M72 46 L70 58 L56 58 M34 60 L44 66 L44 54 M56 58 L52 66 L44 66 M52 66 L62 66 L56 58 M34 60 L30 72 L44 66 M62 66 L66 76 L52 66 M44 66 L46 78 L52 66 M30 72 L40 84 L46 78 M66 76 L56 84 L46 78 M40 84 L52 88 L56 84 M46 78 L52 88 M30 72 L26 84 L40 84 M66 76 L72 86 L56 84 M26 48 L22 62 L30 72 M72 46 L76 60 L70 58 M22 62 L26 84 M76 60 L72 86 M26 84 L24 94 L40 84 M72 86 L74 94 L56 84 M40 84 L48 96 L52 88 M56 84 L48 96 M24 94 L48 96 M74 94 L48 96" />
+                    </g>
+                    <g fill="#ffffff" opacity="0.9">
+                      {[[50, 12], [34, 22], [50, 20], [62, 24], [30, 34], [42, 30], [58, 34], [68, 34], [46, 38], [36, 46], [54, 44], [64, 50], [44, 54], [52, 56], [56, 58], [26, 48], [72, 46], [34, 60], [70, 58], [44, 66], [52, 66], [62, 66], [30, 72], [66, 76], [46, 78], [40, 84], [56, 84], [52, 88], [22, 62], [76, 60], [24, 94], [74, 94], [48, 96]].map(([x, y], i) => (
+                        <circle key={i} cx={x} cy={y} r="0.55" />
+                      ))}
+                    </g>
+                  </svg>
+                  {(s.labels || []).map((l, j) => (
+                    <span key={j} className={"hp-label" + (l.rev ? " rev" : "")} style={{ left: `${l.x}%`, top: `${l.y}%` }}>
+                      <i aria-hidden="true" />
+                      <span className="hp-lt">
+                        <b>{l.text}</b>
+                        {l.sub && <em className="hp-sub">{l.sub}</em>}
+                      </span>
+                    </span>
+                  ))}
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        </section>
+      )
     case 'laser2':
       return (
         <section className="ps ps-laser2">

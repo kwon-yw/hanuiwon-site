@@ -1087,3 +1087,78 @@ a { color: inherit; text-decoration: none; }
 .gallery-reveal { display: flex; }
 .gallery-item { margin: 0; flex: 1; border-radius: 18px; overflow: hidden; box-shadow: 0 14px 36px rgba(30, 28, 26, 0.1); border: 4px solid #fff; }
 .gallery-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+
+/* ---------- LIFTING: 오프닝 (ONDA 장비) ---------- */
+.ps-lift-open .ps-title, .ps-lift-open .ps-body { text-align: center; }
+.lift-open-title { white-space: pre-line; }
+.lift-open-photo { display: flex; justify-content: center; margin-top: 34px; }
+.lift-open-photo img { max-width: min(360px, 70vw); height: auto; display: block; filter: drop-shadow(0 22px 40px rgba(30, 28, 26, 0.16)); }
+
+/* ---------- LIFTING: WHY ONDA 3카드 ---------- */
+.ps-why .ps-title { text-align: center; }
+.why-sub { text-align: center; max-width: 560px; margin: 12px auto 0; font-size: 0.88rem; color: var(--ink-soft); }
+.why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 940px; margin: 34px auto 0; }
+@media (max-width: 899px) { .why-grid { grid-template-columns: 1fr; max-width: 400px; } }
+.why-reveal { display: flex; }
+.why-card {
+  flex: 1; background: rgba(255, 255, 255, 0.92); border: 1px solid var(--line);
+  border-radius: 20px; overflow: hidden; box-shadow: 0 14px 36px rgba(30, 28, 26, 0.09);
+}
+.why-img { width: 100%; aspect-ratio: 16 / 9; background: #f1ede4; }
+.why-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.why-card { padding: 0 0 18px; }
+.why-card .why-label { font-size: 0.68rem; letter-spacing: 0.08em; font-weight: 600; color: #6b5b3e; padding: 14px 18px 0; }
+.why-card h3 { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1.06rem; margin: 6px 18px 8px; color: var(--ink); }
+.why-desc { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.65; margin: 0 18px; }
+
+/* ---------- LIFTING: 풀블리드 사진 ---------- */
+.ps-fullphoto { text-align: center; }
+.ps-fullphoto img {
+  width: 100%; max-width: 1080px; border-radius: 20px; display: block;
+  box-shadow: 0 18px 44px rgba(30, 28, 26, 0.12);
+}
+
+/* ---------- LIFTING: 핸드피스 (모델+라벨 | 텍스트) ---------- */
+.hp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 980px; margin: 0 auto; align-items: center; }
+.hp-flip .hp-photo-wrap { order: 2; }
+@media (max-width: 899px) {
+  .hp-grid { grid-template-columns: 1fr; max-width: 460px; gap: 20px; }
+  .hp-flip .hp-photo-wrap { order: 0; }
+}
+.hp-photo-wrap { display: flex; }
+.hp-photo { position: relative; flex: 1; border-radius: 22px; overflow: hidden; background: #f4f1ea; box-shadow: 0 16px 40px rgba(30, 28, 26, 0.1); }
+.hp-photo img { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; display: block; }
+.hp-label {
+  position: absolute; display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.72rem; font-weight: 600; color: #37332e; letter-spacing: 0.01em;
+  white-space: nowrap; transform: translateY(-50%);
+}
+.hp-label i { display: block; width: 24px; height: 1px; background: rgba(80, 76, 70, 0.6); position: relative; }
+.hp-label i::after {
+  content: ''; position: absolute; top: -2.5px; width: 6px; height: 6px; border-radius: 50%;
+  background: #45413b;
+}
+.hp-label:not(.rev) i::after { left: -3px; }
+.hp-label.rev { flex-direction: row-reverse; transform: translate(-100%, -50%); }
+.hp-label.rev i::after { right: -3px; }
+.hp-lt { display: inline-flex; flex-direction: column; }
+.hp-lt b { font-weight: 600; text-shadow: 0 0 5px rgba(255, 255, 255, 0.95), 0 0 9px rgba(255, 255, 255, 0.8); }
+.hp-sub { font-style: normal; font-size: 0.62rem; font-weight: 500; color: #6d675f; margin-top: 1px; text-shadow: 0 0 5px rgba(255, 255, 255, 0.95), 0 0 9px rgba(255, 255, 255, 0.8); }
+.hp-copy { max-width: 480px; }
+.hp-flip .hp-copy { margin-left: auto; }
+.hp-name { font-size: clamp(1.4rem, 2.6vw, 1.9rem); white-space: pre-line; }
+.hp-tag { font-size: 0.9rem; color: #6b5b3e; margin-top: 8px; }
+.hp-desc { font-size: 0.85rem; color: var(--ink-soft); line-height: 1.7; margin: 14px 0 0; }
+.hp-table { margin-top: 20px; border-top: 1px solid var(--line); }
+.hp-row { display: flex; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 0.84rem; }
+.hp-row span { flex: none; width: 68px; color: var(--ink-soft); font-weight: 600; }
+.hp-row b { font-weight: 500; color: var(--ink); line-height: 1.55; }
+
+/* ---------- LIFTING: 독점설계 (볼패임 방지) ---------- */
+.ex-photo { min-height: 100%; }
+.ex-mesh { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ex-list { margin-top: 22px; border-top: 1px solid var(--line); }
+.ex-row { display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.ex-no { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 0.82rem; color: var(--accent); flex: none; padding-top: 2px; }
+.ex-row b { display: block; font-size: 0.88rem; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+.ex-row p { font-size: 0.8rem; color: var(--ink-soft); margin: 0; line-height: 1.55; }

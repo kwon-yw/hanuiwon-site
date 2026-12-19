@@ -149,9 +149,9 @@
   "pages": {
     "lifting": {
       "kicker": "ITALY DEKA · ONDA LIFTING",
-      "title": "Less surface damage and pain — precisely filling only the elasticity and contour beneath.",
+      "title": "Less surface damage and pain,\nprecisely filling deep elasticity and contour.",
       "subtitle": "Italy's DEKA 2.45GHz special microwave Coolwaves™ technology",
-      "image": "images/treatments/onda.jpg",
+      "image": "images/treatments/onda-device.png",
       "whyTitle": "Why the ONDA at Rodam Hongdae?",
       "whySubtitle": "Unlike conventional ultrasound or RF, 2.45GHz microwaves selectively remodel only the deep skin layers.",
       "features": [
@@ -159,29 +159,29 @@
           "label": "01 · MICROWAVE ENERGY",
           "name": "2.45GHz special microwave",
           "desc": "About 80% of the energy reaches the dermis directly, tidying unnecessary fat and reinforcing elasticity.",
-          "image": "images/treatments/feat-microwave.jpg"
+          "image": "images/treatments/onda-micro.jpg"
         },
         {
           "label": "02 · CONTACT COOLING",
           "name": "Sapphire contact cooling",
           "desc": "An integrated cooling system keeps the epidermis cool — less pain and heat without anesthesia.",
-          "image": "images/treatments/feat-cooling.jpg"
+          "image": "images/treatments/onda-cool.jpg"
         },
         {
           "label": "03 · DUAL DEPTH HANDPIECE",
           "name": "3mm · 7mm dual-depth design",
           "desc": "3mm and 7mm handpieces applied in combination, matched to the skin thickness of each area.",
-          "image": "images/treatments/feat-dual.jpg"
+          "image": "images/treatments/onda-dual.jpg"
         }
       ],
       "duoTitle": "Dual handpieces matched to per-area depth",
-      "exclusiveTitle": "Rodam Hongdae's cheek-hollowing prevention, designed 1:1",
+      "exclusiveTitle": "Rodam Hongdae's exclusive\n1:1 hollowing-prevention design",
       "exclusiveSubtitle": "Before treatment we diagnose facial structure and fat distribution, then allocate energy precisely per area.",
       "exclusive": [
         {
           "no": "01",
           "name": "Per-area fat thickness check",
-          "desc": "Photo-based check of hollowing under cheeks and cheekbones"
+          "desc": "Pre-treatment check of hollowing under cheeks and cheekbones"
         },
         {
           "no": "02",
@@ -203,22 +203,97 @@
       ],
       "cta": "Book an Onda Lifting consultation",
       "lifting3": {
-        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "label": "01 — SHALLOW HANDPIECE · 3mm TARGET",
         "name": "Shallow 3mm handpiece",
         "tagline": "Dermal collagen remodeling · fine lines and elasticity",
         "areas": "Eyes · forehead · smile lines · neck",
         "effect": "Dermal density and elasticity without fat-loss concerns",
-        "image": "images/treatments/shallow3.jpg"
+        "image": "images/treatments/onda-model-s.jpg",
+        "desc": "Energy penetration depth is precisely controlled at 3mm to stimulate and rearrange collagen fibers in the dermis. With minimal fat-reduction concern, it suits thin skin or areas troubled by fine lines.",
+        "labels": [
+          {
+            "text": "Eyes · Forehead",
+            "x": 31,
+            "y": 48,
+            "rev": 1
+          },
+          {
+            "text": "3mm",
+            "sub": "Dermal Layer",
+            "x": 51,
+            "y": 40
+          },
+          {
+            "text": "Smile lines · Neckline",
+            "x": 48,
+            "y": 57
+          }
+        ],
+        "rows": [
+          {
+            "k": "Target Areas",
+            "v": "Eyes · forehead · smile lines · neck"
+          },
+          {
+            "k": "Expected Effect",
+            "v": "Dermal density and elasticity without fat-loss concerns"
+          }
+        ]
       },
       "lifting4": {
-        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "label": "02 — DEEP HANDPIECE · 7mm TARGET",
         "name": "Deep 7mm handpiece",
         "tagline": "Localized fat contouring · double chin and jawline",
         "areas": "Double chin · deep cheek · jaw · temples",
         "effect": "Tidies excess fat — a sleek V-line",
-        "image": "images/treatments/deep7.jpg"
+        "image": "images/treatments/onda-model-d.jpg",
+        "labels": [
+          {
+            "text": "7mm",
+            "sub": "Deep Layer",
+            "x": 44,
+            "y": 66,
+            "rev": 1
+          },
+          {
+            "text": "Jawline · Deep cheek",
+            "x": 50,
+            "y": 53
+          },
+          {
+            "text": "Double chin · Chin tip",
+            "x": 43,
+            "y": 63
+          }
+        ],
+        "rows": [
+          {
+            "k": "Target Areas",
+            "v": "Double chin · deep cheek · jaw · temples"
+          },
+          {
+            "k": "Expected Effect",
+            "v": "Tidies excess fat — a sleek V-line"
+          }
+        ]
       },
-      "meshImage": "images/treatments/mesh.jpg"
+      "meshImage": "images/treatments/mesh.jpg",
+      "exclusiveKicker": "RODAM EXCLUSIVE SYSTEM",
+      "exclusiveLabels": [
+        {
+          "text": "3mm Target",
+          "sub": "(Dermal elasticity)",
+          "x": 53,
+          "y": 47
+        },
+        {
+          "text": "7mm Target",
+          "sub": "(Double chin · Deep cheek)",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "exclusiveImage": "images/treatments/onda-model-x.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",

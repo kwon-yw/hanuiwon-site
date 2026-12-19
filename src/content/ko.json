@@ -149,9 +149,9 @@
   "pages": {
     "lifting": {
       "kicker": "ITALY DEKA · ONDA LIFTING",
-      "title": "표피 손상과 통증 부담은 낮추고, 피부 속 탄력과 윤곽만 정교하게 채웁니다.",
+      "title": "표피 손상과 통증 부담은 낮추고,\n피부 속 탄력과 윤곽만 정교하게 채웁니다.",
       "subtitle": "이탈리아 DEKA사 2.45GHz 특수 마이크로파 Coolwaves™ 기술",
-      "image": "images/treatments/onda.jpg",
+      "image": "images/treatments/onda-device.png",
       "whyTitle": "왜 로담한의원 홍대점의 온다(ONDA)일까요?",
       "whySubtitle": "기존 초음파·고주파와 달리 2.45GHz 특수 마이크로파로 깊은 피부층만 선택 리모델링합니다.",
       "features": [
@@ -159,34 +159,34 @@
           "label": "01 · MICROWAVE ENERGY",
           "name": "2.45GHz 특수 마이크로파",
           "desc": "에너지의 약 80%가 진피층에 직접 도달하여 불필요한 지방을 정돈하고 탄력을 강화합니다.",
-          "image": "images/treatments/feat-microwave.jpg"
+          "image": "images/treatments/onda-micro.jpg"
         },
         {
           "label": "02 · CONTACT COOLING",
           "name": "사파이어 컨택트 쿨링",
           "desc": "통합 냉각 시스템이 표피 온도를 차갑게 유지하여 마취 없이도 통증과 열감을 최소화합니다.",
-          "image": "images/treatments/feat-cooling.jpg"
+          "image": "images/treatments/onda-cool.jpg"
         },
         {
           "label": "03 · DUAL DEPTH HANDPIECE",
           "name": "3mm · 7mm 맞춤 듀얼 설계",
           "desc": "부위별 피부 두께에 맞춰 3mm와 7mm 핸드피스를 교차 적용해 정교한 얼굴선을 완성합니다.",
-          "image": "images/treatments/feat-dual.jpg"
+          "image": "images/treatments/onda-dual.jpg"
         }
       ],
       "duoTitle": "부위별 깊이에 맞춘 듀얼 핸드피스",
-      "exclusiveTitle": "로담 홍대점만의 볼 꺼짐 방지 1:1 설계",
-      "exclusiveSubtitle": "시술 전 얼굴 골격과 지방 분포를 진단해 부위별 에너지를 정밀 배분합니다.",
+      "exclusiveTitle": "로담 홍대점만의\n볼패임 방지 1:1 설계",
+      "exclusiveSubtitle": "시술 전 얼굴 굴곡과 지방 분포를 진단해 부위별 에너지를 정밀 배분합니다.",
       "exclusive": [
         {
           "no": "01",
           "name": "부위별 지방 두께 진단",
-          "desc": "볼·광대 아래 꺼짐 부위 사진 체크"
+          "desc": "옆볼 · 광대 아래 꺼짐 부위 사전 체크"
         },
         {
           "no": "02",
           "name": "3mm·7mm 맞춤 배분",
-          "desc": "탄력 부위는 3mm, 이중턱·심부볼만 7mm"
+          "desc": "탄력 부위는 3mm, 이중턱 · 심부볼만 7mm"
         },
         {
           "no": "03",
@@ -198,27 +198,102 @@
       "recommended": [
         "이중턱·심부볼과 피부 탄력이 동시에 고민인 분",
         "통증과 붓기, 다운타임이 부담스러운 분",
-        "볼 꺼짐 없이 자연스러운 윤곽 정리를 원하는 분",
+        "볼패임 없이 자연스러운 윤곽 정리를 원하는 분",
         "중요한 일정을 앞두고 즉각 타이트닝을 원하는 분"
       ],
       "cta": "온다리프팅 상담 신청",
       "lifting3": {
-        "label": "01 · SHALLOW HANDPIECE · 3mm TARGET",
+        "label": "01 — SHALLOW HANDPIECE · 3mm TARGET",
         "name": "Shallow 3mm 핸드피스",
         "tagline": "진피 콜라겐 리모델링 · 잔주름·탄력 집중 개선",
         "areas": "눈가 · 앞볼 · 팔자 주변 · 목선",
         "effect": "지방 감소 부담 없이 진피 치밀도·탄력 강화",
-        "image": "images/treatments/shallow3.jpg"
+        "image": "images/treatments/onda-model-s.jpg",
+        "desc": "에너지 침투 깊이를 3mm로 정밀 제어하여 진피층의 콜라겐 섬유를 자극하고 재배열합니다. 지방 감소 부담이 적어 피부가 얇거나 잔주름이 고민인 부위에 적합합니다.",
+        "labels": [
+          {
+            "text": "눈가 · 앞볼",
+            "x": 31,
+            "y": 48,
+            "rev": 1
+          },
+          {
+            "text": "3mm",
+            "sub": "Dermal Layer",
+            "x": 51,
+            "y": 40
+          },
+          {
+            "text": "팔자 주변 · 목선",
+            "x": 48,
+            "y": 57
+          }
+        ],
+        "rows": [
+          {
+            "k": "적용 부위",
+            "v": "눈가 · 앞볼 · 팔자 주변 · 목선"
+          },
+          {
+            "k": "기대 효과",
+            "v": "지방 감소 부담 없이 진피 치밀도·탄력 강화"
+          }
+        ]
       },
       "lifting4": {
-        "label": "02 · DEEP HANDPIECE · 7mm TARGET",
+        "label": "02 — DEEP HANDPIECE · 7mm TARGET",
         "name": "Deep 7mm 핸드피스",
         "tagline": "국소 지방 컨투어링 · 이중턱·무너진 턱선 정돈",
         "areas": "이중턱 · 심부볼 · 턱끝 · 머리옆",
         "effect": "불필요한 지방 정돈 · 날렵한 V라인 완성",
-        "image": "images/treatments/deep7.jpg"
+        "image": "images/treatments/onda-model-d.jpg",
+        "labels": [
+          {
+            "text": "7mm",
+            "sub": "Deep Layer",
+            "x": 44,
+            "y": 66,
+            "rev": 1
+          },
+          {
+            "text": "턱선 · 심부볼",
+            "x": 50,
+            "y": 53
+          },
+          {
+            "text": "이중턱 · 턱끝",
+            "x": 43,
+            "y": 63
+          }
+        ],
+        "rows": [
+          {
+            "k": "적용 부위",
+            "v": "이중턱 · 심부볼 · 턱끝 · 머리옆"
+          },
+          {
+            "k": "기대 효과",
+            "v": "불필요한 지방 정돈 · 날렵한 V라인 완성"
+          }
+        ]
       },
-      "meshImage": "images/treatments/mesh.jpg"
+      "meshImage": "images/treatments/mesh.jpg",
+      "exclusiveKicker": "RODAM EXCLUSIVE SYSTEM",
+      "exclusiveLabels": [
+        {
+          "text": "3mm Target",
+          "sub": "(진피 탄력)",
+          "x": 53,
+          "y": 47
+        },
+        {
+          "text": "7mm Target",
+          "sub": "(이중턱 · 심부볼)",
+          "x": 50,
+          "y": 60
+        }
+      ],
+      "exclusiveImage": "images/treatments/onda-model-x.jpg"
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
