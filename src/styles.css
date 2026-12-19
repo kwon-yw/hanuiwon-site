@@ -398,3 +398,5 @@ a { color: inherit; text-decoration: none; }
 .card5 h3 { font-family: "Noto Serif KR", serif; font-weight: 500; font-size: 1.05rem; margin-bottom: 6px; }
 .card5 p { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.6; }
 .silk-home .section, .silk-home .shian-flow { background: transparent; }
+.ps-body, .hero-sub, .story-body { white-space: pre-line; }
+.ps-statement .ps-title { white-space: nowrap; font-size: clamp(0.95rem, 4.2vw, 1.55rem); }
