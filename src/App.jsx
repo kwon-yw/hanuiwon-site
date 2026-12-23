@@ -12,6 +12,7 @@ import Visit from './components/Visit.jsx'
 import Footer from './components/Footer.jsx'
 import BottomBar from './components/BottomBar.jsx'
 import Popup from './components/Popup.jsx'
+import EventPopup from './components/EventPopup.jsx'
 import WartPage from './pages/WartPage.jsx'
 import RecoveryPage from './pages/RecoveryPage.jsx'
 import ClinicPage from './pages/ClinicPage.jsx'
@@ -86,6 +87,7 @@ export default function App() {
       <Footer t={t} />
       <BottomBar t={t} />
       <Popup popups={popups.popups} />
+      <EventPopup event={events[lang] || events.ko} />
     </>
   )
 }

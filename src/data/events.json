@@ -4,6 +4,7 @@
     "title": "진행 중인 이벤트",
     "note": "가격은 VAT 포함. 자세한 내용은 카톡 상담으로 안내드립니다.",
     "moreLabel": "카톡으로 문의하기",
+    "popupDone": "확인",
     "cards": [
       {
         "badge": "FLAT WART · 얼굴전체",
@@ -36,6 +37,7 @@
     "title": "Ongoing Events",
     "note": "Prices include VAT. Please contact us via KakaoTalk for details.",
     "moreLabel": "Ask via KakaoTalk",
+    "popupDone": "Done",
     "cards": [
       {
         "badge": "FLAT WART · FULL FACE",
@@ -68,6 +70,7 @@
     "title": "进行中的活动",
     "note": "价格含 VAT。详情请通过 Kakao 咨询。",
     "moreLabel": "通过 Kakao 咨询",
+    "popupDone": "确定",
     "cards": [
       {
         "badge": "扁平疣 · 全脸",
@@ -100,6 +103,7 @@
     "title": "開催中のイベント",
     "note": "価格はVAT込みです。詳細はKakaoトークにてご案内します。",
     "moreLabel": "Kakaoで問い合わせる",
+    "popupDone": "確認",
     "cards": [
       {
         "badge": "扁平疣 · 顔全体",
