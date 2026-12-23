@@ -1223,3 +1223,6 @@ a { color: inherit; text-decoration: none; }
 /* ---------- 푸터: 문구 크기 줄임 · 사업자 정보 단어 앞 줄바꿈 ---------- */
 .disclaimer { font-size: 0.72rem; }
 .footer-business { word-break: keep-all; }
+
+/* ---------- 편평사마귀: 볼 클로즈업 카드 (높은 세로 비율) ---------- */
+.ps-photo.tall { aspect-ratio: 206 / 376; }
