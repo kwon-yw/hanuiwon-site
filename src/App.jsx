@@ -1,5 +1,5 @@
 import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
-import { detectLang, initLang, writeLangCookie, CONTENT } from './i18n.js'
+import { initLang, writeLangCookie, CONTENT } from './i18n.js'
 import { useEffect, useState } from 'react'
 import videos from './data/videos.json'
 import events from './data/events.json'
@@ -16,6 +16,8 @@ import WartPage from './pages/WartPage.jsx'
 import RecoveryPage from './pages/RecoveryPage.jsx'
 import ClinicPage from './pages/ClinicPage.jsx'
 import LiftingPage from './pages/LiftingPage.jsx'
+import PrivacyPage from './pages/PrivacyPage.jsx'
+import FeesPage from './pages/FeesPage.jsx'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -77,6 +79,8 @@ export default function App() {
         <Route path="/wart" element={<WartPage t={t} />} />
         <Route path="/recovery" element={<RecoveryPage t={t} />} />
         <Route path="/clinic" element={<ClinicPage t={t} />} />
+        <Route path="/privacy" element={<PrivacyPage t={t} />} />
+        <Route path="/fees" element={<FeesPage />} />
         <Route path="*" element={<Home t={t} lang={lang} />} />
       </Routes>
       <Footer t={t} />
