@@ -53,7 +53,7 @@
       },
       "image": "images/event/event1.jpg",
       "start": "",
-      "end": ""
+      "end": "9999-12-31"
     },
     {
       "badge": {
@@ -83,7 +83,7 @@
       },
       "image": "images/event/event2.jpg",
       "start": "",
-      "end": ""
+      "end": "9999-12-31"
     },
     {
       "badge": {
@@ -118,7 +118,7 @@
       },
       "image": "images/event/event3.jpg",
       "start": "",
-      "end": ""
+      "end": "9999-12-31"
     }
   ]
 }
