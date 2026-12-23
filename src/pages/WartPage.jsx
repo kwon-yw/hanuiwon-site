@@ -28,7 +28,7 @@ export default function WartPage({ t }) {
         <div className="ps-grid">
           <Reveal className="ps-photo-wrap">
             <div className="ps-photo big">
-              <img src="images/cutouts/wart1-t.png" alt="" />
+              <img src="images/treatments/wart-cheek.jpg" alt="편평사마귀가 보이는 볼 부위 확대" />
             </div>
           </Reveal>
           <div className="ps-copy">
