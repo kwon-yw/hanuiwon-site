@@ -7,7 +7,7 @@ export default function EventPopup({ event }) {
   const touchX = useRef(null)
 
   useEffect(() => {
-    if (!event || !event.cards) return undefined
+    if (!event || !event.cards.length) return undefined
     let timer
     try {
       const hiddenUntil = Number(localStorage.getItem('event-popup-hidden') || 0)

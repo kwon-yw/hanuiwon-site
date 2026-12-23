@@ -23,3 +23,10 @@ export function scrollToSelector(selector) {
   const el = document.querySelector(selector)
   if (el) el.scrollIntoView({ behavior: 'smooth' })
 }
+
+/** 언어별 값: 문자열이면 그대로, {ko,en,zh,ja} 객체면 해당 언어(없으면 ko) */
+export function pickLang(v, lang) {
+  if (v == null) return ''
+  if (typeof v === 'string') return v
+  return v[lang] ?? v.ko ?? ''
+}

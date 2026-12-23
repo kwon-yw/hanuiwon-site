@@ -503,7 +503,7 @@ export default function SectionBlock({ s, t, event }) {
       )
     case 'event': {
       const ev = event || s
-      if (!ev.cards) return null
+      if (!ev.cards || ev.cards.length === 0) return null
       return (
         <section className="ps ps-event">
           <div className="wrap-inner">

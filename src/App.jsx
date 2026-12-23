@@ -1,5 +1,6 @@
 import { Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { initLang, writeLangCookie, CONTENT } from './i18n.js'
+import { statusOf, pickLang } from './utils.js'
 import { useEffect, useState } from 'react'
 import videos from './data/videos.json'
 import events from './data/events.json'
@@ -28,13 +29,36 @@ function ScrollToTop() {
   return null
 }
 
-function Home({ t, lang }) {
+/** 이벤트 데이터(events.json)를 언어별 문자열로 풀고, 기간(start~end) 지난 카드는 제외.
+    섹션과 팝업이 반드시 같은 목록을 쓰도록 여기서 한 번만 계산한다. */
+function visibleEvent(lang) {
+  const cards = (events.cards || []).filter((c) => statusOf(c, new Date()) === 'active')
+  const L = (v) => pickLang(v, lang)
+  const card = (c) => ({
+    ...c,
+    badge: L(c.badge),
+    title: L(c.title),
+    sub: L(c.sub),
+    price: L(c.price),
+    unit: L(c.unit),
+  })
+  return {
+    kicker: L(events.kicker),
+    title: L(events.title),
+    note: L(events.note),
+    moreLabel: L(events.moreLabel),
+    popupDone: L(events.popupDone),
+    cards: cards.map(card),
+  }
+}
+
+function Home({ t, event }) {
   return (
     <main className="silk-home">
       {(t.main?.sections || []).map((s, i) => (
-        <SectionBlock key={i} s={s} t={t} event={events[lang] || events.ko} />
+        <SectionBlock key={i} s={s} t={t} event={event} />
       ))}
-      <YouTube t={t} lang={lang} videos={videos.videos} />
+      <YouTube t={t} lang={t.lang} videos={videos.videos} />
       <Visit t={t} />
     </main>
   )
@@ -75,7 +99,7 @@ export default function App() {
       <ScrollToTop />
       <Header t={t} lang={lang} onLang={changeLang} />
       <Routes>
-        <Route path="/" element={<Home t={t} lang={lang} />} />
+        <Route path="/" element={<Home t={t} event={visibleEvent(lang)} />} />
         <Route path="/lifting" element={<LiftingPage t={t} />} />
         <Route path="/wart" element={<WartPage t={t} />} />
         <Route path="/recovery" element={<RecoveryPage t={t} />} />
@@ -87,7 +111,7 @@ export default function App() {
       <Footer t={t} />
       <BottomBar t={t} />
       <Popup popups={popups.popups} />
-      <EventPopup event={events[lang] || events.ko} />
+      <EventPopup event={visibleEvent(lang)} />
     </>
   )
 }
