@@ -1226,3 +1226,19 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- 편평사마귀: 볼 클로즈업 카드 ---------- */
 .ps-photo.tall { aspect-ratio: 206 / 165; }
+
+/* ---------- Spacing 시스템: 콘텐츠 ↔ 버튼(CTA) ----------
+   모든 CTA 블록(page-cta · visit-cta · ev-more · blog-more · ps-link)에
+   공용 토큰으로 일관된 여백을 적용 — 개별 요소별 임시 margin 금지. */
+:root {
+  --sp-sm: 12px;  /* 소: 텍스트→버튼, 버튼↔버튼 */
+  --sp-md: 20px;  /* 중: 콘텐츠→인라인 CTA */
+  --cta-gap: clamp(32px, 4.5vw, 48px); /* 대: 콘텐츠→독립 CTA 블록 (반응형) */
+}
+.page-cta { margin-top: var(--cta-gap); }
+.ev-more { margin-top: var(--cta-gap); }
+.blog-more { margin-top: var(--sp-md); }
+.visit-cta { margin-top: var(--sp-md); }
+.visit-cta p { margin-bottom: var(--sp-sm); }
+.ps-link { margin-top: var(--sp-md); }
+.btn + .btn { margin-left: var(--sp-sm); }
