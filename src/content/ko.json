@@ -296,7 +296,22 @@
           "y": 60
         }
       ],
-      "exclusiveImage": "images/treatments/onda-model-x.jpg"
+      "exclusiveImage": "images/treatments/onda-model-x.jpg",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "온다 리프팅·정안침\n시술 전후 비교",
+        "caption": "처진 턱선과 이중턱 개선으로 탄탄하고 매끄러운 페이스라인",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/lift-case-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/lift-case-after.jpg"
+          }
+        ]
+      }
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -385,6 +400,21 @@
           {
             "label": "AFTER",
             "src": "images/treatments/wart-after.jpg"
+          }
+        ]
+      },
+      "compare2": {
+        "badge": "BEFORE & AFTER · CASE 02",
+        "title": "쥐젖\n시술 전후 비교",
+        "caption": "쥐젖 집중 제거로 매끄럽고 깨끗해진 피부",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-tag-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-tag-after.jpg"
           }
         ]
       }
@@ -649,7 +679,12 @@
         "linkLabel": "클리닉 둘러보기"
       },
       {
-        "type": "event"
+        "type": "duo",
+        "title": "25년 동안 인연을 쌓아온\n두 명의 원장이,",
+        "strong": "함께 고민하고\n정밀하게 시술합니다.",
+        "caption": "피부 상태에 맞춘 다각도 복합 설계로\n홍조와 모공을 동시에 해결합니다.",
+        "image": "images/main-duo.jpg",
+        "alt": "로담한의원 홍대신촌점 두 원장"
       }
     ]
   },

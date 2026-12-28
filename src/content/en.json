@@ -296,7 +296,22 @@
           "y": 60
         }
       ],
-      "exclusiveImage": "images/treatments/onda-model-x.jpg"
+      "exclusiveImage": "images/treatments/onda-model-x.jpg",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "ONDA Lifting · Jeongan Needle\nBefore & After",
+        "caption": "A firm, smooth facial line with improved sagging jawline and double chin",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/lift-case-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/lift-case-after.jpg"
+          }
+        ]
+      }
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -385,6 +400,21 @@
           {
             "label": "AFTER",
             "src": "images/treatments/wart-after.jpg"
+          }
+        ]
+      },
+      "compare2": {
+        "badge": "BEFORE & AFTER · CASE 02",
+        "title": "Skin Tags\nBefore & After",
+        "caption": "Smooth, clean skin after intensive skin-tag removal",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-tag-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-tag-after.jpg"
           }
         ]
       }
@@ -649,7 +679,12 @@
         "linkLabel": "Explore the Clinic"
       },
       {
-        "type": "event"
+        "type": "duo",
+        "title": "Two directors who have\nbuilt 25 years of trust,",
+        "strong": "listen to your concerns together\nand treat with precision.",
+        "caption": "Multifaceted complex design tailored to your skin\nresolves redness and enlarged pores at once.",
+        "image": "images/main-duo.jpg",
+        "alt": "The two directors of Rodam Hongdae"
       }
     ]
   },

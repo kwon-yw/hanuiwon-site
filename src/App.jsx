@@ -4,6 +4,7 @@ import { statusOf, pickLang } from './utils.js'
 import { useEffect, useState } from 'react'
 import videos from './data/videos.json'
 import events from './data/events.json'
+import eventsLifting from './data/events-lifting.json'
 import popups from './data/popups.json'
 import Header from './components/Header.jsx'
 import SectionBlock from './components/SectionBlock.jsx'
@@ -29,10 +30,10 @@ function ScrollToTop() {
   return null
 }
 
-/** 이벤트 데이터(events.json)를 언어별 문자열로 풀고, 기간(start~end) 지난 카드는 제외.
+/** 이벤트 데이터(events.json 계열)를 언어별 문자열로 풀고, 기간(start~end) 지난 카드는 제외.
     섹션과 팝업이 반드시 같은 목록을 쓰도록 여기서 한 번만 계산한다. */
-function visibleEvent(lang) {
-  const cards = (events.cards || []).filter((c) => statusOf(c, new Date()) === 'active')
+function visibleEvent(lang, source) {
+  const cards = (source.cards || []).filter((c) => statusOf(c, new Date()) === 'active')
   const L = (v) => pickLang(v, lang)
   const card = (c) => ({
     ...c,
@@ -41,22 +42,23 @@ function visibleEvent(lang) {
     sub: L(c.sub),
     price: L(c.price),
     unit: L(c.unit),
+    wasPrice: c.wasPrice !== undefined ? L(c.wasPrice) : undefined,
   })
   return {
-    kicker: L(events.kicker),
-    title: L(events.title),
-    note: L(events.note),
-    moreLabel: L(events.moreLabel),
-    popupDone: L(events.popupDone),
+    kicker: L(source.kicker),
+    title: L(source.title),
+    note: L(source.note),
+    moreLabel: L(source.moreLabel),
+    popupDone: L(source.popupDone),
     cards: cards.map(card),
   }
 }
 
-function Home({ t, event }) {
+function Home({ t }) {
   return (
     <main className="silk-home">
       {(t.main?.sections || []).map((s, i) => (
-        <SectionBlock key={i} s={s} t={t} event={event} />
+        <SectionBlock key={i} s={s} t={t} />
       ))}
       <YouTube t={t} lang={t.lang} videos={videos.videos} />
       <Visit t={t} />
@@ -99,9 +101,9 @@ export default function App() {
       <ScrollToTop />
       <Header t={t} lang={lang} onLang={changeLang} />
       <Routes>
-        <Route path="/" element={<Home t={t} event={visibleEvent(lang)} />} />
-        <Route path="/lifting" element={<LiftingPage t={t} />} />
-        <Route path="/wart" element={<WartPage t={t} />} />
+        <Route path="/" element={<Home t={t} />} />
+        <Route path="/lifting" element={<LiftingPage t={t} event={visibleEvent(lang, eventsLifting)} />} />
+        <Route path="/wart" element={<WartPage t={t} event={visibleEvent(lang, events)} />} />
         <Route path="/recovery" element={<RecoveryPage t={t} />} />
         <Route path="/clinic" element={<ClinicPage t={t} />} />
         <Route path="/privacy" element={<PrivacyPage t={t} />} />
@@ -111,7 +113,7 @@ export default function App() {
       <Footer t={t} />
       <BottomBar t={t} />
       <Popup popups={popups.popups} />
-      <EventPopup event={visibleEvent(lang)} />
+      <EventPopup event={visibleEvent(lang, events)} />
     </>
   )
 }

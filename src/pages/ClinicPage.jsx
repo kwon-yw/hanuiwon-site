@@ -1,6 +1,7 @@
 import SectionBlock from '../components/SectionBlock.jsx'
+import Visit from '../components/Visit.jsx'
 
-/** CLINIC 페이지 — 시안을 HTML 섹션으로 재구성 (소개 히어로 · 의료진 · 둘러보기) */
+/** CLINIC 페이지 — 시안을 HTML 섹션으로 재구성 (소개 히어로 · 의료진 · 둘러보기 · 오시는 길) */
 export default function ClinicPage({ t }) {
   const c = t.pages.clinic
   const hero = {
@@ -35,6 +36,7 @@ export default function ClinicPage({ t }) {
           {c.cta}
         </a>
       </div>
+      <Visit t={t} />
     </main>
   )
 }

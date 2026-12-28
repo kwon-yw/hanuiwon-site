@@ -296,7 +296,22 @@
           "y": 60
         }
       ],
-      "exclusiveImage": "images/treatments/onda-model-x.jpg"
+      "exclusiveImage": "images/treatments/onda-model-x.jpg",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "ONDAリフティング・正眼鍼\n施術前後の比較",
+        "caption": "垂れた顎ラインと二重顎を改善し、引き締まったなめらかなフェイスラインに",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/lift-case-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/lift-case-after.jpg"
+          }
+        ]
+      }
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -385,6 +400,21 @@
           {
             "label": "AFTER",
             "src": "images/treatments/wart-after.jpg"
+          }
+        ]
+      },
+      "compare2": {
+        "badge": "BEFORE & AFTER · CASE 02",
+        "title": "皮贅（スキンタグ）\n施術前後の比較",
+        "caption": "集中除去で滑らかで清潔な肌に",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-tag-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-tag-after.jpg"
           }
         ]
       }
@@ -649,7 +679,12 @@
         "linkLabel": "クリニック内覧"
       },
       {
-        "type": "event"
+        "type": "duo",
+        "title": "25年かけて信頼を積み上げてきた\n2人の院長が、",
+        "strong": "共に悩みを伺い\n精密に施術します。",
+        "caption": "肌の状態に合わせた多角的な複合設計で\n赤らみと毛穴を同時に解決します。",
+        "image": "images/main-duo.jpg",
+        "alt": "ロダン韓方医院弘大新村駅 2人の院長"
       }
     ]
   },

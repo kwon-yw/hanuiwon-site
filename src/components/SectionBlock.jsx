@@ -1,5 +1,6 @@
 import Reveal from './Reveal.jsx'
 import { Link } from 'react-router-dom'
+import EventSection from './EventSection.jsx'
 
 /** 메인 시리즈 — 반응형 최적 배치 (모바일 세로 스택 / 태블릿 2단 / PC 여유 2~3단) */
 export default function SectionBlock({ s, t, event }) {
@@ -501,44 +502,31 @@ export default function SectionBlock({ s, t, event }) {
           </div>
         </section>
       )
-    case 'event': {
-      const ev = event || s
-      if (!ev.cards || ev.cards.length === 0) return null
+    case 'event':
+      return <EventSection event={event || s} t={t} />
+    case 'duo':
       return (
-        <section className="ps ps-event">
-          <div className="wrap-inner">
-            <Reveal>
-              <p className="ps-kicker">{ev.kicker}</p>
-              <h2 className="ps-title">{ev.title}</h2>
-            </Reveal>
-            <div className="ev-grid">
-              {ev.cards.map((c, j) => (
-                <Reveal key={j} delay={j * 110} className="ev-reveal">
-                  <div className="ev-card">
-                    <div className="ev-photo">
-                      <img src={c.image} alt={c.title} loading="lazy" />
-                    </div>
-                    <p className="ev-badge">{c.badge}</p>
-                    <h3 className="ev-title">{c.title}</h3>
-                    <p className="ev-sub">{c.sub}</p>
-                    <p className="ev-price">
-                      {c.price}
-                      <span>{c.unit}</span>
-                    </p>
-                  </div>
-                </Reveal>
-              ))}
+        <section className="ps ps-duo">
+          <div className="duo-grid">
+            <div className="ps-copy duo-copy">
+              <Reveal>
+                <h2 className="ps-title duo-title">
+                  {s.title}
+                  <strong className="duo-strong">{s.strong}</strong>
+                </h2>
+              </Reveal>
             </div>
-            <p className="ev-note">{ev.note}</p>
-            <Reveal>
-              <a className="btn btn-dark ev-more" href={t.links.consult} target="_blank" rel="noopener">
-                {ev.moreLabel}
-              </a>
-            </Reveal>
+            <div className="duo-photo-wrap">
+              <p className="duo-caption">{s.caption}</p>
+              <Reveal delay={140}>
+                <div className="duo-photo">
+                  <img src={s.image} alt={s.alt || ''} loading="lazy" />
+                </div>
+              </Reveal>
+            </div>
           </div>
         </section>
       )
-    }
     default:
       return null
   }

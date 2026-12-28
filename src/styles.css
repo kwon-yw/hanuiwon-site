@@ -885,12 +885,48 @@ a { color: inherit; text-decoration: none; }
 }
 .ev-title { font-family: "Noto Serif KR", serif; font-weight: 600; font-size: 1.12rem; color: var(--ink); margin: 0 0 6px; line-height: 1.4; }
 .ev-sub { font-size: 0.85rem; color: var(--ink-soft); margin: 0 0 12px; }
+.ev-was { font-size: 0.92rem; color: var(--ink-soft); margin: 0 0 6px; }
+.ev-was del { text-decoration-thickness: 1px; }
 .ev-price { margin: auto 0 0; font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 2.05rem; color: var(--ink); line-height: 1; }
 .ev-price span { font-family: "Noto Sans KR", sans-serif; font-size: 0.95rem; font-weight: 500; margin-left: 3px; }
 .ev-note { text-align: center; font-size: 0.8rem; color: var(--ink-soft); margin: 10px 0 0; }
 .ev-more { display: block; max-width: 280px; margin: clamp(26px, 4vw, 38px) auto 0; }
 .btn-dark { background: #33291d; color: #fff; border-radius: 999px; padding: 13px 26px; font-size: 0.9rem; font-weight: 600; }
 .btn-dark:hover { background: #4a3c2b; }
+
+/* ---------- 메인: 원장 2인 메시지 (시안 메인6) ----------
+   좌측 2단계 문구(일반 + 강조) · 우측 원장 2인 사진 + 우상단 캡션 */
+.ps-duo { padding-block: clamp(64px, 11vw, 128px); }
+.duo-grid {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: clamp(28px, 4.5vw, 64px); align-items: center;
+  padding-inline: max(20px, 4vw);
+}
+.duo-title {
+  white-space: pre-line; line-height: 1.42;
+  font-size: clamp(1.45rem, 1.1vw + 0.85rem, 2rem);
+  color: var(--ink);
+}
+.duo-strong {
+  display: block; margin-top: 0.4em;
+  font-size: 1.22em; line-height: 1.4;
+  color: var(--primary);
+}
+.duo-photo { border-radius: 22px; overflow: hidden; box-shadow: 0 16px 42px rgba(30, 28, 26, 0.13); }
+.duo-photo img { width: 100%; aspect-ratio: 1610 / 1512; object-fit: cover; display: block; }
+.duo-photo-wrap { position: relative; }
+.duo-caption {
+  position: absolute; top: 4.5%; right: 5%; z-index: 1;
+  max-width: 62%;
+  white-space: pre-line; text-align: left;
+  font-size: clamp(0.78rem, 0.35vw + 0.6rem, 0.92rem); line-height: 1.55;
+  color: var(--ink-soft);
+}
+@media (max-width: 760px) {
+  .duo-grid { grid-template-columns: 1fr; gap: 22px; }
+  .duo-caption { position: static; max-width: 88%; margin: -6px 0 14px auto; }
+}
 
 /* ---------- 오시는길: 무료 지도 에셋 (OSM 타일 렌더) ---------- */
 .visit-map {
@@ -1285,7 +1321,9 @@ a { color: inherit; text-decoration: none; }
 .ep-badge { margin-top: 14px; font-size: 0.68rem; letter-spacing: 0.16em; color: var(--ink-soft); font-weight: 600; }
 .ep-name { font-family: "Noto Serif KR", serif; font-size: 1.18rem; margin-top: 5px; }
 .ep-sub { font-size: 0.85rem; color: var(--ink-soft); margin-top: 3px; }
-.ep-price { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 2rem; line-height: 1.1; margin-top: 8px; }
+.ep-was { font-size: 0.85rem; color: var(--ink-soft); margin-top: 5px; }
+.ep-was del { text-decoration-thickness: 1px; }
+.ep-price { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 2rem; line-height: 1.1; margin-top: 4px; }
 .ep-price span { font-family: "Noto Sans KR", sans-serif; font-size: 0.9rem; font-weight: 500; margin-left: 3px; }
 .ep-foot {
   display: flex; align-items: center; justify-content: space-between; gap: 12px;

@@ -1,8 +1,9 @@
 import SectionBlock from '../components/SectionBlock.jsx'
+import EventSection from '../components/EventSection.jsx'
 import Reveal from '../components/Reveal.jsx'
 
 /** 편평사마귀 페이지 — 시안 1~4를 HTML 섹션으로 재구성 (리드 · CLEAR REMOVAL · CLEAR DEFENSE · BEFORE & AFTER) */
-export default function WartPage({ t }) {
+export default function WartPage({ t, event }) {
   const w = t.pages.wart
   const laser = {
     type: 'laser2',
@@ -22,6 +23,7 @@ export default function WartPage({ t }) {
     cards: w.care,
   }
   const compare = { type: 'compare', ...w.compare }
+  const compare2 = { type: 'compare', ...w.compare2 }
   return (
     <main className="page">
       <section className="ps ps-split">
@@ -52,6 +54,8 @@ export default function WartPage({ t }) {
       <SectionBlock s={laser} t={t} />
       <SectionBlock s={care} t={t} />
       <SectionBlock s={compare} t={t} />
+      <SectionBlock s={compare2} t={t} />
+      <EventSection event={event} t={t} />
       <div className="page-cta" style={{ paddingBottom: 28 }}>
         <a className="btn btn-primary" href={t.links.consult} target="_blank" rel="noopener">
           {w.cta}

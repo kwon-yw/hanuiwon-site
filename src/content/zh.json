@@ -296,7 +296,22 @@
           "y": 60
         }
       ],
-      "exclusiveImage": "images/treatments/onda-model-x.jpg"
+      "exclusiveImage": "images/treatments/onda-model-x.jpg",
+      "compare": {
+        "badge": "BEFORE & AFTER · CASE 01",
+        "title": "ONDA提升·正眼针\n治疗前后对比",
+        "caption": "改善下垂下颌线与双下巴，重塑紧致柔滑的面部轮廓",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/lift-case-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/lift-case-after.jpg"
+          }
+        ]
+      }
     },
     "wart": {
       "kicker": "RODAM HONGDAE · VERRUCA PLANA",
@@ -385,6 +400,21 @@
           {
             "label": "AFTER",
             "src": "images/treatments/wart-after.jpg"
+          }
+        ]
+      },
+      "compare2": {
+        "badge": "BEFORE & AFTER · CASE 02",
+        "title": "皮赘\n治疗前后对比",
+        "caption": "集中去除皮赘，肌肤恢复光滑洁净",
+        "photos": [
+          {
+            "label": "BEFORE",
+            "src": "images/treatments/wart-tag-before.jpg"
+          },
+          {
+            "label": "AFTER",
+            "src": "images/treatments/wart-tag-after.jpg"
           }
         ]
       }
@@ -649,7 +679,12 @@
         "linkLabel": "了解医院"
       },
       {
-        "type": "event"
+        "type": "duo",
+        "title": "携手走过25年的\n两位院长，",
+        "strong": "共同聆听您的顾虑\n精准施术。",
+        "caption": "根据皮肤状态定制多角度复合方案\n同时改善泛红与毛孔。",
+        "image": "images/main-duo.jpg",
+        "alt": "罗潭韩医弘大新村站两位院长"
       }
     ]
   },

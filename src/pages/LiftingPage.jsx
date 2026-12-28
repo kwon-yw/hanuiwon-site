@@ -1,7 +1,8 @@
 import SectionBlock from '../components/SectionBlock.jsx'
+import EventSection from '../components/EventSection.jsx'
 
 /** LIFTING 페이지 — 시안 1~6을 HTML 섹션으로 재구성 (오프닝 · WHY ONDA · 풀블리드 · Shallow/Deep · 독점설계 · 추천) */
-export default function LiftingPage({ t }) {
+export default function LiftingPage({ t, event }) {
   const l = t.pages.lifting
   const open = {
     type: 'lifting-open',
@@ -57,12 +58,14 @@ export default function LiftingPage({ t }) {
     title: l.recommendedTitle,
     cards: l.recommended,
   }
-  const blocks = [open, why, photo, shallow, deep, exclusive, recommend]
+  const compare = { type: 'compare', ...l.compare }
+  const blocks = [open, why, photo, shallow, deep, exclusive, recommend, compare]
   return (
     <main className="page">
       {blocks.map((s, i) => (
         <SectionBlock key={i} s={s} t={t} />
       ))}
+      <EventSection event={event} t={t} />
       <div className="page-cta" style={{ paddingBottom: 28 }}>
         <a className="btn btn-primary" href={t.links.consult} target="_blank" rel="noopener">
           {l.cta}
