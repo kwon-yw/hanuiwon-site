@@ -1,0 +1,121 @@
+{
+  "kicker": "RODAM HONGDAE · EVENT",
+  "title": {
+    "ko": "진행 중인 이벤트",
+    "en": "Ongoing Events",
+    "zh": "进行中的活动",
+    "ja": "開催中のイベント"
+  },
+  "note": {
+    "ko": "가격은 VAT 별도. 자세한 내용은 카톡 상담으로 안내드립니다.",
+    "en": "Prices exclude VAT. Details via KakaoTalk consultation.",
+    "zh": "价格不含 VAT。详情请通过 Kakao 咨询。",
+    "ja": "価格はVAT別です。詳細はKakaoトークにてご案内します。"
+  },
+  "moreLabel": {
+    "ko": "카톡으로 문의하기",
+    "en": "Ask via KakaoTalk",
+    "zh": "通过 Kakao 咨询",
+    "ja": "Kakaoで問い合わせる"
+  },
+  "popupDone": {
+    "ko": "확인",
+    "en": "Done",
+    "zh": "确定",
+    "ja": "確認"
+  },
+  "cards": [
+    {
+      "badge": {
+        "ko": "FIRST VISIT · 첫 방문 체험가",
+        "en": "FIRST VISIT · TRIAL PRICE",
+        "zh": "FIRST VISIT · 首次体验价",
+        "ja": "FIRST VISIT · 初回限定価格"
+      },
+      "title": {
+        "ko": "온다 리프팅 1회",
+        "en": "ONDA Lifting · 1 Session",
+        "zh": "ONDA提升 · 单次",
+        "ja": "ONDAリフティング · 1回"
+      },
+      "sub": {
+        "ko": "첫 방문 체험가",
+        "en": "First-visit trial price",
+        "zh": "首次到院体验价",
+        "ja": "初回来院限定価格"
+      },
+      "price": "200,000",
+      "unit": {
+        "ko": "원",
+        "en": " KRW",
+        "zh": " 韩元",
+        "ja": "ウォン"
+      },
+      "image": "images/event/lift-event1.jpg",
+      "start": "",
+      "end": "9999-12-31"
+    },
+    {
+      "badge": "ONDA 80,000J",
+      "title": {
+        "ko": "온다 리프팅 8만줄",
+        "en": "ONDA Lifting · 80k Lines",
+        "zh": "ONDA提升 · 8万线",
+        "ja": "ONDAリフティング · 8万ジュール"
+      },
+      "sub": {
+        "ko": "고민 부위 집중 케어",
+        "en": "Focused on concern areas",
+        "zh": "针对问题部位集中护理",
+        "ja": "悩み部位集中ケア"
+      },
+      "wasPrice": {
+        "ko": "정가 578,000원",
+        "en": "Reg. 578,000 KRW",
+        "zh": "原价 578,000韩元",
+        "ja": "定価578,000ウォン"
+      },
+      "price": "290,000",
+      "unit": {
+        "ko": "원",
+        "en": " KRW",
+        "zh": " 韩元",
+        "ja": "ウォン"
+      },
+      "image": "images/event/lift-event2.jpg",
+      "start": "",
+      "end": "9999-12-31"
+    },
+    {
+      "badge": "ONDA 3-SESSION",
+      "title": {
+        "ko": "온다 리프팅 3회 프로그램",
+        "en": "ONDA Lifting · 3 Sessions",
+        "zh": "ONDA提升 · 3次疗程",
+        "ja": "ONDAリフティング · 3回"
+      },
+      "sub": {
+        "ko": "6만줄 × 3회 프로그램",
+        "en": "60k lines × 3 sessions",
+        "zh": "6万线 × 3次疗程",
+        "ja": "6万ジュール × 3回"
+      },
+      "wasPrice": {
+        "ko": "정가 1,790,000원",
+        "en": "Reg. 1,790,000 KRW",
+        "zh": "原价 1,790,000韩元",
+        "ja": "定価1,790,000ウォン"
+      },
+      "price": "900,000",
+      "unit": {
+        "ko": "원",
+        "en": " KRW",
+        "zh": " 韩元",
+        "ja": "ウォン"
+      },
+      "image": "images/event/lift-event3.jpg",
+      "start": "",
+      "end": "9999-12-31"
+    }
+  ]
+}

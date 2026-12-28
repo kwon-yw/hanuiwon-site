@@ -60,6 +60,11 @@ export default function EventPopup({ event }) {
                 <p className="ep-badge">{c.badge}</p>
                 <h3 className="ep-name">{c.title}</h3>
                 <p className="ep-sub">{c.sub}</p>
+                {c.wasPrice && (
+                  <p className="ep-was">
+                    <del>{c.wasPrice}</del>
+                  </p>
+                )}
                 <p className="ep-price">{c.price}<span>{c.unit}</span></p>
               </div>
             ))}

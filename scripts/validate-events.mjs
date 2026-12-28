@@ -19,12 +19,22 @@ function checkValue(name, v) {
   errors.push(`${name}: 문자열 또는 {ko,en,zh,ja} 객체여야 합니다`)
 }
 
+const FILES = ['src/data/events.json', 'src/data/events-lifting.json']
+let failures = 0
+for (const file of FILES) {
+  checkFile(file)
+}
+if (failures) process.exit(1)
+console.log('✓ 이벤트 데이터 OK — ' + FILES.length + '개 파일')
+
+function checkFile(file) {
 let data
 try {
-  data = JSON.parse(readFileSync(path.join(root, 'src/data/events.json'), 'utf8'))
+  data = JSON.parse(readFileSync(path.join(root, file), 'utf8'))
 } catch (e) {
-  console.error('❌ events.json 파싱 실패:', e.message)
-  process.exit(1)
+  console.error('❌ ' + file + ' 파싱 실패:', e.message)
+  failures = 1
+  return
 }
 
 for (const k of ['kicker', 'title', 'note', 'moreLabel', 'popupDone']) {
@@ -45,6 +55,7 @@ if (!Array.isArray(data.cards)) {
     } else if (!existsSync(path.join(root, 'public', c.image))) {
       errors.push(`cards[${i}].image: 파일 없음 → public/${c.image}`)
     }
+    if (c.wasPrice !== undefined) checkValue(`cards[${i}].wasPrice`, c.wasPrice)
     for (const k of ['start', 'end']) {
       if (c[k] === undefined || c[k] === '') continue
       if (!/^\d{4}-\d{2}-\d{2}$/.test(c[k])) {
@@ -60,8 +71,10 @@ if (!Array.isArray(data.cards)) {
 }
 
 if (errors.length) {
-  console.error('❌ events.json 검증 실패:')
+  console.error('❌ ' + file + ' 검증 실패:')
   for (const e of errors) console.error('  - ' + e)
-  process.exit(1)
+  failures = 1
+} else {
+  console.log('  ✓ ' + file + ' — 카드 ' + data.cards.length + '개, 언어 ' + LANGS.join('/'))
 }
-console.log(`✓ events.json OK — 카드 ${data.cards.length}개, 언어 ${LANGS.join('/')}`)
+}
