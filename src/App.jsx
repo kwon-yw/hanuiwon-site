@@ -30,6 +30,9 @@ function ScrollToTop() {
   return null
 }
 
+// 메인 이벤트 팝업은 페이지별 섹션과 달리 모든 이벤트(편평사마귀 + 리프팅)를 한 번에 보여준다
+const allEvents = { ...events, cards: [...events.cards, ...eventsLifting.cards] }
+
 /** 이벤트 데이터(events.json 계열)를 언어별 문자열로 풀고, 기간(start~end) 지난 카드는 제외.
     섹션과 팝업이 반드시 같은 목록을 쓰도록 여기서 한 번만 계산한다. */
 function visibleEvent(lang, source) {
@@ -50,6 +53,7 @@ function visibleEvent(lang, source) {
     note: L(source.note),
     moreLabel: L(source.moreLabel),
     popupDone: L(source.popupDone),
+    hideLabel: L(source.hideLabel),
     cards: cards.map(card),
   }
 }
@@ -113,7 +117,7 @@ export default function App() {
       <Footer t={t} />
       <BottomBar t={t} />
       <Popup popups={popups.popups} />
-      <EventPopup event={visibleEvent(lang, events)} />
+      <EventPopup event={visibleEvent(lang, allEvents)} />
     </>
   )
 }

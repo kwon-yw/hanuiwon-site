@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 
-/** 이벤트 안내 3단계 캐러셀 팝업 (하루 1회 노출, 스와이프·도트·이전/다음 지원) */
+/** 이벤트 안내 캐러셀 팝업 — 새로고침마다 기본 표시, 「24시간 안보기」 체크 후 닫으면 하루 동안 숨김 (스와이프·도트·이전/다음 지원) */
 export default function EventPopup({ event }) {
   const [open, setOpen] = useState(false)
   const [idx, setIdx] = useState(0)
+  const [dontShow, setDontShow] = useState(false)
   const touchX = useRef(null)
 
   useEffect(() => {
@@ -31,7 +32,8 @@ export default function EventPopup({ event }) {
   const close = () => {
     setOpen(false)
     try {
-      localStorage.setItem('event-popup-hidden', String(Date.now() + 86400000))
+      if (dontShow) localStorage.setItem('event-popup-hidden', String(Date.now() + 86400000))
+      else localStorage.removeItem('event-popup-hidden')
     } catch (e) { /* ignore */ }
   }
   const go = (i) => setIdx(Math.max(0, Math.min(n - 1, i)))
@@ -70,6 +72,14 @@ export default function EventPopup({ event }) {
             ))}
           </div>
         </div>
+        <label className="ep-hide">
+          <input
+            type="checkbox"
+            checked={dontShow}
+            onChange={(e) => setDontShow(e.target.checked)}
+          />
+          <span>{event.hideLabel}</span>
+        </label>
         <div className="ep-foot">
           <button className="ep-nav-btn" type="button" aria-label="이전" onClick={() => go(idx - 1)} disabled={idx === 0}>
             ‹

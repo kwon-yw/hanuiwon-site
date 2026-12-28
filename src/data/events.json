@@ -24,6 +24,12 @@
     "zh": "确定",
     "ja": "確認"
   },
+  "hideLabel": {
+    "ko": "24시간 동안 보지 않기",
+    "en": "Don't show for 24 hours",
+    "zh": "24小时内不显示",
+    "ja": "24時間表示しない"
+  },
   "cards": [
     {
       "badge": {

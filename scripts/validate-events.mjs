@@ -37,7 +37,7 @@ try {
   return
 }
 
-for (const k of ['kicker', 'title', 'note', 'moreLabel', 'popupDone']) {
+for (const k of ['kicker', 'title', 'note', 'moreLabel', 'popupDone', 'hideLabel']) {
   if (!(k in data)) errors.push(`상위 필드 "${k}" 누락`)
   else checkValue(k, data[k])
 }
